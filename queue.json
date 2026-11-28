@@ -470,10 +470,29 @@
   "file": "sixthings_v2.mp4",
   "caption": "Which number surprised you? Comment YES and I'll send you the app that locks my phone at every salah.\n\n#hayattime #islam #salah #muslimtiktok #islamicreminder #dua",
   "comment": "Comment YES 👇 and I'll DM you HayatTime",
-  "status": "pending",
+  "status": "posted",
   "priority": 1,
   "sha256": "cd26708860294f4084b8a1a3c1a74bf064112901957da040301aa881037f1d45",
-  "note": "vocal nasheed mixed under the voice"
+  "note": "vocal nasheed mixed under the voice",
+  "results": {
+   "fb": {
+    "id": "2669093170209571",
+    "permalink": "https://www.facebook.com/reel/2669093170209571/"
+   },
+   "ig": {
+    "id": "18014409569776512",
+    "permalink": "https://www.instagram.com/reel/DgS-bYphT2j/"
+   },
+   "trial": {
+    "id": "18649455661015870",
+    "permalink": "https://www.instagram.com/reel/DgS-kF9Nk7S/",
+    "tries": 1
+   },
+   "ig_comment": {
+    "id": "18063589343582014"
+   }
+  },
+  "posted_at": "2026-11-28T19:27:15Z"
  },
  {
   "file": "sixthings_v3.mp4",
