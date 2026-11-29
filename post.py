@@ -162,6 +162,11 @@ def main():
     if not TOKEN:
         print('META_TOKEN secret is missing')
         sys.exit(1)
+    exp = curl(['-G', f'{G}/debug_token', '--data-urlencode', f'input_token={TOKEN}', '--data-urlencode', f'access_token={TOKEN}']).get('data', {}).get('expires_at', 0)
+    if exp:
+        days = (exp - time.time()) / 86400
+        if days < 10:
+            print(f'::warning::META TOKEN EXPIRES IN {days:.0f} DAYS: make a new one and update the META_TOKEN secret')
     me = get(f'{IG}?fields=username')
     if 'username' not in me:
         print('TOKEN PROBLEM, nothing posted:', json.dumps(me)[:300])
