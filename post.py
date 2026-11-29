@@ -199,7 +199,7 @@ def main():
     if not BRAND.get('facebook', True):
         res['fb'] = {'id': 'off'}
     if todo('fb'):
-        res['fb'] = fb_video(path, q['caption'] + (('\n\n' + BRAND['fb_link_line']) if BRAND.get('fb_link_line') else ''))
+        res['fb'] = fb_video(path, ((BRAND['fb_link_line'] + '\n\n') if BRAND.get('fb_link_line') else '') + q.get('fb_caption', q['caption']))
     if todo('ig'):
         res['ig'] = ig_reel(path, q['caption'])
         ig_live_at = time.time()
