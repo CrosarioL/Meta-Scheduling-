@@ -527,7 +527,8 @@
   "comment": "Comment YES 👇 and I'll DM you HayatTime",
   "status": "pending",
   "priority": 1,
-  "sha256": "6a8aefed1f401b2a3e6a3dc7c9554772a7c0a34fce7df52c99bd394f6a775f36"
+  "sha256": "6a8aefed1f401b2a3e6a3dc7c9554772a7c0a34fce7df52c99bd394f6a775f36",
+  "trial_file": "trial_sixthings_v4.mp4"
  },
  {
   "file": "sixthings_v5.mp4",
@@ -536,7 +537,8 @@
   "status": "pending",
   "priority": 1,
   "sha256": "2a698fa8eb9cd02f0b3ba414f8ff145e80e0317f8c3ebfb33fbf0749e368caaa",
-  "note": "vocal nasheed mixed under the voice"
+  "note": "vocal nasheed mixed under the voice",
+  "trial_file": "trial_sixthings_v5.mp4"
  },
  {
   "file": "sixthings_v1_newmix.mp4",
@@ -544,6 +546,7 @@
   "comment": "Comment YES 👇 and I'll DM you HayatTime",
   "status": "pending",
   "priority": 1,
-  "sha256": "9e98ae8a523cd0fa8a556334977fc3d486334dcb71efdb42f1003e088e636cb7"
+  "sha256": "9e98ae8a523cd0fa8a556334977fc3d486334dcb71efdb42f1003e088e636cb7",
+  "trial_file": "trial_sixthings_v1_newmix.mp4"
  }
 ]

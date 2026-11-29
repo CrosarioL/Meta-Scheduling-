@@ -5,6 +5,7 @@ batch.json = [{"file": "/path/to/video.mp4", "caption": "...", "comment": "..."}
 - Copies each video into videos/ and adds it to queue.json ahead of older videos.
 - Refuses exact duplicates (same file contents already queued or posted)."""
 import hashlib, json, os, shutil, sys
+from make_trial import make as make_trial
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 QF = os.path.join(HERE, 'queue.json')
@@ -36,7 +37,8 @@ for b in batch:
         sys.exit(f'videos/{name} already exists; rename the file')
     shutil.copy(src, os.path.join(VID, name))
     Q.append({'file': name, 'caption': b['caption'], 'comment': b.get('comment', ''),
-              'status': 'pending', 'priority': prio, 'sha256': h})
+              'status': 'pending', 'priority': prio, 'sha256': h,
+              'trial_file': make_trial(os.path.join(VID, name))})
     known[h] = name
     print('queued', name)
 json.dump(Q, open(QF, 'w'), ensure_ascii=False, indent=1)

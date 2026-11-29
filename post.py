@@ -203,10 +203,17 @@ def main():
     if todo('ig'):
         res['ig'] = ig_reel(path, q['caption'])
         ig_live_at = time.time()
-    if BRAND.get('trials', True) and todo('trial') and 'id' in res.get('ig', {}) and res.get('trial', {}).get('tries', 0) < 2:
-        tries = res.get('trial', {}).get('tries', 0) + 1
-        res['trial'] = ig_trial(q['file'], alt_caption(q['caption']))
-        res['trial']['tries'] = tries
+    # Trial reel of the PREVIOUS video (a few hours after its main reel), using its own altered copy (make_trial.py)
+    if BRAND.get('trials', True):
+        prev = [p for p in Q if p is not q and p['status'] == 'posted' and p.get('trial_file')
+                and 'id' not in p.get('results', {}).get('trial', {}) and p.get('results', {}).get('trial', {}).get('tries', 0) < 2]
+        if prev:
+            pq = max(prev, key=lambda p: p.get('posted_at', ''))
+            pr = pq.setdefault('results', {})
+            tries = pr.get('trial', {}).get('tries', 0) + 1
+            pr['trial'] = ig_trial(pq['trial_file'], alt_caption(pq['caption']))
+            pr['trial']['tries'] = tries
+            log('trial for', pq['file'], 'ok' if 'id' in pr['trial'] else pr['trial'])
     # CTA comment goes up about 15 minutes after the reel, not the instant it publishes
     if 'id' in res.get('ig', {}) and q.get('comment') and 'ig_comment' not in res:
         wait = 15 * 60 - (time.time() - locals().get('ig_live_at', 0))

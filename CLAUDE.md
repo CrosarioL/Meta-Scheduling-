@@ -2,7 +2,7 @@
 
 This repo posts videos automatically: GitHub Actions runs `post.py` at 11:47, 16:47 and 20:47 (UTC). Each run posts ONE video from `queue.json`:
 1. Instagram reel (the CTA comment is added about 15 minutes later)
-2. Instagram trial reel: currently OFF ("trials": false in brand.json). Posting the same video as a trial right after the main reel got flagged as "similar content" and 0 views. Do not turn it back on without the user agreeing.
+2. Instagram trial reel of the PREVIOUS video, a few hours after its main reel, using its own altered copy `videos/trial_<name>.mp4` (3% zoom, slight colour shift, near-silent noise, fresh encode; made automatically by `make_trial.py` when videos are queued). Posting the identical file minutes after the main reel got flagged as "similar content" with 0 views, so never post the same file as both.
 3. ONE Facebook Page post (never two)
 
 Brand settings live in `brand.json`. The Meta token is the `META_TOKEN` repository secret; never put a token in any file or commit.
