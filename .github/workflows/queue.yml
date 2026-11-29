@@ -1,0 +1,79 @@
+name: Queue videos from Google Drive
+
+on:
+  workflow_dispatch:
+    inputs:
+      video1_link:
+        description: 'Video 1: Google Drive link (shared as Anyone with the link)'
+        required: true
+      video1_caption:
+        description: 'Video 1: caption (type || for a new line)'
+        required: true
+      video1_comment:
+        description: 'Video 1: comment under the Instagram reel (optional)'
+        required: false
+      video2_link:
+        description: 'Video 2: Google Drive link (shared as Anyone with the link)'
+        required: false
+      video2_caption:
+        description: 'Video 2: caption (type || for a new line)'
+        required: false
+      video2_comment:
+        description: 'Video 2: comment under the Instagram reel (optional)'
+        required: false
+      video3_link:
+        description: 'Video 3: Google Drive link (shared as Anyone with the link)'
+        required: false
+      video3_caption:
+        description: 'Video 3: caption (type || for a new line)'
+        required: false
+      video3_comment:
+        description: 'Video 3: comment under the Instagram reel (optional)'
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: poster
+  cancel-in-progress: false
+
+jobs:
+  queue:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Queue the videos
+        env:
+          L1: ${{ inputs.video1_link }}
+          C1: ${{ inputs.video1_caption }}
+          M1: ${{ inputs.video1_comment }}
+          L2: ${{ inputs.video2_link }}
+          C2: ${{ inputs.video2_caption }}
+          M2: ${{ inputs.video2_comment }}
+          L3: ${{ inputs.video3_link }}
+          C3: ${{ inputs.video3_caption }}
+          M3: ${{ inputs.video3_comment }}
+        run: |
+          which ffmpeg >/dev/null || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+          python3 - <<'PY'
+          import os
+          blocks = []
+          for n in '123':
+              l = os.environ.get('L' + n, '').strip()
+              if not l:
+                  continue
+              b = l + '\n' + os.environ.get('C' + n, '').replace('||', '\n').strip()
+              m = os.environ.get('M' + n, '').strip()
+              if m:
+                  b += '\nCOMMENT: ' + m
+              blocks.append(b)
+          open('batch.txt', 'w').write('\n---\n'.join(blocks))
+          PY
+          python3 queue_from_drive.py batch.txt
+          rm batch.txt
+          git config user.name "poster-bot"
+          git config user.email "poster-bot@users.noreply.github.com"
+          git add videos queue.json
+          git commit -m "Queue videos from Drive"
+          git push || (git pull --rebase && git push)

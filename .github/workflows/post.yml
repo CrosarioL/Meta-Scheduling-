@@ -15,7 +15,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: hayattime-poster
+  group: poster
   cancel-in-progress: false
 
 jobs:
