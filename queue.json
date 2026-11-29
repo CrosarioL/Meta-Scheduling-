@@ -525,10 +525,24 @@
   "file": "sixthings_v4.mp4",
   "caption": "Half this list happens at salah. Comment YES and I'll send you the app that makes sure I don't miss it.\n\n#hayattime #islam #salah #muslimtiktok #islamicreminder #dua",
   "comment": "Comment YES 👇 and I'll DM you HayatTime",
-  "status": "pending",
+  "status": "posted",
   "priority": 1,
   "sha256": "6a8aefed1f401b2a3e6a3dc7c9554772a7c0a34fce7df52c99bd394f6a775f36",
-  "trial_file": "trial_sixthings_v4.mp4"
+  "trial_file": "trial_sixthings_v4.mp4",
+  "results": {
+   "fb": {
+    "id": "2879863425742142",
+    "permalink": "https://www.facebook.com/reel/2879863425742142/"
+   },
+   "ig": {
+    "id": "18037470431675116",
+    "permalink": "https://www.instagram.com/reel/DgVmFvEqwZv/"
+   },
+   "ig_comment": {
+    "id": "18119450330586018"
+   }
+  },
+  "posted_at": "2026-11-29T19:52:22Z"
  },
  {
   "file": "sixthings_v5.mp4",
