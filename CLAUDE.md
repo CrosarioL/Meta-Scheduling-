@@ -8,7 +8,7 @@ This repo posts videos automatically: GitHub Actions runs `post.py` at 11:47, 16
 Brand settings live in `brand.json`. The Meta token is the `META_TOKEN` repository secret; never put a token in any file or commit.
 
 ## Queuing videos from Google Drive (easiest)
-Write `batch.txt` (blocks separated by a line `---`): Drive link on the first line, then the caption, then optionally `COMMENT: ...`.
+Write `batch.txt` (blocks separated by a line `---`): Drive link on the first line, then the Instagram caption, then optionally `COMMENT: ...`, then optionally `FB:` followed by a separate Facebook caption (last in the block).
 Run `python3 queue_from_drive.py batch.txt`, then `git add videos queue.json && git commit -m "Queue <idea>" && git push`.
 Facebook posts automatically get `fb_link_line` from `brand.json` as the FIRST line of the caption (product link). A queue entry may also have its own `fb_caption` (used on Facebook instead of `caption`).
 

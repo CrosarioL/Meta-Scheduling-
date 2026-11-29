@@ -38,7 +38,7 @@ for b in batch:
     shutil.copy(src, os.path.join(VID, name))
     Q.append({'file': name, 'caption': b['caption'], 'comment': b.get('comment', ''),
               'status': 'pending', 'priority': prio, 'sha256': h,
-              'trial_file': make_trial(os.path.join(VID, name))})
+              'trial_file': make_trial(os.path.join(VID, name)), **({'fb_caption': b['fb_caption']} if b.get('fb_caption') else {})})
     known[h] = name
     print('queued', name)
 json.dump(Q, open(QF, 'w'), ensure_ascii=False, indent=1)
