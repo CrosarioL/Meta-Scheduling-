@@ -498,9 +498,28 @@
   "file": "sixthings_v3.mp4",
   "caption": "How many did you get today? Drop your number, then comment YES and I'll DM you HayatTime.\n\n#hayattime #islam #salah #muslimtiktok #islamicreminder #dua",
   "comment": "Comment YES 👇 and I'll DM you HayatTime",
-  "status": "pending",
+  "status": "posted",
   "priority": 1,
-  "sha256": "14f56c71ae5cf7d59c82436a990c42808bd448d02e46ef84de5e7440a0a086f7"
+  "sha256": "14f56c71ae5cf7d59c82436a990c42808bd448d02e46ef84de5e7440a0a086f7",
+  "results": {
+   "fb": {
+    "id": "1661656965976522",
+    "permalink": "https://www.facebook.com/reel/1661656965976522/"
+   },
+   "ig": {
+    "id": "18128531227898763",
+    "permalink": "https://www.instagram.com/reel/DgTrRcvKi8A/"
+   },
+   "trial": {
+    "id": "18369067651247470",
+    "permalink": "https://www.instagram.com/reel/DgTraGphWkP/",
+    "tries": 1
+   },
+   "ig_comment": {
+    "id": "18138019180739102"
+   }
+  },
+  "posted_at": "2026-11-29T01:59:05Z"
  },
  {
   "file": "sixthings_v4.mp4",
