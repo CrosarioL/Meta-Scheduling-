@@ -6,6 +6,9 @@ on:
     # GitHub often runs schedules late or skips them, so this wakes every 20 minutes;
     # slot.py lets only the first run after each posting time post.
     - cron: '7,27,47 * * * *'
+  repository_dispatch:
+    # outside wake-up ping (type 'tick'); posts only if a posting time is due
+    types: [tick]
   workflow_dispatch:
     inputs:
       now:
