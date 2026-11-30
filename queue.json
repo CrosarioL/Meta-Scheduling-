@@ -614,6 +614,11 @@
    },
    "ig_comment": {
     "id": "18184996033429940"
+   },
+   "trial": {
+    "id": "18198706141400866",
+    "permalink": "https://www.instagram.com/reel/DgYc-lOhBqf/",
+    "tries": 1
    }
   },
   "posted_at": "2026-11-30T02:32:08Z"
@@ -622,10 +627,24 @@
   "file": "v2_1Dv5E2Yn.mp4",
   "caption": "Then we ask why life feels so tight...\n\nEvery act of worship we drop is a pillar that was holding us up. Comment YES and I'll DM you the app that locks my phone at every adhan.\n\n#hayattime #islam #salah #muslimtiktok #islamicreminder #dua",
   "comment": "Comment YES 👇 and I'll DM you HayatTime",
-  "status": "pending",
+  "status": "posted",
   "priority": 4,
   "sha256": "abb92f4b1db0743078020c0892070cc43b45d446e8841fa0f71f9e6e8af421d8",
-  "trial_file": "trial_v2_1Dv5E2Yn.mp4"
+  "trial_file": "trial_v2_1Dv5E2Yn.mp4",
+  "results": {
+   "fb": {
+    "id": "1631820704788352",
+    "permalink": "https://www.facebook.com/reel/1631820704788352/"
+   },
+   "ig": {
+    "id": "18041469308854254",
+    "permalink": "https://www.instagram.com/reel/DgYczEqO4ta/"
+   },
+   "ig_comment": {
+    "id": "18122614096771375"
+   }
+  },
+  "posted_at": "2026-11-30T22:28:20Z"
  },
  {
   "file": "v3_1iZ1lZia.mp4",
