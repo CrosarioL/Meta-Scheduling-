@@ -2,8 +2,10 @@ name: Post next HayatTime video
 
 on:
   schedule:
-    # 11:47, 16:47, 20:47 (UTC = UK time in winter; one hour later in UK summer time)
-    - cron: '47 11,16,20 * * *'
+    # posting times 11:47, 16:47, 20:47 UTC (= UK time in winter; one hour later in UK summer time)
+    # GitHub often runs schedules late or skips them, so this wakes every 20 minutes;
+    # slot.py lets only the first run after each posting time post.
+    - cron: '7,27,47 * * *'
   workflow_dispatch:
     inputs:
       now:
@@ -23,18 +25,37 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
+      - name: Is a post due?
+        uses: actions/checkout@v4
+        with:
+          path: probe
+          sparse-checkout: |
+            slot.py
+            last_slot.txt
+          sparse-checkout-cone-mode: false
+
+      - name: Check posting time
+        id: slot
+        env:
+          SLOTS: '11:47,16:47,20:47'
+          FORCE: ${{ github.event_name == 'workflow_dispatch' }}
+        run: python3 probe/slot.py probe/last_slot.txt
+
       - uses: actions/checkout@v4
+        if: steps.slot.outputs.due == 'true'
 
       - name: Post the next video
+        if: steps.slot.outputs.due == 'true'
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
         run: python3 post.py ${{ github.event.inputs.now == 'true' && '--now' || '' }}
 
       - name: Save queue progress
-        if: always()
+        if: always() && steps.slot.outputs.due == 'true'
         run: |
+          echo "${{ steps.slot.outputs.slot }}" > last_slot.txt
           git config user.name "hayattime-bot"
           git config user.email "hayattime-bot@users.noreply.github.com"
-          git add queue.json
+          git add queue.json last_slot.txt
           git diff --cached --quiet || git commit -m "Posted: update queue"
           git push || (git pull --rebase && git push)
