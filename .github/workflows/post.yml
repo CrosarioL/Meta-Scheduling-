@@ -5,7 +5,7 @@ on:
     # posting times 11:47, 16:47, 20:47 UTC (= UK time in winter; one hour later in UK summer time)
     # GitHub often runs schedules late or skips them, so this wakes every 20 minutes;
     # slot.py lets only the first run after each posting time post.
-    - cron: '7,27,47 * * *'
+    - cron: '7,27,47 * * * *'
   workflow_dispatch:
     inputs:
       now:
