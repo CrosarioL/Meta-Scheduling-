@@ -1,15 +1,15 @@
 {
  "brand": "HayatTime",
- "updated": "2026-12-01T12:06:50Z",
+ "updated": "2026-12-01T12:11:58Z",
  "slots_utc": [
   "11:47",
   "16:47",
   "20:47"
  ],
- "last_slot": "2026-11-30T20:47",
+ "last_slot": "2026-12-01T11:47",
  "queue": {
-  "pending": 21,
-  "posted": 20,
+  "pending": 20,
+  "posted": 21,
   "partial": 0,
   "next_up": [
    "The masjid's roof stood on palm-trunk pillars (Bukhari 3585). When the minbar was made, the trunk th",
@@ -36,15 +36,14 @@
    "Listicle",
    "Listicle",
    "Listicle",
-   "Listicle",
-   "Visual metaphor"
+   "Listicle"
   ]
  },
  "platforms": {
   "instagram": true,
   "trials": true,
   "facebook": true,
-  "tiktok": "SELF_ONLY"
+  "tiktok": "DRAFT"
  },
  "followers": {
   "instagram": {
@@ -58,6 +57,36 @@
   }
  },
  "posts": [
+  {
+   "file": "v3_1iZ1lZia.mp4",
+   "posted_at": "2026-12-01T12:05:56Z",
+   "status": "posted",
+   "hook": "Is your phone breaking your pillars?",
+   "idea": "Pillars",
+   "format": "Visual metaphor",
+   "thumb": "data:image/jpeg;base64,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",
+   "instagram": {
+    "ok": true,
+    "link": "https://www.instagram.com/reel/DgZ6UahzF2T/",
+    "views": 9,
+    "reach": 1,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saved": 0
+   },
+   "facebook": {
+    "ok": true,
+    "link": "https://www.facebook.com/reel/4089662181330296/",
+    "likes": 0,
+    "comments": 0,
+    "views": 0
+   },
+   "tiktok": {
+    "ok": false,
+    "error": "init failed: {\"code\": \"unaudited_client_can_only_post_to_private_accounts\", \"message\": \"Please review our integration guidelines at https://developers.tiktok.co"
+   }
+  },
   {
    "file": "v2_1Dv5E2Yn.mp4",
    "posted_at": "2026-11-30T22:28:20Z",
@@ -75,6 +104,16 @@
     "comments": 1,
     "shares": 6,
     "saved": 3
+   },
+   "trial": {
+    "ok": true,
+    "link": "https://www.instagram.com/reel/DgZ6cGShCnP/",
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
    },
    "facebook": {
     "ok": true,
@@ -106,7 +145,7 @@
     "ok": true,
     "link": "https://www.instagram.com/reel/DgYc-lOhBqf/",
     "views": 225,
-    "reach": 204,
+    "reach": 205,
     "likes": 9,
     "comments": 0,
     "shares": 1,
@@ -203,7 +242,7 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgS-bYphT2j/",
-    "views": 1784,
+    "views": 1785,
     "reach": 1493,
     "likes": 104,
     "comments": 6,
@@ -240,7 +279,7 @@
     "ok": true,
     "link": "https://www.instagram.com/reel/DgRjGv8hTlO/",
     "views": 1700,
-    "reach": 1463,
+    "reach": 1464,
     "likes": 102,
     "comments": 3,
     "shares": 32,
@@ -558,30 +597,15 @@
    "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARCADVAHgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwf/xAAbEAEBAQEBAQEBAAAAAAAAAAAAEQEhUYESYf/EABcBAQEBAQAAAAAAAAAAAAAAAAABAgP/xAAWEQEBAQAAAAAAAAAAAAAAAAAAERL/2gAMAwEAAhEDEQA/APGBYR1cwWEBBYsIMwahCDMGoQgyLCAiNRICCwBVUWCRYpCCDUIsGRqEIjI1CEGSNRIRWYNIgyNQSCkWLGkSLFixRIRqExYjMWNBBiEbSYQZiRuJEViJG4gMi7gg1FwzGmkRRYCHViqjPTrQFZ6daAZFiQVIkaEGILBFaWEVpEiiiIKoiCgJEaIDIoCRNxQVkWCKqgqCiiIoqiEUEQUgMi7gKyKiCCgooCKCqAEEWCiokRpnRRFEVEVEEFAUFigAIKYqgAqCKIMi6goiiKyKAoCoLmEUABUAFABATVAZF1EUAQFxMM1RoBUAVQABBQEAATVZ3UUDRkTFZxpRcVlcVGhFUAAAKAggCAipomjITfFaxWolZGxYM1Wj5iwrI3w+EKwNz+E3wiVzPjpN8JpCuU3wm+Ok1JqZWuf50b3NDJVmLM8WLGolSZ4sxczFmKlZWrMXnixGatXhSFSpWqVYVmo2iDKNbE1FZ3RqYIJigoLQVFzQAAAAAN1KAIAKmgIP/9k=",
    "instagram": {
     "ok": true,
-    "link": "https://www.instagram.com/reel/DgGQMQwjaj2/",
-    "views": 108,
-    "reach": 84,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "saved": 0
+    "link": "https://www.instagram.com/reel/DgGQMQwjaj2/"
    },
    "trial": {
     "ok": true,
-    "link": "https://www.instagram.com/reel/DgGQUTmAh2r/",
-    "views": 67,
-    "reach": 60,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0
+    "link": "https://www.instagram.com/reel/DgGQUTmAh2r/"
    },
    "facebook": {
     "ok": true,
-    "link": "https://www.facebook.com/reel/1444497694502392/",
-    "likes": 0,
-    "comments": 0,
-    "views": 1
+    "link": "https://www.facebook.com/reel/1444497694502392/"
    }
   },
   {
