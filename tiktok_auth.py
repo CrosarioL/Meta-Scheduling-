@@ -15,15 +15,25 @@ REPO = sys.argv[1] if len(sys.argv) > 1 else 'CrosarioL/Peak-Revival-'   # which
 REDIRECT = 'https://crosariol.github.io/Peak-Revival-/callback.html'   # must match the Redirect URI in your TikTok app
 SCOPES = 'user.info.basic,video.publish,video.upload'
 
-key = getpass.getpass('TikTok Client key (hidden): ').strip()
-secret = getpass.getpass('TikTok Client secret (hidden): ').strip()
+def ask(label):
+    while True:
+        v = getpass.getpass(f'Paste the TikTok {label} (hidden; press Cmd+V, then Enter): ').strip()
+        if v:
+            print(f'  got it ({len(v)} characters)')
+            return v
+        print('  Nothing was received. Click inside this Terminal window, press Cmd+V, then Enter.')
+
+key = ask('Client key')
+secret = ask('Client secret')
 state = secrets.token_urlsafe(16)
 url = 'https://www.tiktok.com/v2/auth/authorize/?' + urllib.parse.urlencode({
     'client_key': key, 'scope': SCOPES, 'response_type': 'code', 'redirect_uri': REDIRECT, 'state': state})
 print('\nOpening TikTok. Sign in with the account to post to and tap Authorize.')
 print('If no browser opens, copy this link into one:\n' + url + '\n')
 webbrowser.open(url)
-back = getpass.getpass('Then paste the full address of the page you land on (hidden): ').strip()
+back = ''
+while not back:
+    back = getpass.getpass('Then click Copy address on that page and paste it here (hidden; Cmd+V, then Enter): ').strip()
 qs = urllib.parse.parse_qs(urllib.parse.urlparse(back).query)
 if qs.get('state', [''])[0] != state or 'code' not in qs:
     sys.exit('That address has no sign-in code (or is from an older attempt). Run the script again.')
