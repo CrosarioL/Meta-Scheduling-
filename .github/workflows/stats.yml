@@ -26,7 +26,7 @@ jobs:
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           SLOTS: '11:47,16:47,20:47'
-        run: pip install -q pillow && python3 stats.py
+        run: pip install -q pillow imageio-ffmpeg && python3 stats.py
       - name: Save stats.json
         run: |
           git config user.name "stats-bot"

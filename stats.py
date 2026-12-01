@@ -33,6 +33,28 @@ def small_jpeg(url, width):
         return None
 
 
+def frame_jpeg(path, width=120):
+    """First-second frame of a queued video as a small JPEG data URI (ffmpeg from imageio-ffmpeg)."""
+    try:
+        import imageio_ffmpeg
+        with tempfile.TemporaryDirectory() as d:
+            out = os.path.join(d, 'f.jpg')
+            subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), '-loglevel', 'error', '-ss', '1', '-i', path,
+                            '-frames:v', '1', '-vf', f'scale={width}:-2', '-q:v', '7', out], check=True, timeout=90)
+            return 'data:image/jpeg;base64,' + base64.b64encode(open(out, 'rb').read()).decode()
+    except Exception as e:
+        print('frame failed:', path, e)
+        return None
+
+
+def next_order():
+    """Same order post.py uses: a half-posted video first, then highest priority, then queue order."""
+    part = [k for k, q in enumerate(Q) if q.get('status') == 'partial']
+    pend = [k for k, q in enumerate(Q) if q.get('status') == 'pending']
+    pend.sort(key=lambda k: (-int(Q[k].get('priority') or 0), k))
+    return [Q[k] for k in part + pend]
+
+
 def idea_of(fname):
     stem = re.sub(r'\.mp4$', '', fname)
     return re.sub(r'(_v\d+.*|_newmix)$', '', stem)
@@ -120,6 +142,15 @@ if TOKEN:
     if 'error' not in fb:
         followers['facebook'] = {'name': fb.get('name'), 'followers': fb.get('followers_count')}
 
+upcoming = []
+for n, q in enumerate(next_order()[:9]):
+    c = CONTENT.get(q['file'], {})
+    u = {'file': q['file'], 'hook': q['caption'].split('\n')[0][:140],
+         'idea': c.get('idea') or idea_of(q['file']), 'format': c.get('format') or 'Untagged'}
+    if n < 6 and os.path.exists(os.path.join('videos', q['file'])):
+        u['thumb'] = frame_jpeg(os.path.join('videos', q['file']))
+    upcoming.append(u)
+
 last_slot = open('last_slot.txt').read().strip() if os.path.exists('last_slot.txt') else ''
 out = {
     'brand': BRAND.get('name'),
@@ -129,7 +160,8 @@ out = {
     'queue': {'pending': sum(q.get('status') == 'pending' for q in Q),
               'posted': sum(q.get('status') == 'posted' for q in Q),
               'partial': sum(q.get('status') == 'partial' for q in Q),
-              'next_up': [q['caption'].split('\n')[0][:100] for q in Q if q.get('status') == 'pending'][:3],
+              'next_up': [u['hook'][:100] for u in upcoming[:3]],
+              'upcoming': upcoming,
               'pending_formats': [CONTENT.get(q['file'], {}).get('format', 'Untagged') for q in Q if q.get('status') == 'pending']},
     'platforms': {'instagram': True, 'trials': BRAND.get('trials', True), 'facebook': BRAND.get('facebook', True),
                   'tiktok': (('DRAFT' if BRAND['tiktok'].get('mode') == 'draft' else BRAND['tiktok'].get('privacy')) if BRAND.get('tiktok') else None)},
