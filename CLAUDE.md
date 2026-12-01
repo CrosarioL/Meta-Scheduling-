@@ -31,3 +31,8 @@ Facebook posts automatically get `fb_link_line` from `brand.json` as the FIRST l
 - Same TikTok developer app as Stack Science ("Tiktok Scheduler"), its own sign-in: run `python3 tiktok_auth.py CrosarioL/Meta-Scheduling-` in your own Terminal (saves `TIKTOK_CLIENT_KEY`, `TIKTOK_CLIENT_SECRET`, `TIKTOK_REFRESH_TOKEN` as repository secrets; lasts 365 days). Never put these in a file or chat.
 - `brand.json` `tiktok.privacy` must stay `SELF_ONLY` until TikTok approves the app, then `PUBLIC_TO_EVERYONE`.
 - TikTok has no comment-to-DM, so the "Comment APP/YES ..." part of the caption is swapped for `tiktok.cta` (link in bio). A queue entry may set its own `tiktok_caption`.
+
+## Posting HQ (dashboard)
+- `stats.yml` runs `stats.py` (read-only) after every post and every 6 hours and commits `stats.json`: Instagram/trial/Facebook numbers, thumbnails, queue, idea + format per video.
+- When queuing, add every new file to `content_map.json` as `{"file.mp4": {"idea": "...", "format": "..."}}` so the dashboard can rank ideas (average across versions) and formats. Reuse existing format names.
+- The dashboard is the Claude artifact "Posting HQ"; a scheduled task ("Sync Posting HQ", every 3 hours while the Claude app is open) copies stats.json into it via `~/.posting-hq/build_docs.py`. New brands go in that script's ACCOUNTS list.
