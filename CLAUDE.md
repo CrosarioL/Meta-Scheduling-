@@ -4,6 +4,7 @@ This repo posts videos automatically: GitHub Actions runs `post.py` at 11:47, 16
 1. Instagram reel (the CTA comment is added about 15 minutes later)
 2. Instagram trial reel of the PREVIOUS video, a few hours after its main reel, using its own altered copy `videos/trial_<name>.mp4` (3% zoom, slight colour shift, near-silent noise, fresh encode; made automatically by `make_trial.py` when videos are queued). Posting the identical file minutes after the main reel got flagged as "similar content" with 0 views, so never post the same file as both.
 3. ONE Facebook Page post (never two)
+4. TikTok (optional, `tiktok.py`): runs only when `brand.json` has `"tiktok"` and the `TIKTOK_*` secrets exist; a TikTok failure never blocks Instagram/Facebook.
 
 Scheduling: GitHub runs this account's scheduled workflows hours late or not at all, so `clock.yml` keeps its own time: it waits until each posting time and wakes `post.yml` (a `tick`), then starts its own next run before GitHub's 6-hour job limit (its cron only restarts it if the chain breaks). `post.yml` also wakes every 20 minutes as a backup. `slot.py` lets only the first wake-up after each posting time post (`last_slot.txt` records the last handled time). Manual runs always post.
 
@@ -24,3 +25,8 @@ Facebook posts automatically get `fb_link_line` from `brand.json` as the FIRST l
 - Do not add a second Facebook post, and do not post anything by hand with the API; let the schedule do it.
 - Do not change the trial logic in `post.py` (trials use the public video link; the repo must stay public for that).
 - Videos must be under 95 MB.
+
+## TikTok
+- Same TikTok developer app as Stack Science ("Tiktok Scheduler"), its own sign-in: run `python3 tiktok_auth.py CrosarioL/Meta-Scheduling-` in your own Terminal (saves `TIKTOK_CLIENT_KEY`, `TIKTOK_CLIENT_SECRET`, `TIKTOK_REFRESH_TOKEN` as repository secrets; lasts 365 days). Never put these in a file or chat.
+- `brand.json` `tiktok.privacy` must stay `SELF_ONLY` until TikTok approves the app, then `PUBLIC_TO_EVERYONE`.
+- TikTok has no comment-to-DM, so the "Comment APP/YES ..." part of the caption is swapped for `tiktok.cta` (link in bio). A queue entry may set its own `tiktok_caption`.

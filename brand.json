@@ -3,5 +3,10 @@
  "ig_user_id": "17841462699125665",
  "fb_page_id": "738913292646016",
  "trials": true,
- "facebook": true
+ "facebook": true,
+ "tiktok": {
+  "mode": "direct",
+  "privacy": "SELF_ONLY",
+  "cta": "Get HayatTime from the link in our bio 🔗"
+ }
 }

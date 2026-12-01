@@ -4,6 +4,7 @@ Posts the next pending video in queue.json:
   Instagram reel (+ CTA comment), an Instagram trial reel (different caption) and one Facebook Page post.
 The Meta token comes from the META_TOKEN repository secret. It is never stored in the repo."""
 import datetime, json, os, subprocess, sys, time
+import tiktok
 
 G = 'https://graph.facebook.com/v24.0'
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -203,6 +204,19 @@ def main():
     if todo('ig'):
         res['ig'] = ig_reel(path, q['caption'])
         ig_live_at = time.time()
+    # TikTok (optional): only when brand.json has "tiktok" and the TIKTOK_* secrets exist. Never blocks IG/FB.
+    tt = BRAND.get('tiktok')
+    if tt and tiktok.configured() and 'id' not in res.get('tt', {}) and res.get('tt', {}).get('tries', 0) < 2:
+        tries = res.get('tt', {}).get('tries', 0) + 1
+        try:
+            cap = q.get('tiktok_caption') or tiktok.caption_for_tiktok(q['caption'], tt.get('cta', 'Tap the link in our bio 🔗'))
+            res['tt'] = tiktok.post_video(path, cap, tt, log)
+        except Exception as e:
+            res['tt'] = {'error': f'tiktok crashed: {e}'}
+        res['tt']['tries'] = tries
+        log('tiktok', 'ok' if 'id' in res['tt'] else res['tt'])
+    elif tt and not tiktok.configured():
+        log('tiktok: skipped, TIKTOK_* secrets not set yet (run tiktok_auth.py)')
     # Trial reel of the PREVIOUS video (a few hours after its main reel), using its own altered copy (make_trial.py)
     if BRAND.get('trials', True):
         prev = [p for p in Q if p is not q and p['status'] == 'posted' and p.get('trial_file')

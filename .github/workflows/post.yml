@@ -51,6 +51,9 @@ jobs:
         if: steps.slot.outputs.due == 'true'
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
         run: python3 post.py ${{ github.event.inputs.now == 'true' && '--now' || '' }}
 
       - name: Save queue progress
