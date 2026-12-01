@@ -4,7 +4,7 @@ Reads queue.json + brand.json, asks Meta for each posted reel's numbers (Instagr
 Instagram trial reel, Facebook reel) and writes stats.json. The token comes from the META_TOKEN
 secret; nothing secret is written to the file.
 """
-import datetime, json, os, urllib.parse, urllib.request
+import base64, datetime, json, os, re, subprocess, tempfile, urllib.parse, urllib.request
 
 G = 'https://graph.facebook.com/v24.0'
 TOKEN = os.environ.get('META_TOKEN', '').strip()
@@ -12,6 +12,27 @@ BRAND = json.load(open('brand.json'))
 Q = json.load(open('queue.json'))
 SLOTS = os.environ.get('SLOTS', '')
 RECENT = 15   # how many recent posts get fresh numbers
+CONTENT = json.load(open('content_map.json')) if os.path.exists('content_map.json') else {}
+
+
+def small_jpeg(url, width):
+    """Download an image and shrink it to a small JPEG data URI (ffmpeg is on GitHub's runners)."""
+    if not url:
+        return None
+    try:
+        with tempfile.TemporaryDirectory() as d:
+            src, dst = os.path.join(d, 'in'), os.path.join(d, 'out.jpg')
+            urllib.request.urlretrieve(url, src)
+            subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', src, '-vf', f'scale={width}:-2', '-q:v', '7', dst], check=True)
+            return 'data:image/jpeg;base64,' + base64.b64encode(open(dst, 'rb').read()).decode()
+    except Exception as e:
+        print('thumbnail failed:', e)
+        return None
+
+
+def idea_of(fname):
+    stem = re.sub(r'\.mp4$', '', fname)
+    return re.sub(r'(_v\d+.*|_newmix)$', '', stem)
 
 
 def get(path, **params):
@@ -62,8 +83,14 @@ posted = [q for q in Q if q.get('status') in ('posted', 'partial')]
 posted.sort(key=lambda q: q.get('posted_at', ''), reverse=True)
 for n, q in enumerate(posted):
     res = q.get('results') or {}
+    c = CONTENT.get(q['file'], {})
     p = {'file': q['file'], 'posted_at': q.get('posted_at'), 'status': q['status'],
-         'hook': q['caption'].split('\n')[0][:140]}
+         'hook': q['caption'].split('\n')[0][:140],
+         'idea': c.get('idea') or idea_of(q['file']), 'format': c.get('format') or 'Untagged'}
+    ig_id = (res.get('ig') or {}).get('id')
+    if TOKEN and ig_id and n < 30:
+        m = get(ig_id, fields='thumbnail_url')
+        p['thumb'] = small_jpeg(m.get('thumbnail_url'), 120)
     for key, label in (('ig', 'instagram'), ('trial', 'trial'), ('fb', 'facebook'), ('tt', 'tiktok')):
         r = res.get(key) or {}
         entry = {'ok': 'id' in r}
@@ -82,9 +109,10 @@ for n, q in enumerate(posted):
 
 followers = {}
 if TOKEN:
-    ig = get(BRAND['ig_user_id'], fields='followers_count,media_count,username')
+    ig = get(BRAND['ig_user_id'], fields='followers_count,media_count,username,profile_picture_url')
     if 'error' not in ig:
         followers['instagram'] = {'username': ig.get('username'), 'followers': ig.get('followers_count')}
+        followers['avatar'] = small_jpeg(ig.get('profile_picture_url'), 96)
     fb = get(BRAND['fb_page_id'], fields='followers_count,name')
     if 'error' not in fb:
         followers['facebook'] = {'name': fb.get('name'), 'followers': fb.get('followers_count')}
@@ -98,11 +126,12 @@ out = {
     'queue': {'pending': sum(q.get('status') == 'pending' for q in Q),
               'posted': sum(q.get('status') == 'posted' for q in Q),
               'partial': sum(q.get('status') == 'partial' for q in Q),
-              'next_up': [q['caption'].split('\n')[0][:100] for q in Q if q.get('status') == 'pending'][:3]},
+              'next_up': [q['caption'].split('\n')[0][:100] for q in Q if q.get('status') == 'pending'][:3],
+              'pending_formats': [CONTENT.get(q['file'], {}).get('format', 'Untagged') for q in Q if q.get('status') == 'pending']},
     'platforms': {'instagram': True, 'trials': BRAND.get('trials', True), 'facebook': BRAND.get('facebook', True),
                   'tiktok': (BRAND.get('tiktok') or {}).get('privacy') if BRAND.get('tiktok') else None},
     'followers': followers,
     'posts': posts[:40],
 }
 json.dump(out, open('stats.json', 'w'), indent=1, ensure_ascii=False)
-print('stats.json:', out['queue'], 'posts', len(posts), 'followers', followers)
+print('stats.json:', out['queue']['pending'], 'pending, posts', len(posts), 'thumbs', sum(1 for p in posts if p.get('thumb')))
