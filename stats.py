@@ -16,15 +16,18 @@ CONTENT = json.load(open('content_map.json')) if os.path.exists('content_map.jso
 
 
 def small_jpeg(url, width):
-    """Download an image and shrink it to a small JPEG data URI (ffmpeg is on GitHub's runners)."""
+    """Download an image and shrink it to a small JPEG data URI (Pillow, installed by stats.yml)."""
     if not url:
         return None
     try:
-        with tempfile.TemporaryDirectory() as d:
-            src, dst = os.path.join(d, 'in'), os.path.join(d, 'out.jpg')
-            urllib.request.urlretrieve(url, src)
-            subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', src, '-vf', f'scale={width}:-2', '-q:v', '7', dst], check=True)
-            return 'data:image/jpeg;base64,' + base64.b64encode(open(dst, 'rb').read()).decode()
+        import io
+        from PIL import Image
+        with urllib.request.urlopen(url, timeout=30) as r:
+            im = Image.open(io.BytesIO(r.read())).convert('RGB')
+        im.thumbnail((width, width * 2))
+        buf = io.BytesIO()
+        im.save(buf, 'JPEG', quality=72, optimize=True)
+        return 'data:image/jpeg;base64,' + base64.b64encode(buf.getvalue()).decode()
     except Exception as e:
         print('thumbnail failed:', e)
         return None
