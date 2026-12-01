@@ -1,0 +1,76 @@
+name: Clock
+
+# GitHub runs scheduled workflows hours late (or not at all) on this account, so this clock keeps
+# its own time: it waits until each posting time, wakes post.yml (a 'tick'; slot.py makes sure each
+# posting time posts once), and before it ends (GitHub stops a job after 6 hours) it starts its next run.
+# The schedule below only restarts the clock if the chain ever breaks; extra clocks just queue up.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '13 */4 * * *'
+
+permissions:
+  contents: write   # send the tick (repository_dispatch)
+  actions: write    # start the next clock run
+
+concurrency:
+  group: clock
+  cancel-in-progress: false
+
+jobs:
+  clock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - name: Wait for posting times and wake the poster
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          SLOTS: '11:47,16:47,20:47'
+        run: |
+          python3 - <<'EOF'
+          import datetime, os, subprocess, time
+          start = time.time()
+          LIMIT = 5 * 3600 + 30 * 60          # hand over to the next run after 5.5 hours
+
+          def utcnow():
+              return datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None)
+
+          def next_slot():
+              now = utcnow()
+              times = []
+              for day in (0, 1):
+                  base = now + datetime.timedelta(days=day)
+                  for s in os.environ['SLOTS'].split(','):
+                      h, m = map(int, s.split(':'))
+                      t = base.replace(hour=h, minute=m, second=0, microsecond=0)
+                      if t > now:
+                          times.append(t)
+              return min(times)
+
+          def tick():
+              r = subprocess.run(['gh', 'api', f"repos/{os.environ['REPO']}/dispatches", '-f', 'event_type=tick'],
+                                 capture_output=True, text=True)
+              print(utcnow().strftime('%H:%M'), 'tick', 'sent' if r.returncode == 0 else r.stderr.strip(), flush=True)
+
+          tick()   # catch up straight away if a posting time was missed
+          while True:
+              t = next_slot()
+              wait = (t - utcnow()).total_seconds() + 60
+              if time.time() - start + wait > LIMIT:
+                  break
+              print('next posting time', t.strftime('%Y-%m-%d %H:%M'), 'UTC, waiting', int(wait // 60), 'min', flush=True)
+              time.sleep(wait)
+              tick()
+              time.sleep(20 * 60)   # second wake-up 20 min later in case the first one didn't start
+              tick()
+          left = LIMIT - (time.time() - start)
+          if left > 0:
+              time.sleep(left)
+          EOF
+
+      - name: Start the next clock run
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run clock.yml -R "${{ github.repository }}" --ref main
