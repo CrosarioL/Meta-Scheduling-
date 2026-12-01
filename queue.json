@@ -642,6 +642,11 @@
    },
    "ig_comment": {
     "id": "18122614096771375"
+   },
+   "trial": {
+    "id": "18099681104161515",
+    "permalink": "https://www.instagram.com/reel/DgZ6cGShCnP/",
+    "tries": 1
    }
   },
   "posted_at": "2026-11-30T22:28:20Z"
@@ -650,9 +655,27 @@
   "file": "v3_1iZ1lZia.mp4",
   "caption": "Is your phone breaking your pillars?\n\nNo adhkar, no nawafil, no daily Quran, and it all starts with \"just 5 more minutes\" of scrolling. Comment YES and I'll send you HayatTime.\n\n#hayattime #islam #salah #muslimtiktok #islamicreminder #dua",
   "comment": "Comment YES 👇 and I'll DM you HayatTime",
-  "status": "pending",
+  "status": "posted",
   "priority": 4,
   "sha256": "ec1a74e33e96864854f36a98df49815b6fd0bb3195d2b7ae649db825adbf2efc",
-  "trial_file": "trial_v3_1iZ1lZia.mp4"
+  "trial_file": "trial_v3_1iZ1lZia.mp4",
+  "results": {
+   "fb": {
+    "id": "4089662181330296",
+    "permalink": "https://www.facebook.com/reel/4089662181330296/"
+   },
+   "ig": {
+    "id": "18137539228778774",
+    "permalink": "https://www.instagram.com/reel/DgZ6UahzF2T/"
+   },
+   "tt": {
+    "error": "init failed: {\"code\": \"unaudited_client_can_only_post_to_private_accounts\", \"message\": \"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\", \"log_id\": \"202612011950547BDCF6FB5C723972188E\"}",
+    "tries": 1
+   },
+   "ig_comment": {
+    "id": "17955881160302716"
+   }
+  },
+  "posted_at": "2026-12-01T12:05:56Z"
  }
 ]
