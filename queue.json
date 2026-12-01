@@ -569,6 +569,11 @@
    },
    "ig_comment": {
     "id": "18137204410741888"
+   },
+   "trial": {
+    "id": "18112163702459232",
+    "permalink": "https://www.instagram.com/reel/Dga4Nbhp4aN/",
+    "tries": 1
    }
   },
   "posted_at": "2026-12-01T17:05:42Z"
@@ -577,10 +582,24 @@
   "file": "sixthings_v1_newmix.mp4",
   "caption": "Send this to someone carrying a lot right now. Comment YES if you want the app that locks your phone until you've prayed.\n\n#hayattime #islam #salah #muslimtiktok #islamicreminder #dua",
   "comment": "Comment YES 👇 and I'll DM you HayatTime",
-  "status": "pending",
+  "status": "posted",
   "priority": 3,
   "sha256": "9e98ae8a523cd0fa8a556334977fc3d486334dcb71efdb42f1003e088e636cb7",
-  "trial_file": "trial_sixthings_v1_newmix.mp4"
+  "trial_file": "trial_sixthings_v1_newmix.mp4",
+  "results": {
+   "fb": {
+    "id": "1841100400427647",
+    "permalink": "https://www.facebook.com/reel/1841100400427647/"
+   },
+   "ig": {
+    "id": "18177277282457883",
+    "permalink": "https://www.instagram.com/reel/Dga4FDNIYC3/"
+   },
+   "ig_comment": {
+    "id": "18104933102454437"
+   }
+  },
+  "posted_at": "2026-12-01T21:05:41Z"
  },
  {
   "file": "v1_1_ssTBuS.mp4",
