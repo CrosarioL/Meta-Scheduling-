@@ -1,6 +1,6 @@
 {
  "brand": "HayatTime",
- "updated": "2026-12-01T11:53:57Z",
+ "updated": "2026-12-01T12:04:14Z",
  "slots_utc": [
   "11:47",
   "16:47",
@@ -15,6 +15,29 @@
    "The masjid's roof stood on palm-trunk pillars (Bukhari 3585). When the minbar was made, the trunk th",
    "He scrolled past every adhan.",
    "Allah divided mercy into 100 parts, each as vast as the space between the heavens and the earth (Mus"
+  ],
+  "pending_formats": [
+   "Prophet story",
+   "Story / POV",
+   "Fact & number",
+   "Fact & number",
+   "Visual metaphor",
+   "Quiz / question",
+   "Prophet story",
+   "Visual metaphor",
+   "Fact & number",
+   "Story / POV",
+   "Story / POV",
+   "Story / POV",
+   "Story / POV",
+   "Story / POV",
+   "Visual metaphor",
+   "Listicle",
+   "Listicle",
+   "Listicle",
+   "Listicle",
+   "Listicle",
+   "Visual metaphor"
   ]
  },
  "platforms": {
@@ -28,6 +51,7 @@
    "username": "hayattime.app",
    "followers": 26398
   },
+  "avatar": null,
   "facebook": {
    "name": "Hayat Time App",
    "followers": 11
@@ -39,6 +63,9 @@
    "posted_at": "2026-11-30T22:28:20Z",
    "status": "posted",
    "hook": "Then we ask why life feels so tight...",
+   "idea": "Pillars",
+   "format": "Visual metaphor",
+   "thumb": null,
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgYczEqO4ta/",
@@ -62,6 +89,9 @@
    "posted_at": "2026-11-30T02:32:08Z",
    "status": "posted",
    "hook": "Which pillar did you let fall first? 💔",
+   "idea": "Pillars",
+   "format": "Visual metaphor",
+   "thumb": null,
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgWT2KyBaIp/",
@@ -95,6 +125,9 @@
    "posted_at": "2026-11-29T19:52:22Z",
    "status": "posted",
    "hook": "Half this list happens at salah. Comment YES and I'll send you the app that makes sure I don't miss it.",
+   "idea": "6 things that erase sins",
+   "format": "Listicle",
+   "thumb": null,
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgVmFvEqwZv/",
@@ -128,6 +161,9 @@
    "posted_at": "2026-11-29T01:59:05Z",
    "status": "posted",
    "hook": "How many did you get today? Drop your number, then comment YES and I'll DM you HayatTime.",
+   "idea": "6 things that erase sins",
+   "format": "Listicle",
+   "thumb": null,
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgTrRcvKi8A/",
@@ -161,6 +197,9 @@
    "posted_at": "2026-11-28T19:27:15Z",
    "status": "posted",
    "hook": "Which number surprised you? Comment YES and I'll send you the app that locks my phone at every salah.",
+   "idea": "6 things that erase sins",
+   "format": "Listicle",
+   "thumb": null,
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgS-bYphT2j/",
@@ -194,6 +233,9 @@
    "posted_at": "2026-11-28T06:09:15Z",
    "status": "posted",
    "hook": "Comment YES and I'll send you HayatTime. Your phone locks at every adhan and only unlocks once you've prayed.",
+   "idea": "6 things that erase sins",
+   "format": "Listicle",
+   "thumb": null,
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgRjGv8hTlO/",
@@ -227,6 +269,9 @@
    "posted_at": "2026-11-27T18:36:34Z",
    "status": "posted",
    "hook": "He couldn’t wait to retire.",
+   "idea": "Saving it for retirement",
+   "format": "Story / POV",
+   "thumb": null,
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgQVaAzOGP3/",
@@ -260,6 +305,9 @@
    "posted_at": "2026-11-27T03:22:33Z",
    "status": "posted",
    "hook": "Alone: 1. Congregation: 27× (Bukhari 645). The Prophet's ﷺ masjid: 1,000 (Bukhari 1190). Masjid al-Haram: 100,000 (Ibn Majah 1406, graded sa",
+   "idea": "Prayer multiplier",
+   "format": "Fact & number",
+   "thumb": null,
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgOs4tvxco6/",
@@ -293,6 +341,9 @@
    "posted_at": "2026-11-26T18:42:16Z",
    "status": "posted",
    "hook": "You’ve shared this. He ﷺ never said it.",
+   "idea": "Real or fake hadith",
+   "format": "Quiz / question",
+   "thumb": null,
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgNxRl-B6PL/",
@@ -326,6 +377,9 @@
    "posted_at": "2026-11-26T03:18:17Z",
    "status": "posted",
    "hook": "\"If there was a river at your door and you bathed in it five times a day, would any dirt remain?\" (Bukhari 528). The five prayers wipe away ",
+   "idea": "Five showers",
+   "format": "Hadith reminder",
+   "thumb": null,
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgMHhoPJPCH/",
@@ -359,6 +413,9 @@
    "posted_at": "2026-11-25T18:53:32Z",
    "status": "posted",
    "hook": "He walked away from Allah. One notification at a time.",
+   "idea": "Walked away from Allah",
+   "format": "Story / POV",
+   "thumb": null,
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgLNxWno_X3/",
@@ -392,6 +449,9 @@
    "posted_at": "2026-11-25T03:54:18Z",
    "status": "posted",
    "hook": "The people of Makkah asked for a sign, and the Prophet ﷺ showed them the moon split in two, with Mount Hira between the halves (Bukhari 3868",
+   "idea": "Moon split",
+   "format": "Prophet story",
+   "thumb": null,
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgJm3k4Jttb/",
@@ -425,6 +485,9 @@
    "posted_at": "2026-11-24T19:46:06Z",
    "status": "posted",
    "hook": "He was saving the Quran for retirement. He was 41.",
+   "idea": "Saving it for retirement",
+   "format": "Story / POV",
+   "thumb": null,
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgIu9x7iYWk/",
@@ -456,6 +519,9 @@
    "posted_at": "2026-11-24T05:02:21Z",
    "status": "posted",
    "hook": "Muslims share these every day. Half of them are fake.",
+   "idea": "Real or fake hadith",
+   "format": "Quiz / question",
+   "thumb": null,
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgHJ2mij7JN/",
@@ -487,6 +553,9 @@
    "posted_at": "2026-11-23T20:38:25Z",
    "status": "posted",
    "hook": "You touch your phone 2,617 times a day (dscout study, 2016). Heavy users: 5,427.",
+   "idea": "2,617 touches",
+   "format": "Fact & number",
+   "thumb": null,
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgGQMQwjaj2/",
@@ -520,6 +589,9 @@
    "posted_at": "2026-11-22T22:51:16Z",
    "status": "posted",
    "hook": "When you die, your deeds stop. Except three.",
+   "idea": "Still paying you",
+   "format": "Hadith reminder",
+   "thumb": null,
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgD6pcBgPy-/"
@@ -538,6 +610,9 @@
    "posted_at": "2026-11-22T16:44:55Z",
    "status": "posted",
    "hook": "Allah gave you 24 hours today. Here's what we give back.",
+   "idea": "24 hours",
+   "format": "Fact & number",
+   "thumb": null,
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgDQsNPH246/"
@@ -556,6 +631,9 @@
    "posted_at": "2026-11-22T00:43:57Z",
    "status": "posted",
    "hook": "The dua said from inside a whale. And it still works for you. Save this one.",
+   "idea": "Dua inside the whale",
+   "format": "Prophet story",
+   "thumb": null,
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgBiwrTjJeq/"
@@ -574,6 +652,9 @@
    "posted_at": "2026-11-21T20:45:32Z",
    "status": "posted",
    "hook": "You already know Question 1 of your final exam.",
+   "idea": "Final exam",
+   "format": "Quiz / question",
+   "thumb": null,
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgBHaT9idDo/"
@@ -592,6 +673,9 @@
    "posted_at": "2026-11-21T14:02:36Z",
    "status": "posted",
    "hook": "You've been away a long time. The way back feels so far.",
+   "idea": "He comes running",
+   "format": "Hadith reminder",
+   "thumb": null,
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgAZa6kgZuG/"
