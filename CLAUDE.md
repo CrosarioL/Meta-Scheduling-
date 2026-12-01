@@ -27,6 +27,7 @@ Facebook posts automatically get `fb_link_line` from `brand.json` as the FIRST l
 - Videos must be under 95 MB.
 
 ## TikTok
+- Until TikTok approves the app, `tiktok.mode` is `draft`: each video lands in the TikTok inbox (notification) and you finish the post in the app, where it can go public. Direct posting from an unaudited app only works for private accounts (error `unaudited_client_can_only_post_to_private_accounts`).
 - Same TikTok developer app as Stack Science ("Tiktok Scheduler"), its own sign-in: run `python3 tiktok_auth.py CrosarioL/Meta-Scheduling-` in your own Terminal (saves `TIKTOK_CLIENT_KEY`, `TIKTOK_CLIENT_SECRET`, `TIKTOK_REFRESH_TOKEN` as repository secrets; lasts 365 days). Never put these in a file or chat.
 - `brand.json` `tiktok.privacy` must stay `SELF_ONLY` until TikTok approves the app, then `PUBLIC_TO_EVERYONE`.
 - TikTok has no comment-to-DM, so the "Comment APP/YES ..." part of the caption is swapped for `tiktok.cta` (link in bio). A queue entry may set its own `tiktok_caption`.

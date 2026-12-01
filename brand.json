@@ -5,7 +5,7 @@
  "trials": true,
  "facebook": true,
  "tiktok": {
-  "mode": "direct",
+  "mode": "draft",
   "privacy": "SELF_ONLY",
   "cta": "Get HayatTime from the link in our bio 🔗"
  }

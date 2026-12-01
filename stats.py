@@ -132,7 +132,7 @@ out = {
               'next_up': [q['caption'].split('\n')[0][:100] for q in Q if q.get('status') == 'pending'][:3],
               'pending_formats': [CONTENT.get(q['file'], {}).get('format', 'Untagged') for q in Q if q.get('status') == 'pending']},
     'platforms': {'instagram': True, 'trials': BRAND.get('trials', True), 'facebook': BRAND.get('facebook', True),
-                  'tiktok': (BRAND.get('tiktok') or {}).get('privacy') if BRAND.get('tiktok') else None},
+                  'tiktok': (('DRAFT' if BRAND['tiktok'].get('mode') == 'draft' else BRAND['tiktok'].get('privacy')) if BRAND.get('tiktok') else None)},
     'followers': followers,
     'posts': posts[:40],
 }
