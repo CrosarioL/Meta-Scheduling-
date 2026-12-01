@@ -206,6 +206,8 @@ def main():
         ig_live_at = time.time()
     # TikTok (optional): only when brand.json has "tiktok" and the TIKTOK_* secrets exist. Never blocks IG/FB.
     tt = BRAND.get('tiktok')
+    if tt and tt.get('mode') == 'studio':
+        tt = None   # TikTok is scheduled by hand in TikTok Studio (see CLAUDE.md), not by this script
     if tt and tiktok.configured() and 'id' not in res.get('tt', {}) and res.get('tt', {}).get('tries', 0) < 2:
         tries = res.get('tt', {}).get('tries', 0) + 1
         try:

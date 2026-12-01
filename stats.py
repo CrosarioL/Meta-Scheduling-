@@ -130,6 +130,9 @@ for n, q in enumerate(posted):
                 entry.update(fb_numbers(r['id']))
         if r or key in ('ig', 'fb'):
             p[label] = entry
+    ts = q.get('tiktok_studio')
+    if ts:
+        p['tiktok'] = {'ok': True, 'scheduled_for': ts.get('scheduled_for'), **({'link': ts['link']} if str(ts.get('link', '')).startswith('https://') else {})}
     posts.append(p)
 
 followers = {}
@@ -164,7 +167,8 @@ out = {
               'upcoming': upcoming,
               'pending_formats': [CONTENT.get(q['file'], {}).get('format', 'Untagged') for q in Q if q.get('status') == 'pending']},
     'platforms': {'instagram': True, 'trials': BRAND.get('trials', True), 'facebook': BRAND.get('facebook', True),
-                  'tiktok': (('DRAFT' if BRAND['tiktok'].get('mode') == 'draft' else BRAND['tiktok'].get('privacy')) if BRAND.get('tiktok') else None)},
+                  'tiktok': ({'draft': 'DRAFT', 'studio': 'STUDIO'}.get(BRAND['tiktok'].get('mode'), BRAND['tiktok'].get('privacy')) if BRAND.get('tiktok') else None),
+                  'tiktok_scheduled': sum(1 for q in Q if q.get('tiktok_studio'))},
     'followers': followers,
     'posts': posts[:40],
 }

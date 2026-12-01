@@ -26,11 +26,11 @@ Facebook posts automatically get `fb_link_line` from `brand.json` as the FIRST l
 - Do not change the trial logic in `post.py` (trials use the public video link; the repo must stay public for that).
 - Videos must be under 95 MB.
 
-## TikTok
-- Until TikTok approves the app, `tiktok.mode` is `draft`: each video lands in the TikTok inbox (notification) and you finish the post in the app, where it can go public. Direct posting from an unaudited app only works for private accounts (error `unaudited_client_can_only_post_to_private_accounts`).
-- Same TikTok developer app as Stack Science ("Tiktok Scheduler"), its own sign-in: run `python3 tiktok_auth.py CrosarioL/Meta-Scheduling-` in your own Terminal (saves `TIKTOK_CLIENT_KEY`, `TIKTOK_CLIENT_SECRET`, `TIKTOK_REFRESH_TOKEN` as repository secrets; lasts 365 days). Never put these in a file or chat.
-- `brand.json` `tiktok.privacy` must stay `SELF_ONLY` until TikTok approves the app, then `PUBLIC_TO_EVERYONE`.
-- TikTok has no comment-to-DM, so the "Comment APP/YES ..." part of the caption is swapped for `tiktok.cta` (link in bio). A queue entry may set its own `tiktok_caption`.
+## TikTok (scheduled in TikTok Studio, not by the scripts)
+- TikTok's API only posts publicly from an app TikTok has approved, and its rules exclude tools for your own accounts ("Apps must not be for private or personal use"). So `brand.json` `tiktok.mode` is `studio`: `post.py` skips TikTok entirely.
+- Whenever videos are queued, also schedule each one in TikTok Studio (https://www.tiktok.com/tiktokstudio/upload) with Claude in Chrome, in the Chrome profile that has the US proxy and both TikTok logins saved (switch accounts from the profile menu). Upload the file from `videos/`, caption = the TikTok version (swap the "Comment YES ..." part for `tiktok.cta`, or the entry's `tiktok_caption`), "When to post" = Schedule, at the same slot time the video gets on Instagram (posting order: partial first, then highest `priority`, then queue order; Studio allows 15 min to 10 days ahead).
+- After scheduling, record it on the queue entry: `"tiktok_studio": {"scheduled_for": "<ISO UTC>", "account": "<username>"}` (add `"link"` once it is live), commit and push. Posting HQ counts these.
+- The old API code (`tiktok.py`, modes `draft`/`direct`) still works if the app is ever approved; the `TIKTOK_*` secrets stay.
 
 ## Posting HQ (dashboard)
 - `stats.yml` runs `stats.py` (read-only) after every post and every 6 hours and commits `stats.json`: Instagram/trial/Facebook numbers, thumbnails, queue, idea + format per video.
