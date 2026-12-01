@@ -38,7 +38,15 @@ def ig_numbers(media_id):
 def fb_numbers(video_id):
     r = get(f'{video_id}/video_insights', metric='blue_reels_play_count,post_video_likes_by_reaction_type')
     if 'error' in r:
-        return {'error': r['error']}
+        # token without read_insights: fall back to the public counts on the video itself
+        v = get(video_id, fields='views,likes.summary(true).limit(0),comments.summary(true).limit(0)')
+        if 'error' in v:
+            return {'error': 'Facebook numbers need the read_insights permission on the token'}
+        out = {'likes': v.get('likes', {}).get('summary', {}).get('total_count'),
+               'comments': v.get('comments', {}).get('summary', {}).get('total_count')}
+        if 'views' in v:
+            out['views'] = v['views']
+        return out
     out = {}
     for m in r.get('data', []):
         v = (m.get('values') or [{}])[0].get('value', 0)
@@ -68,7 +76,7 @@ for n, q in enumerate(posted):
                 entry.update(ig_numbers(r['id']))
             elif key == 'fb':
                 entry.update(fb_numbers(r['id']))
-        if r or key != 'trial' or BRAND.get('trials', True):
+        if r or key in ('ig', 'fb'):
             p[label] = entry
     posts.append(p)
 
