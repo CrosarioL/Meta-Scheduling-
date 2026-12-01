@@ -553,11 +553,25 @@
   "file": "sixthings_v5.mp4",
   "caption": "Don't walk past the river. Comment YES and I'll send you HayatTime straight to your DMs.\n\n#hayattime #islam #salah #muslimtiktok #islamicreminder #dua",
   "comment": "Comment YES 👇 and I'll DM you HayatTime",
-  "status": "pending",
+  "status": "posted",
   "priority": 3,
   "sha256": "2a698fa8eb9cd02f0b3ba414f8ff145e80e0317f8c3ebfb33fbf0749e368caaa",
   "note": "vocal nasheed mixed under the voice",
-  "trial_file": "trial_sixthings_v5.mp4"
+  "trial_file": "trial_sixthings_v5.mp4",
+  "results": {
+   "fb": {
+    "id": "1143132584999303",
+    "permalink": "https://www.facebook.com/reel/1143132584999303/"
+   },
+   "ig": {
+    "id": "18196655758406534",
+    "permalink": "https://www.instagram.com/reel/DgacnS9oq5T/"
+   },
+   "ig_comment": {
+    "id": "18137204410741888"
+   }
+  },
+  "posted_at": "2026-12-01T17:05:42Z"
  },
  {
   "file": "sixthings_v1_newmix.mp4",
@@ -674,6 +688,11 @@
    },
    "ig_comment": {
     "id": "17955881160302716"
+   },
+   "trial": {
+    "id": "18199483192392696",
+    "permalink": "https://www.instagram.com/reel/Dgacvp6RSTz/",
+    "tries": 1
    }
   },
   "posted_at": "2026-12-01T12:05:56Z"
