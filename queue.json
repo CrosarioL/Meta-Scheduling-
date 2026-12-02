@@ -709,6 +709,11 @@
    },
    "ig_comment": {
     "id": "18116014448159678"
+   },
+   "trial": {
+    "id": "18191722735384830",
+    "permalink": "https://www.instagram.com/reel/Dgdc_E1NDQN/",
+    "tries": 1
    }
   },
   "posted_at": "2026-12-02T17:19:12Z"
@@ -717,14 +722,28 @@
   "file": "v3_1vjXe1An.mp4",
   "caption": "Send this to someone who needs it tonight.\n\nWe drop the small acts one by one, then wonder why everything feels so tight (Ta-Ha 20:124). Comment YES and I'll DM you HayatTime, the app that locks your phone at every adhan.\n\n#hayattime #islam #salah #muslimtiktok #islamicreminder #dua",
   "comment": "Comment YES 👇 and I'll DM you HayatTime",
-  "status": "pending",
+  "status": "posted",
   "priority": 2,
   "sha256": "4579ea73a8e52ceea8533f254c3871c0d930679e6cf704f20bc6144b87e1264d",
   "trial_file": "trial_v3_1vjXe1An.mp4",
   "tiktok_studio": {
    "scheduled_for": "2026-12-02T20:50:00Z",
    "account": "hayattime"
-  }
+  },
+  "results": {
+   "fb": {
+    "id": "4568134533428351",
+    "permalink": "https://www.facebook.com/reel/4568134533428351/"
+   },
+   "ig": {
+    "id": "18122812556102094",
+    "permalink": "https://www.instagram.com/reel/Dgdc2tGBTE9/"
+   },
+   "ig_comment": {
+    "id": "18082837406727492"
+   }
+  },
+  "posted_at": "2026-12-02T21:05:32Z"
  },
  {
   "file": "v1_1-U2Fo_v.mp4",
