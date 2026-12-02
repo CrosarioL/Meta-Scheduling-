@@ -55,6 +55,15 @@ def next_order():
     return [Q[k] for k in part + pend]
 
 
+def hook_of(caption, n=140):
+    """First real line of the caption, skipping a leading CTA line like "🔗 Comment YES for the link"."""
+    for line in caption.split('\n'):
+        t = line.strip()
+        if t and not t.startswith('🔗') and not t.lower().startswith('comment '):
+            return t[:n]
+    return caption.split('\n')[0][:n]
+
+
 def idea_of(fname):
     stem = re.sub(r'\.mp4$', '', fname)
     return re.sub(r'(_v\d+.*|_newmix)$', '', stem)
@@ -110,7 +119,7 @@ for n, q in enumerate(posted):
     res = q.get('results') or {}
     c = CONTENT.get(q['file'], {})
     p = {'file': q['file'], 'posted_at': q.get('posted_at'), 'status': q['status'],
-         'hook': q['caption'].split('\n')[0][:140],
+         'hook': hook_of(q['caption']),
          'idea': c.get('idea') or idea_of(q['file']), 'format': c.get('format') or 'Untagged'}
     ig_id = (res.get('ig') or {}).get('id')
     if TOKEN and ig_id and n < 30:
@@ -148,7 +157,7 @@ if TOKEN:
 upcoming = []
 for n, q in enumerate(next_order()[:9]):
     c = CONTENT.get(q['file'], {})
-    u = {'file': q['file'], 'hook': q['caption'].split('\n')[0][:140],
+    u = {'file': q['file'], 'hook': hook_of(q['caption']),
          'idea': c.get('idea') or idea_of(q['file']), 'format': c.get('format') or 'Untagged'}
     if n < 6 and os.path.exists(os.path.join('videos', q['file'])):
         u['thumb'] = frame_jpeg(os.path.join('videos', q['file']))
