@@ -645,6 +645,11 @@
    },
    "ig_comment": {
     "id": "18104933102454437"
+   },
+   "trial": {
+    "id": "18089331449319972",
+    "permalink": "https://www.instagram.com/reel/DgcfLaitSB6/",
+    "tries": 1
    }
   },
   "posted_at": "2026-12-01T21:05:41Z"
@@ -653,14 +658,28 @@
   "file": "v1_1_ssTBuS.mp4",
   "caption": "No night prayer. No nawafil. No adhkar. No wonder it feels heavy.\n\nRebuild one pillar today. Comment YES and I'll send you the app that locks your phone until you've prayed.\n\n#hayattime #islam #salah #muslimtiktok #islamicreminder #dua",
   "comment": "Comment YES 👇 and I'll DM you HayatTime",
-  "status": "pending",
+  "status": "posted",
   "priority": 2,
   "sha256": "56fa8ea61d609e2d03c9f6702347ce7a51987b2cc4731f9d9177e1bbd4c14eb7",
   "trial_file": "trial_v1_1_ssTBuS.mp4",
   "tiktok_studio": {
    "scheduled_for": "2026-12-02T11:50:00Z",
    "account": "hayattime"
-  }
+  },
+  "results": {
+   "fb": {
+    "id": "4090080271295236",
+    "permalink": "https://www.facebook.com/reel/4090080271295236/"
+   },
+   "ig": {
+    "id": "17914354293578014",
+    "permalink": "https://www.instagram.com/reel/DgcfHAth7LN/"
+   },
+   "ig_comment": {
+    "id": "18156387475537037"
+   }
+  },
+  "posted_at": "2026-12-02T12:05:26Z"
  },
  {
   "file": "v2_1UNo0Pcn.mp4",
