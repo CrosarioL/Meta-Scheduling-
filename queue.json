@@ -677,6 +677,11 @@
    },
    "ig_comment": {
     "id": "18156387475537037"
+   },
+   "trial": {
+    "id": "17947072857377367",
+    "permalink": "https://www.instagram.com/reel/DgdDJr3hAkh/",
+    "tries": 1
    }
   },
   "posted_at": "2026-12-02T12:05:26Z"
@@ -685,14 +690,28 @@
   "file": "v2_1UNo0Pcn.mp4",
   "caption": "Save this for the next time your chest feels tight 🤍\n\n\"Surely in the remembrance of Allah do hearts find comfort\" (Ar-Ra'd 13:28). Comment YES and I'll send you the app that helps me protect my salah.\n\n#hayattime #islam #salah #muslimtiktok #islamicreminder #dua",
   "comment": "Comment YES 👇 and I'll DM you HayatTime",
-  "status": "pending",
+  "status": "posted",
   "priority": 2,
   "sha256": "2f60a46c8883cfbdc1fdee40dd8f32cd8decdb3d11a1aa107e5ae640f9fc0ace",
   "trial_file": "trial_v2_1UNo0Pcn.mp4",
   "tiktok_studio": {
    "scheduled_for": "2026-12-02T16:50:00Z",
    "account": "hayattime"
-  }
+  },
+  "results": {
+   "fb": {
+    "id": "986353927529185",
+    "permalink": "https://www.facebook.com/reel/986353927529185/"
+   },
+   "ig": {
+    "id": "18348941101250089",
+    "permalink": "https://www.instagram.com/reel/DgdC8QLz5Tt/"
+   },
+   "ig_comment": {
+    "id": "18116014448159678"
+   }
+  },
+  "posted_at": "2026-12-02T17:19:12Z"
  },
  {
   "file": "v3_1vjXe1An.mp4",
