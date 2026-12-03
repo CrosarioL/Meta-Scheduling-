@@ -1,6 +1,6 @@
 {
  "brand": "HayatTime",
- "updated": "2026-12-03T15:20:55Z",
+ "updated": "2026-12-03T15:46:22Z",
  "slots_utc": [
   "11:47",
   "16:47",
@@ -125,8 +125,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgfD6wOqZhd/",
-    "views": 123,
-    "reach": 102,
+    "views": 127,
+    "reach": 108,
     "likes": 1,
     "comments": 1,
     "shares": 0,
@@ -164,12 +164,12 @@
    "trial": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgfECm3BV6H/",
-    "views": 426,
-    "reach": 353,
+    "views": 450,
+    "reach": 403,
     "likes": 26,
     "comments": 0,
-    "shares": 1,
-    "saved": 4
+    "shares": 2,
+    "saved": 6
    },
    "facebook": {
     "ok": true,
@@ -204,7 +204,7 @@
     "ok": true,
     "link": "https://www.instagram.com/reel/Dgdc_E1NDQN/",
     "views": 568,
-    "reach": 516,
+    "reach": 519,
     "likes": 44,
     "comments": 0,
     "shares": 4,
@@ -232,9 +232,9 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgcfHAth7LN/",
-    "views": 795,
-    "reach": 665,
-    "likes": 58,
+    "views": 807,
+    "reach": 667,
+    "likes": 59,
     "comments": 1,
     "shares": 11,
     "saved": 14
@@ -341,7 +341,7 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgZ6UahzF2T/",
-    "views": 1526,
+    "views": 1529,
     "reach": 1339,
     "likes": 104,
     "comments": 1,
@@ -351,8 +351,8 @@
    "trial": {
     "ok": true,
     "link": "https://www.instagram.com/reel/Dgacvp6RSTz/",
-    "views": 1494,
-    "reach": 1301,
+    "views": 1524,
+    "reach": 1314,
     "likes": 92,
     "comments": 1,
     "shares": 36,
@@ -486,7 +486,7 @@
     "ok": true,
     "link": "https://www.instagram.com/reel/DgTrRcvKi8A/",
     "views": 440,
-    "reach": 374,
+    "reach": 375,
     "likes": 13,
     "comments": 4,
     "shares": 6,
