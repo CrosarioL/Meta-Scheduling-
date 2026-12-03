@@ -1,29 +1,22 @@
 {
  "brand": "HayatTime",
- "updated": "2026-12-03T16:32:41Z",
+ "updated": "2026-12-03T17:07:55Z",
  "slots_utc": [
   "11:47",
   "16:47",
   "20:47"
  ],
- "last_slot": "2026-12-03T11:47",
+ "last_slot": "2026-12-03T16:47",
  "queue": {
-  "pending": 14,
-  "posted": 27,
+  "pending": 13,
+  "posted": 28,
   "partial": 0,
   "next_up": [
-   "He scrolled past every adhan.",
    "Allah divided mercy into 100 parts, each as vast as the space between the heavens and the earth (Mus",
-   "The last person to enter Jannah gets the world and ten times more (Muslim 186). A tree whose shade t"
+   "The last person to enter Jannah gets the world and ten times more (Muslim 186). A tree whose shade t",
+   "The row forms 5 times a day. Are you in it?"
   ],
   "upcoming": [
-   {
-    "file": "W3_Walked_Away_Quran_Dosari.mp4",
-    "hook": "He scrolled past every adhan.",
-    "idea": "Walked away from Allah",
-    "format": "Story / POV",
-    "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAgABQQFAAAD//gAPTGF2YzYzLjEuMTAyAP/bAEMACA4OEA4QExMTExMTFhUWFxcXFhYWFhcXFxkZGR0dHRkZGRcXGRkcHB0dICEgHh4dHiEhIyMjKiooKDExMjw8SP/EAIIAAQACAwEBAQAAAAAAAAAAAAABAgQDBQYHCAEBAQEBAQEAAAAAAAAAAAAAAAEDAgQFEAACAQMCAwQHBwUBAAAAAAAAAQIDERIEITEFBkEiYTKBclFxQiViJBNzM1LBI6GyFJGCUxEBAQEBAAMBAQEAAAAAAAAAAAERQSECgSKxkf/AABEIANYAeAMBIgACEQADEQD/2gAMAwEAAhEDEQA/APh0OJE+Jen5iKnmNHDQQWICIAAAEgCASAIAAAAAAABmUfMVq+Y3UPOVr+dgYZBYgCASAIBJbFtXs7e22wFAWs7XtsQBAJIAEEgCASAOnpl3ymo/MZu0i/kK6n8xhXOILFSoy6FRUnNtXyp1IemSsr7rYy69ajVUWoPL+NSb/TCEI2jae26fHjtujknRprTYLNzyale3wtXxVsd1LZXvs3wA3yq6S7caTtZ92XFSy2tJSW2O3DZ7mVHU6WMXDCpg28krd5Nr6tnikn47mhQ0jdk6j3jur7RablNxw+B2ur8L7mJTjp5KeU3F37i3e3Ze0f68fA4tyb5+eVZEqtB08IxtlOm5bWj3XNfrbScZLbsae5vlU0UZSX3TdpWWPCSUnunm+Mdu3dXLVJaSrKN5Y2fYmu63Jv4OK2scyrGjivu5O/xJ332jw7q7cvQjP199z8+0+eP9dZnY1VpU5STpxxWMVbxSV3xfF7mMAbuEEFgBUEgDv8vjlWt4GvXRxrNHU5RHLUW8DTzSOOpkcq84a2bma2dI1gsCoqCwAqCwAqCwAqCwAqCQFe+5DHLV+gx+dRx1k0dfpqOWut9LMXqCNtfNeCM+rx4ZmpmQzQzVy1gsCioLACoLACoLACoLACoLAD6z0pC/MF6rMLqeOPMqnuR1uko/MP8AhmJ1RH5nU9yMOu+PmskYzM6UTDkjaOGoEg6EAkAQCQBAJAEAkAQCQB9r6Tj9vfqMxOp4/MZ+qjrdKx+2y/DZidTR+YS9WJ5N8tnzCUTBlE7UomBOJtKzrlNGszWjHaNXLUCQVFoRc5RiuMmlwvxduHafR+e8l0fLqFGVCrOU5SxlGUovJW3mkksbPa3ieN5bHPX6SPtr0v70e21EdFKq9bVkvu9Tk40oKTkqq2qb7Rioy727u7rYSb7SbhbkvXzNqxUyqtr7GMUQCQQQCQB9/wCl421kvw2YvUi+3v1Ind6bo46icvo/cxuoqN9Xl7YI+fv9ep8plE500dypGxy5o2jiuU0YskdCSMORtGTBZBeRQ1cvTcipyq800iismqmXognL9jmLUzhQq6eUbqU1NXunSqR2bXrLuyXu9h1dO5aLQ1dQnjV1DVCg+3CLUq1ReF1GF/FmrmsVOtDVQVoaumq1lwVTy1Y+iom/c0c9V50gA6QAAAAAfq3kzpU3NuUY3ikrte00c5dOpUTUovu22afaeFoanFEV9Rkj5XMetwdSkn2HAmZlaeTOXI3jitEkYckb5GHI3jKtEjZRjTlVgqs3TpuSzmlk4x7WkuLtwMaRQ1cuxrdT/l1soxwpwSp0af8A50o+WPv7ZPtk2zJhUhU5fUozklOhVVWjf4o1LRqwX+oz9DPPADYDWCo2A1gDYDWAPbRrNFpVmzk5FsjxY9Gt7kYzZDkY7Z3EVkzDkzY2YsmaxnWtlSAduUggASCABIIAEgqAOvkWyMHIZGWNGXkanIx8jW5FRtbMdsi5B04AAUAAABAAkEEASCAQWuLlARVrkEACQQCiQQAJBAAkgAAACAAAKklQQWBUFFgQAJBAAkEACQQQBYggEEggAAAAAAAAAAAAAAAAAAAAAAH/2Q=="
-   },
    {
     "file": "08_Mercy_100.mp4",
     "hook": "Allah divided mercy into 100 parts, each as vast as the space between the heavens and the earth (Muslim 2753). He sent down one, shared betw",
@@ -63,7 +56,8 @@
     "file": "F1_Jannah_Looks.mp4",
     "hook": "How you will look in Jannah 🤍",
     "idea": "Jannah",
-    "format": "Visual metaphor"
+    "format": "Visual metaphor",
+    "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAgABQQFAAAD//gAPTGF2YzYzLjEuMTAyAP/bAEMACA4OEA4QExMTExMTFhUWFxcXFhYWFhcXFxkZGR0dHRkZGRcXGRkcHB0dICEgHh4dHiEhIyMjKiooKDExMjw8SP/EAHEAAQADAQEBAQAAAAAAAAAAAAAFAQYEAwcCAQEBAQEAAAAAAAAAAAAAAAAAAwIBEAEAAgIBAgUDAwUBAQAAAAAAAQIDERIhBDEiQVETYQUyQnFSJBWB4UMj8BEBAQEBAQAAAAAAAAAAAAAAABEhAjH/wAARCADWAHgDASIAAhEAAxEA/9oADAMBAAIRAxEAPwD4MAoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAptMna4bZ+/x1itONsVazNIimLlnx13E78NTO+ng4MYNNX7dimYi+ecc9ZtFqxutaZOF7T19I1eI9Y5e3WOr2sW7ie3m+rxFqx+M1nLEfhvetTPli3uCKGjxfb8eXh/7ca5IrNbTWNdc/xTWfNHnjfPX8XJPZxTN2+PJe2P5q7mbV1wtN7U1MTPhusbn0ifAEOpo7djXFaa84tM4MmSOkWiJpSeUTq3S1ckWrE9Y6b9XR9zjVOkRH9Tk8IiP+OCfT6gyo2Xc9hXL3OWflrji+TLqZiIx1muSK8bT01MxPKPpr3Vh7CPiy4+XmvFfLaIjJW1M014x6bv8Ao6xuehRjg/8Auo6AL0CgAAAHXSt6640i83ruNRa006zG+n6unrvo5E7i+4WxVpWKz5KY675zG+Gec3t9eP0BE0xzeuSYmIjHXnO9/wAor0+u5h+Jpfrutveek/v/ALSeLuqY/ltNOU5MlZ471EVibW1y148prrp+l7T9wtNZrw1E14/nPpg+KPT0jdv3lO9XxrELwtuI423PhGp3P7e72yYpx0x2nc86zbwny+a1db9/LtNf3Pd4vbFua5OdfPMa81Z4+HhqsR/hH5u7nNijHx1ETTXXf4VmPDXjM2m2/qXq+GIwBRkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABSwAAAAAUsAAAAAAAAAAAAAAAAAAB//Z"
    },
    {
     "file": "H1_Ayat_Kursi_Centre.mp4",
@@ -76,10 +70,15 @@
     "hook": "She declined her mum's call. Again.",
     "idea": "Not now",
     "format": "Story / POV"
+   },
+   {
+    "file": "B1_Pray_When_Ready.mp4",
+    "hook": "“I'll start praying when I'm ready.”",
+    "idea": "I'll start when",
+    "format": "Story / POV"
    }
   ],
   "pending_formats": [
-   "Story / POV",
    "Fact & number",
    "Fact & number",
    "Visual metaphor",
@@ -115,6 +114,34 @@
  },
  "posts": [
   {
+   "file": "W3_Walked_Away_Quran_Dosari.mp4",
+   "posted_at": "2026-12-03T17:06:08Z",
+   "status": "posted",
+   "hook": "He scrolled past every adhan.",
+   "idea": "Walked away from Allah",
+   "format": "Story / POV",
+   "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARCADVAHgDASIAAhEBAxEB/8QAGwABAQADAQEBAAAAAAAAAAAAAAECAwQFBgf/xAAxEAACAgIBAQcCBAYDAAAAAAAAAQIDBBEFBgcSEyExYZFBgUJRYnEWQ1JTY8EmoaL/xAAYAQEBAQEBAAAAAAAAAAAAAAAAAgEDBP/EAB0RAQEBAAICAwAAAAAAAAAAAAABEQJBEiExQlH/2gAMAwEAAhEDEQA/APxUBFLQzpW7EZZC1MYy3ajPMWrEBzApAICgCAoAgLogAAAAABUUiKB0YS3ejPkFq37Dj1vJibOUjq9fsBwArRAICgCAoAgKQAAAICgCoqRDNAdfGLeXA28xHWQv2MeIW82CN3Ox1lL9gPLZizNowkaIAAAAAAAAQoAgKALFGyKMYo2xQHo9P1+JyVcfzOnqmrws6K+vdM+ka+/zVMfzOvrqrw+Uiv0EtfKtGuSN0ka5IpjWDLQ0axiDLQ0BiDLQ0BiDLQ0BiC6BjWyKNsEYQRugjax9F0JX3+oseJ39pdLr5qK1/LNfZvX3+qsWP7npdrlXh8/CP+MjtXT8+mvI0yR0zRomi4lr0Cg0QFAEBQBAUAQF0ANlZ0QRqqi2dVVYo+w7Ka+91jiLX5nq9tlSr6lrS/tHH2TQf8Y4f5LZ63bfX3upadL+Sjl9l9Pyya9TnmjutrOS2LR0iGkAFCAoAgKABCgCAoA7aazuqrNdMDuprOdqpH13ZRXrrDFfsz1O2mvvdQ0e9K8zl7K69dW471+CR6fbLDfOY7/Ok5b7Xj8rtr0cV1Z7F1Zw3Q9jpKix5c4GtrR2zgc1kTrKkxaZZGVTRBNytsjBKPq23ryP0HtH4TpTjsHDr6elFZ0LHXdCFzm3FJ7c035S2vb6nyHSVXjdU8PX/Vm1L/0j7DqDO4HH6j5DMyIWX5dlk4W4ca1GFdibjKTk/XetrS+pskvKS1ltnHY/O5wcHpmB05c4zm3FeW/I59G0iAuhowQF0APfogehTWc2PE9PGqcmkjzcq7SPrey+CXVVL/RI9HtfhvmMZ/4f9mzs0we5z0bWvSqR39qmF42bi2L+01/2c97Vnt+TXV+vkeffD1Pby6nBuL9Dy8iJ041Njy7InNZE77YnJYjtHOvQ6Hj/AMw4p/0395fuk3/o87meSny3KZHIWVxqsyJd+cIvyT15/Pqe10BjW5HWGB4MHLw3OyevwxUJbZ8wvQqfLOgAFMAAAAAH1OPpa218ntcU63Yu9JHz1Uj0MK7w5p/Q8fL27x+vdE5GJi5TstuhFOtpNnX1tlYeXGl1XQm4Jp6+h8Bx/JKuK1I2Z3KKyD3I5dYrvXkcx4Sk9Sj8ngX6e9NfJ2cherJvR5lrOvFNaLV7r5OS1e6+TfazktZ2jnX1XRHLYHDWVOWRCvJy8jw8iyXkqceMW9b/AFTa+0fc+JXp6r5LazWXP1LP7r5H3XyYArRn918j7r5MANGf3XyDADR7tczqrsPMrsOiFh57HWV6teVOC8mWzLnJecjzlYHZ7keLdb52HPZMxlYaJ2bLkZalsjktkbJzOayRcRWub2zANgtIADdADZNjRQTYMHZCw3RsOCNhsVhGK13q33L4pwqwviGY3XVKz3NU7DQ7DB2G4zWycznlLZHLZColQQGigmxswXZCDYFBjsAQqk0QGNZ99jxDAAZd5v6jZiAMtjZiAMtk2QAXY2QAXZAAAAAhTEpgoIDRQTY2BQQAUEAFBNgCgg2YAIAAAAAAAAAAAAAAAAAAAAAAD//Z",
+   "instagram": {
+    "ok": true,
+    "link": "https://www.instagram.com/reel/DgfmP_ABxlG/",
+    "views": 1,
+    "reach": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saved": 0
+   },
+   "facebook": {
+    "ok": true,
+    "link": "https://www.facebook.com/reel/1108014892266390/",
+    "error": "Facebook numbers need the read_insights permission on the token"
+   },
+   "tiktok": {
+    "ok": true,
+    "scheduled_for": "2026-12-03T16:50:00Z"
+   }
+  },
+  {
    "file": "10_Crying_Trunk.mp4",
    "posted_at": "2026-12-03T12:06:02Z",
    "status": "posted",
@@ -125,9 +152,9 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgfD6wOqZhd/",
-    "views": 138,
-    "reach": 118,
-    "likes": 1,
+    "views": 143,
+    "reach": 121,
+    "likes": 2,
     "comments": 1,
     "shares": 0,
     "saved": 0
@@ -164,12 +191,12 @@
    "trial": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgfECm3BV6H/",
-    "views": 482,
-    "reach": 423,
-    "likes": 26,
+    "views": 587,
+    "reach": 462,
+    "likes": 32,
     "comments": 0,
     "shares": 2,
-    "saved": 6
+    "saved": 10
    },
    "facebook": {
     "ok": true,
@@ -193,7 +220,7 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgdC8QLz5Tt/",
-    "views": 634,
+    "views": 637,
     "reach": 547,
     "likes": 24,
     "comments": 2,
@@ -232,9 +259,9 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgcfHAth7LN/",
-    "views": 820,
-    "reach": 682,
-    "likes": 61,
+    "views": 824,
+    "reach": 686,
+    "likes": 62,
     "comments": 1,
     "shares": 11,
     "saved": 15
@@ -351,9 +378,9 @@
    "trial": {
     "ok": true,
     "link": "https://www.instagram.com/reel/Dgacvp6RSTz/",
-    "views": 1558,
-    "reach": 1341,
-    "likes": 95,
+    "views": 1583,
+    "reach": 1355,
+    "likes": 96,
     "comments": 1,
     "shares": 36,
     "saved": 21
@@ -624,29 +651,15 @@
    "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARCADVAHgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwf/xAAbEAEBAQEBAQEBAAAAAAAAAAAAEQFRIYECYf/EABcBAQEBAQAAAAAAAAAAAAAAAAABAgP/xAAWEQEBAQAAAAAAAAAAAAAAAAAAERL/2gAMAwEAAhEDEQA/APGFIR1cwWEBBYsIMwahCDMGoQgyLCAiNRICCwBViwWCRYpCCDUIsGRqLCIwNQhBkiwhFZg0iDI0IKRYuY0iRYsWKJCNQixEhGvAgzEjfiEGYkbiRFY3Eje4kBkXcEg0sMxppEiiggsVUZmnrRArPo0AyKCsxGhBiCwRWlFaRIoolQVREIoCRGiAyKBUibigrIsEVVBUFFERTFUQigiCkBkWArIqIIKCigIoKoAQRYKKiRFSCiKRBkVEVBQFBYoAKgooACoIogyLqCiKIMigqgKguYYoACoAKACAm4oDIuoigCAuJhmqNAKgCqAAIKAgACarOoAaMqmKzjSi4rK4qNCVaoAUAKUBBAEDUVNE0ZD1WsVrKVkbVYViq14LCsjfnD4QrA38JvCFc6Ok3huaRK5TeE3jpNSamVrnv50b3N4GSrM4szizFmNRKkzizOLmYsxYlZ84ub/FmcXzixEpV+FIVKlapVgzUbRBlG91lFrI1MATFABaCigCFKAFAASgCACpoCD/2Q==",
    "instagram": {
     "ok": true,
-    "link": "https://www.instagram.com/reel/DgOs4tvxco6/",
-    "views": 149,
-    "reach": 111,
-    "likes": 0,
-    "comments": 1,
-    "shares": 0,
-    "saved": 0
+    "link": "https://www.instagram.com/reel/DgOs4tvxco6/"
    },
    "trial": {
     "ok": true,
-    "link": "https://www.instagram.com/reel/DgOtAlnh4B5/",
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0
+    "link": "https://www.instagram.com/reel/DgOtAlnh4B5/"
    },
    "facebook": {
     "ok": true,
-    "link": "https://www.facebook.com/reel/2178715099397707/",
-    "views": 0,
-    "likes": 0
+    "link": "https://www.facebook.com/reel/2178715099397707/"
    }
   },
   {
