@@ -141,7 +141,9 @@ for n, q in enumerate(posted):
             p[label] = entry
     ts = q.get('tiktok_studio')
     if ts:
-        p['tiktok'] = {'ok': True, 'scheduled_for': ts.get('scheduled_for'), **({'link': ts['link']} if str(ts.get('link', '')).startswith('https://') else {})}
+        p['tiktok'] = {'ok': True, 'scheduled_for': ts.get('scheduled_for'),
+                       **{k: ts[k] for k in ('views', 'likes', 'comments') if isinstance(ts.get(k), int)},
+                       **({'link': ts['link']} if str(ts.get('link', '')).startswith('https://') else {})}
     posts.append(p)
 
 followers = {}
