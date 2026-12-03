@@ -31,6 +31,7 @@ jobs:
       - name: Is a post due?
         uses: actions/checkout@v4
         with:
+          ref: main   # latest commit, not the one from when this run was queued (prevents double posts)
           path: probe
           sparse-checkout: |
             slot.py
@@ -46,6 +47,8 @@ jobs:
 
       - uses: actions/checkout@v4
         if: steps.slot.outputs.due == 'true'
+        with:
+          ref: main   # latest commit, so a run queued behind another sees what it already posted
 
       - name: Post the next video
         if: steps.slot.outputs.due == 'true'
