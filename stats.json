@@ -1,6 +1,6 @@
 {
  "brand": "HayatTime",
- "updated": "2026-12-04T21:13:25Z",
+ "updated": "2026-12-04T23:54:16Z",
  "slots_utc": [
   "11:47",
   "16:47",
@@ -102,7 +102,7 @@
  "followers": {
   "instagram": {
    "username": "hayattime.app",
-   "followers": 26407
+   "followers": 26430
   },
   "avatar": "data:image/jpeg;base64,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",
   "facebook": {
@@ -122,12 +122,12 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgimbCYB_NK/",
-    "views": 18,
-    "reach": 0,
-    "likes": 1,
-    "comments": 1,
-    "shares": 0,
-    "saved": 0
+    "views": 7566,
+    "reach": 4589,
+    "likes": 413,
+    "comments": 3,
+    "shares": 43,
+    "saved": 83
    },
    "facebook": {
     "ok": true,
@@ -147,22 +147,22 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgiLG2qzK9r/",
-    "views": 4244,
-    "reach": 3699,
-    "likes": 286,
+    "views": 9366,
+    "reach": 8190,
+    "likes": 622,
     "comments": 8,
-    "shares": 31,
-    "saved": 63
+    "shares": 114,
+    "saved": 135
    },
    "trial": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgimkMbTfaX/",
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 804,
+    "reach": 743,
+    "likes": 73,
     "comments": 0,
-    "shares": 0,
-    "saved": 0
+    "shares": 6,
+    "saved": 13
    },
    "facebook": {
     "ok": true,
@@ -182,9 +182,9 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DghosNdB2Nm/",
-    "views": 227,
-    "reach": 198,
-    "likes": 7,
+    "views": 245,
+    "reach": 211,
+    "likes": 8,
     "comments": 1,
     "shares": 0,
     "saved": 1
@@ -211,8 +211,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DggBqddBIGR/",
-    "views": 69,
-    "reach": 39,
+    "views": 72,
+    "reach": 41,
     "likes": 0,
     "comments": 1,
     "shares": 0,
@@ -240,8 +240,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgfmP_ABxlG/",
-    "views": 74,
-    "reach": 52,
+    "views": 78,
+    "reach": 56,
     "likes": 0,
     "comments": 1,
     "shares": 0,
@@ -268,8 +268,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgfD6wOqZhd/",
-    "views": 169,
-    "reach": 142,
+    "views": 172,
+    "reach": 145,
     "likes": 2,
     "comments": 1,
     "shares": 0,
@@ -297,8 +297,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/Dgdc2tGBTE9/",
-    "views": 1668,
-    "reach": 1502,
+    "views": 1671,
+    "reach": 1505,
     "likes": 78,
     "comments": 1,
     "shares": 12,
@@ -307,8 +307,8 @@
    "trial": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgfECm3BV6H/",
-    "views": 627,
-    "reach": 565,
+    "views": 629,
+    "reach": 567,
     "likes": 33,
     "comments": 0,
     "shares": 2,
@@ -336,8 +336,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgdC8QLz5Tt/",
-    "views": 642,
-    "reach": 553,
+    "views": 644,
+    "reach": 556,
     "likes": 24,
     "comments": 2,
     "shares": 1,
@@ -346,9 +346,9 @@
    "trial": {
     "ok": true,
     "link": "https://www.instagram.com/reel/Dgdc_E1NDQN/",
-    "views": 570,
-    "reach": 522,
-    "likes": 44,
+    "views": 571,
+    "reach": 523,
+    "likes": 45,
     "comments": 0,
     "shares": 4,
     "saved": 12
@@ -375,8 +375,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgcfHAth7LN/",
-    "views": 862,
-    "reach": 726,
+    "views": 864,
+    "reach": 727,
     "likes": 67,
     "comments": 1,
     "shares": 11,
@@ -414,8 +414,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/Dga4FDNIYC3/",
-    "views": 656,
-    "reach": 575,
+    "views": 658,
+    "reach": 577,
     "likes": 32,
     "comments": 1,
     "shares": 5,
@@ -449,7 +449,7 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgacnS9oq5T/",
-    "views": 667,
+    "views": 668,
     "reach": 564,
     "likes": 29,
     "comments": 1,
@@ -484,8 +484,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgZ6UahzF2T/",
-    "views": 1534,
-    "reach": 1343,
+    "views": 1536,
+    "reach": 1345,
     "likes": 104,
     "comments": 1,
     "shares": 4,
@@ -523,8 +523,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgYczEqO4ta/",
-    "views": 409,
-    "reach": 353,
+    "views": 411,
+    "reach": 354,
     "likes": 24,
     "comments": 1,
     "shares": 6,
@@ -558,7 +558,7 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgWT2KyBaIp/",
-    "views": 886,
+    "views": 887,
     "reach": 764,
     "likes": 53,
     "comments": 1,
@@ -593,8 +593,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgVmFvEqwZv/",
-    "views": 1824,
-    "reach": 1588,
+    "views": 1825,
+    "reach": 1591,
     "likes": 107,
     "comments": 1,
     "shares": 26,
@@ -603,7 +603,7 @@
    "trial": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgWT-n1NUNN/",
-    "views": 396,
+    "views": 398,
     "reach": 340,
     "likes": 29,
     "comments": 1,
