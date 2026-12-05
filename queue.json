@@ -448,11 +448,25 @@
   "file": "01_One_Row.mp4",
   "caption": "The row forms 5 times a day. Are you in it?\n\nThat row forms 5 times a day. If your phone keeps you out of it, comment APP and I'll DM you the app that pauses your apps at every adhan.\n\n#islamicreminder #muslim #salah #quran #hayattime",
   "comment": "👇 Comment APP. HayatTime locks TikTok, Instagram and YouTube at adhan and unlocks them when you've prayed. Free.",
-  "status": "pending",
+  "status": "posted",
   "tiktok_studio": {
    "scheduled_for": "2026-12-04T16:50:00Z",
    "account": "hayattime"
-  }
+  },
+  "results": {
+   "fb": {
+    "id": "1027275886450121",
+    "permalink": "https://www.facebook.com/reel/1027275886450121/"
+   },
+   "ig": {
+    "id": "17999969043112243",
+    "permalink": "https://www.instagram.com/reel/DgkNZTyBXfb/"
+   },
+   "ig_comment": {
+    "id": "18183505747452569"
+   }
+  },
+  "posted_at": "2026-12-05T12:04:37Z"
  },
  {
   "file": "G1_Sun_Rises_West.mp4",
@@ -943,6 +957,11 @@
    },
    "ig_comment": {
     "id": "18121679626790747"
+   },
+   "trial": {
+    "id": "18085282436650833",
+    "permalink": "https://www.instagram.com/reel/DgkNg0XsDtF/",
+    "tries": 1
    }
   },
   "posted_at": "2026-12-04T21:05:26Z"
