@@ -1,6 +1,6 @@
 {
  "brand": "HayatTime",
- "updated": "2026-12-05T17:06:47Z",
+ "updated": "2026-12-05T20:55:33Z",
  "slots_utc": [
   "11:47",
   "16:47",
@@ -100,7 +100,7 @@
  "followers": {
   "instagram": {
    "username": "hayattime.app",
-   "followers": 26552
+   "followers": 26555
   },
   "avatar": "data:image/jpeg;base64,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",
   "facebook": {
@@ -120,12 +120,12 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgkvvbkTsaZ/",
-    "views": 11,
-    "reach": 0,
-    "likes": 0,
+    "views": 1613,
+    "reach": 1418,
+    "likes": 62,
     "comments": 1,
-    "shares": 0,
-    "saved": 0
+    "shares": 3,
+    "saved": 10
    },
    "facebook": {
     "ok": true,
@@ -149,8 +149,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgkNZTyBXfb/",
-    "views": 313,
-    "reach": 264,
+    "views": 340,
+    "reach": 285,
     "likes": 2,
     "comments": 2,
     "shares": 0,
@@ -228,8 +228,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DghosNdB2Nm/",
-    "views": 388,
-    "reach": 333,
+    "views": 391,
+    "reach": 334,
     "likes": 10,
     "comments": 1,
     "shares": 0,
@@ -257,8 +257,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DggBqddBIGR/",
-    "views": 92,
-    "reach": 60,
+    "views": 94,
+    "reach": 61,
     "likes": 0,
     "comments": 1,
     "shares": 0,
@@ -286,8 +286,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgfmP_ABxlG/",
-    "views": 103,
-    "reach": 79,
+    "views": 107,
+    "reach": 82,
     "likes": 0,
     "comments": 1,
     "shares": 0,
@@ -314,8 +314,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgfD6wOqZhd/",
-    "views": 183,
-    "reach": 155,
+    "views": 184,
+    "reach": 156,
     "likes": 2,
     "comments": 1,
     "shares": 0,
@@ -348,7 +348,7 @@
    "trial": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgfECm3BV6H/",
-    "views": 630,
+    "views": 631,
     "reach": 568,
     "likes": 33,
     "comments": 0,
@@ -445,8 +445,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/Dga4FDNIYC3/",
-    "views": 661,
-    "reach": 580,
+    "views": 663,
+    "reach": 582,
     "likes": 32,
     "comments": 1,
     "shares": 5,
