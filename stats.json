@@ -1,29 +1,22 @@
 {
  "brand": "HayatTime",
- "updated": "2026-12-06T08:12:58Z",
+ "updated": "2026-12-06T12:06:46Z",
  "slots_utc": [
   "11:47",
   "16:47",
   "20:47"
  ],
- "last_slot": "2026-12-05T20:47",
+ "last_slot": "2026-12-06T11:47",
  "queue": {
-  "pending": 8,
-  "posted": 35,
+  "pending": 7,
+  "posted": 36,
   "partial": 0,
   "next_up": [
-   "How you will look in Jannah 🤍",
    "Ayat al-Kursi has a hidden centre.",
-   "She declined her mum's call. Again."
+   "She declined her mum's call. Again.",
+   "“I'll start praying when I'm ready.”"
   ],
   "upcoming": [
-   {
-    "file": "F1_Jannah_Looks.mp4",
-    "hook": "How you will look in Jannah 🤍",
-    "idea": "Jannah",
-    "format": "Visual metaphor",
-    "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAgABQQFAAAD//gAPTGF2YzYzLjEuMTAyAP/bAEMACA4OEA4QExMTExMTFhUWFxcXFhYWFhcXFxkZGR0dHRkZGRcXGRkcHB0dICEgHh4dHiEhIyMjKiooKDExMjw8SP/EAHEAAQADAQEBAQAAAAAAAAAAAAAFAQYEAwcCAQEBAQEAAAAAAAAAAAAAAAAAAwIBEAEAAgIBAgUDAwUBAQAAAAAAAQIDERIhBDEiQVETYQUyQnFSJBWB4UMj8BEBAQEBAQAAAAAAAAAAAAAAABEhAjH/wAARCADWAHgDASIAAhEAAxEA/9oADAMBAAIRAxEAPwD4MAoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAptMna4bZ+/x1itONsVazNIimLlnx13E78NTO+ng4MYNNX7dimYi+ecc9ZtFqxutaZOF7T19I1eI9Y5e3WOr2sW7ie3m+rxFqx+M1nLEfhvetTPli3uCKGjxfb8eXh/7ca5IrNbTWNdc/xTWfNHnjfPX8XJPZxTN2+PJe2P5q7mbV1wtN7U1MTPhusbn0ifAEOpo7djXFaa84tM4MmSOkWiJpSeUTq3S1ckWrE9Y6b9XR9zjVOkRH9Tk8IiP+OCfT6gyo2Xc9hXL3OWflrji+TLqZiIx1muSK8bT01MxPKPpr3Vh7CPiy4+XmvFfLaIjJW1M014x6bv8Ao6xuehRjg/8Auo6AL0CgAAAHXSt6640i83ruNRa006zG+n6unrvo5E7i+4WxVpWKz5KY675zG+Gec3t9eP0BE0xzeuSYmIjHXnO9/wAor0+u5h+Jpfrutveek/v/ALSeLuqY/ltNOU5MlZ471EVibW1y148prrp+l7T9wtNZrw1E14/nPpg+KPT0jdv3lO9XxrELwtuI423PhGp3P7e72yYpx0x2nc86zbwny+a1db9/LtNf3Pd4vbFua5OdfPMa81Z4+HhqsR/hH5u7nNijHx1ETTXXf4VmPDXjM2m2/qXq+GIwBRkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABSwAAAAAUsAAAAAAAAAAAAAAAAAAB//Z"
-   },
    {
     "file": "H1_Ayat_Kursi_Centre.mp4",
     "hook": "Ayat al-Kursi has a hidden centre.",
@@ -63,7 +56,8 @@
     "file": "D3_Not_Now.mp4",
     "hook": "He kept tapping “Not now.” Every single Friday.",
     "idea": "Not now",
-    "format": "Story / POV"
+    "format": "Story / POV",
+    "thumb": "data:image/jpeg;base64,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"
    },
    {
     "file": "F3_Jannah_Home.mp4",
@@ -73,7 +67,6 @@
    }
   ],
   "pending_formats": [
-   "Visual metaphor",
    "Fact & number",
    "Story / POV",
    "Story / POV",
@@ -93,7 +86,7 @@
  "followers": {
   "instagram": {
    "username": "hayattime.app",
-   "followers": 26553
+   "followers": 26552
   },
   "avatar": "data:image/jpeg;base64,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",
   "facebook": {
@@ -102,6 +95,35 @@
   }
  },
  "posts": [
+  {
+   "file": "F1_Jannah_Looks.mp4",
+   "posted_at": "2026-12-06T12:05:24Z",
+   "status": "posted",
+   "hook": "How you will look in Jannah 🤍",
+   "idea": "Jannah",
+   "format": "Visual metaphor",
+   "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARCADVAHgDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAAEH/8QAFxABAAMAAAAAAAAAAAAAAAAAAAFhcf/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AMTAbAABUUEAAAABQQAAAAAAABUUEAAVAAAAAAAFRQBAAVAAAAAAVAAAAAABAAAAFRUAABUFBAAUQAAFBQEAAAAAABQRUAAAAUEUQAAAAAABUAVAAFAQFwRAAVABUVAAAAAFQBRAAAVUAAAAAAAAFBAUEAAABUFBBQEAAFQFQAAAAAAAAAAAAUEAAAAAAAAAAAAAAAAUQAAAAAAAAAAAAAVAAAFtAFlAAAAAAVAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH/9k=",
+   "instagram": {
+    "ok": true,
+    "link": "https://www.instagram.com/reel/DgmyNpEBEUV/",
+    "views": 7,
+    "reach": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saved": 0
+   },
+   "facebook": {
+    "ok": true,
+    "link": "https://www.facebook.com/reel/1335543695350585/",
+    "views": 0,
+    "likes": 0
+   },
+   "tiktok": {
+    "ok": true,
+    "scheduled_for": "2026-12-05T16:50:00Z"
+   }
+  },
   {
    "file": "C1_Yusuf_Desire.mp4",
    "posted_at": "2026-12-05T21:05:11Z",
@@ -113,8 +135,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DglLMdVBEFx/",
-    "views": 94,
-    "reach": 80,
+    "views": 104,
+    "reach": 89,
     "likes": 0,
     "comments": 1,
     "shares": 0,
@@ -142,8 +164,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgkvvbkTsaZ/",
-    "views": 1799,
-    "reach": 1628,
+    "views": 1804,
+    "reach": 1634,
     "likes": 72,
     "comments": 1,
     "shares": 22,
@@ -171,12 +193,12 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgkNZTyBXfb/",
-    "views": 390,
-    "reach": 326,
+    "views": 407,
+    "reach": 338,
     "likes": 2,
     "comments": 2,
     "shares": 0,
-    "saved": 2
+    "saved": 3
    },
    "facebook": {
     "ok": true,
@@ -250,8 +272,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DghosNdB2Nm/",
-    "views": 403,
-    "reach": 343,
+    "views": 405,
+    "reach": 346,
     "likes": 10,
     "comments": 1,
     "shares": 0,
@@ -279,8 +301,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DggBqddBIGR/",
-    "views": 105,
-    "reach": 68,
+    "views": 107,
+    "reach": 70,
     "likes": 0,
     "comments": 1,
     "shares": 0,
@@ -308,8 +330,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgfmP_ABxlG/",
-    "views": 123,
-    "reach": 92,
+    "views": 127,
+    "reach": 95,
     "likes": 0,
     "comments": 1,
     "shares": 0,
@@ -336,8 +358,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgfD6wOqZhd/",
-    "views": 191,
-    "reach": 163,
+    "views": 193,
+    "reach": 164,
     "likes": 2,
     "comments": 1,
     "shares": 0,
@@ -467,8 +489,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/Dga4FDNIYC3/",
-    "views": 668,
-    "reach": 586,
+    "views": 671,
+    "reach": 589,
     "likes": 32,
     "comments": 1,
     "shares": 5,
@@ -536,24 +558,15 @@
    "thumb": null,
    "instagram": {
     "ok": true,
-    "link": "https://www.instagram.com/reel/DgZ6UahzF2T/",
-    "error": "Unsupported get request. Object with ID '18137539228778774' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
+    "link": "https://www.instagram.com/reel/DgZ6UahzF2T/"
    },
    "trial": {
     "ok": true,
-    "link": "https://www.instagram.com/reel/Dgacvp6RSTz/",
-    "views": 1668,
-    "reach": 1430,
-    "likes": 98,
-    "comments": 1,
-    "shares": 36,
-    "saved": 21
+    "link": "https://www.instagram.com/reel/Dgacvp6RSTz/"
    },
    "facebook": {
     "ok": true,
-    "link": "https://www.facebook.com/reel/4089662181330296/",
-    "views": 0,
-    "likes": 0
+    "link": "https://www.facebook.com/reel/4089662181330296/"
    },
    "tiktok": {
     "ok": false,
@@ -861,7 +874,6 @@
    "hook": "You touch your phone 2,617 times a day (dscout study, 2016). Heavy users: 5,427.",
    "idea": "2,617 touches",
    "format": "Fact & number",
-   "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARCADVAHgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwf/xAAbEAEBAQEBAQEBAAAAAAAAAAAAEQEhUYESYf/EABcBAQEBAQAAAAAAAAAAAAAAAAABAgP/xAAWEQEBAQAAAAAAAAAAAAAAAAAAERL/2gAMAwEAAhEDEQA/APGBYR1cwWEBBYsIMwahCDMGoQgyLCAiNRICCwBVUWCRYpCCDUIsGRqEIjI1CEGSNRIRWYNIgyNQSCkWLGkSLFixRIRqExYjMWNBBiEbSYQZiRuJEViJG4gMi7gg1FwzGmkRRYCHViqjPTrQFZ6daAZFiQVIkaEGILBFaWEVpEiiiIKoiCgJEaIDIoCRNxQVkWCKqgqCiiIoqiEUEQUgMi7gKyKiCCgooCKCqAEEWCiokRpnRRFEVEVEEFAUFigAIKYqgAqCKIMi6goiiKyKAoCoLmEUABUAFABATVAZF1EUAQFxMM1RoBUAVQABBQEAATVZ3UUDRkTFZxpRcVlcVGhFUAAAKAggCAipomjITfFaxWolZGxYM1Wj5iwrI3w+EKwNz+E3wiVzPjpN8JpCuU3wm+Ok1JqZWuf50b3NDJVmLM8WLGolSZ4sxczFmKlZWrMXnixGatXhSFSpWqVYVmo2iDKNbE1FZ3RqYIJigoLQVFzQAAAAAN1KAIAKmgIP/9k=",
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgGQMQwjaj2/"
