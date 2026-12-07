@@ -1,29 +1,22 @@
 {
  "brand": "HayatTime",
- "updated": "2026-12-07T08:57:59Z",
+ "updated": "2026-12-07T12:07:36Z",
  "slots_utc": [
   "11:47",
   "16:47",
   "20:47"
  ],
- "last_slot": "2026-12-06T20:47",
+ "last_slot": "2026-12-07T11:47",
  "queue": {
-  "pending": 5,
-  "posted": 38,
+  "pending": 4,
+  "posted": 39,
   "partial": 0,
   "next_up": [
-   "“I'll start praying when I'm ready.”",
    "“I'll learn the Quran when I have time.”",
-   "“I'll make tawbah tomorrow.”"
+   "“I'll make tawbah tomorrow.”",
+   "He kept tapping “Not now.” Every single Friday."
   ],
   "upcoming": [
-   {
-    "file": "B1_Pray_When_Ready.mp4",
-    "hook": "“I'll start praying when I'm ready.”",
-    "idea": "I'll start when",
-    "format": "Story / POV",
-    "thumb": "data:image/jpeg;base64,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"
-   },
    {
     "file": "B2_Quran_When_Free.mp4",
     "hook": "“I'll learn the Quran when I have time.”",
@@ -57,7 +50,6 @@
    "Story / POV",
    "Story / POV",
    "Story / POV",
-   "Story / POV",
    "Visual metaphor"
   ]
  },
@@ -81,6 +73,35 @@
  },
  "posts": [
   {
+   "file": "B1_Pray_When_Ready.mp4",
+   "posted_at": "2026-12-07T12:05:55Z",
+   "status": "posted",
+   "hook": "“I'll start praying when I'm ready.”",
+   "idea": "I'll start when",
+   "format": "Story / POV",
+   "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARCADVAHgDASIAAhEBAxEB/8QAGwABAQADAQEBAAAAAAAAAAAAAAECAwQFBgf/xAAzEAACAgEBBwAIBAcAAAAAAAAAAQIRAwQFEhMhMVFSBhQzQWGBkbEiMnGhFSQ0QlOSwf/EABgBAQEBAQEAAAAAAAAAAAAAAAABAgME/8QAHhEBAQEBAAICAwAAAAAAAAAAAAERAhIhAzEEI0H/2gAMAwEAAhEDEQA/APxgFB3ZQFAEBQn8AIK5WUAQFfXk7MscXKSSQEjByNiwnRixnTHDy6E1cedLCa5Jrkz1Z4aicmXEJTHGDKSp0CogLQoogLQoCUC0KAgKAIbsCNRtwumSq9DBFcj38WyGvRLaW3puThpskMOOEV1nJrnL4JNfq2eBgl0PqvRr0oybF0+q0eXS4Nds/Vqs2lz/AJZfE59b/Go+R0WpyZsjhkqXK7roZZ4rmenr8ujyameXQ6DDocT5LFilKSXzk22eZnkWe0efmXMDK7YNox/UAFQAAACgAHuAAMsXTIAOrFlOlZux5qbXQzWRpExdd08xzZchpeRswbb6jDRu2ACopCgogKABCgCFfXkC8qAxBQBCgAQFAEBQBQQBVp9gQAUEAFBABQQAUEAFBABQQAZUKAAUKAAUKK1TIAoUAAoUAAoUAAS6865CgAFAAC0KAKFBgAKFCi0BF17ii0KAn6CgAFCgAFCgAFAAIApUrDSJWZKJUjYokGtRLum3dLuk1WrdI4m7dI4jRocTFo3uJg4lRqBk0QogKAIDS8k+/wCwM+UG9I2RRjFG2KNCpGaiIo2JGaqKJVEzSMlExarCGNzkopW2bvVsPE4PrGPj+Hx7GWnlws0ZtdGZvYT/AInfrCrc9Zqne7f3s6/Hz5RmuDJjcJOLVNGpo7NVJZM0ppdWc8kZVzyiYNdjfJHHqW1NU30LajbT7Cn2OW33f1Fvu/qZ8gfUEBkd0UbYmuJtidBsijZFGETbEzWmUUZpGMT3/ROMZa7KpRTXC96v3o499eM1ZNuPDjDenFd3R7u0o+rba0uPeUk9NPA2u9Wb/SyMYT0rhGMX+Loq7HBq5QzbSwPLHel6vLKnf96fX9z0fid+XNqdzPTw8tQtyaSXvZzvLj/yQ/2M9o89Pkb+H3NWm0uy8mlxyz66eLO096O42oveSS6eNv5UY1KkskPOP1OPUtOapp8vcz0smj2Go5OHtPNKaUnC8NJ/m3efxqN8veeOLUAAQAAB3xNsTVE2ROtG6JtiaYs2RZmxptietsDXYdBqp5NRvbsobq3VfO0eQmZJnLridTKsuPb2/tLT6+WB6ff/AAXvbyrrRxZpylrMOdJcOGOUG7Xviv8ApxWYuXLqb+L9cyHXv25to/00/l9zxz1te/5afy+55IrNAARAAAAAB2l3n3FCjsG/LyZeJPyZKFAZcXJ5v6ji5PN/UxoUBlxcnm/qOLk839TGhQGOecniknJtHGdeb2UjkOff2AAMgAAAAA7wAdgAAAAAAABrz+ykch2Z/ZSOM59/YAAyAAAAAD0AAdwAAAAAAABJJSVNWjHhY/FADIHCx+KHCx+KAJkDhY/FDhY/FADIHCx+KAAyD//Z",
+   "instagram": {
+    "ok": true,
+    "link": "https://www.instagram.com/reel/DgpXEqUKB-G/",
+    "views": 5,
+    "reach": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saved": 0
+   },
+   "facebook": {
+    "ok": true,
+    "link": "https://www.facebook.com/reel/1642048480451610/",
+    "views": 0,
+    "likes": 0
+   },
+   "tiktok": {
+    "ok": true,
+    "scheduled_for": "2026-12-06T16:50:00Z"
+   }
+  },
+  {
    "file": "D2_Mums_Call.mp4",
    "posted_at": "2026-12-06T21:05:48Z",
    "status": "posted",
@@ -91,8 +112,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgnwC78zKMc/",
-    "views": 247,
-    "reach": 212,
+    "views": 253,
+    "reach": 218,
     "likes": 1,
     "comments": 1,
     "shares": 0,
@@ -120,8 +141,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgnUiJEhw2f/",
-    "views": 72,
-    "reach": 50,
+    "views": 74,
+    "reach": 52,
     "likes": 0,
     "comments": 1,
     "shares": 0,
@@ -149,8 +170,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgmyNpEBEUV/",
-    "views": 285,
-    "reach": 244,
+    "views": 286,
+    "reach": 246,
     "likes": 6,
     "comments": 1,
     "shares": 1,
@@ -207,7 +228,7 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgkvvbkTsaZ/",
-    "views": 1830,
+    "views": 1831,
     "reach": 1650,
     "likes": 72,
     "comments": 1,
@@ -236,8 +257,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgkNZTyBXfb/",
-    "views": 450,
-    "reach": 369,
+    "views": 452,
+    "reach": 371,
     "likes": 3,
     "comments": 2,
     "shares": 0,
@@ -315,8 +336,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DghosNdB2Nm/",
-    "views": 416,
-    "reach": 355,
+    "views": 417,
+    "reach": 356,
     "likes": 10,
     "comments": 1,
     "shares": 0,
@@ -344,8 +365,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DggBqddBIGR/",
-    "views": 116,
-    "reach": 75,
+    "views": 117,
+    "reach": 76,
     "likes": 0,
     "comments": 1,
     "shares": 0,
@@ -402,7 +423,7 @@
     "ok": true,
     "link": "https://www.instagram.com/reel/DgfD6wOqZhd/",
     "views": 201,
-    "reach": 169,
+    "reach": 170,
     "likes": 2,
     "comments": 1,
     "shares": 0,
@@ -497,24 +518,15 @@
    "thumb": null,
    "instagram": {
     "ok": true,
-    "link": "https://www.instagram.com/reel/DgcfHAth7LN/",
-    "error": "Unsupported get request. Object with ID '17914354293578014' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
+    "link": "https://www.instagram.com/reel/DgcfHAth7LN/"
    },
    "trial": {
     "ok": true,
-    "link": "https://www.instagram.com/reel/DgdDJr3hAkh/",
-    "views": 366,
-    "reach": 329,
-    "likes": 9,
-    "comments": 0,
-    "shares": 2,
-    "saved": 5
+    "link": "https://www.instagram.com/reel/DgdDJr3hAkh/"
    },
    "facebook": {
     "ok": true,
-    "link": "https://www.facebook.com/reel/4090080271295236/",
-    "views": 0,
-    "likes": 0
+    "link": "https://www.facebook.com/reel/4090080271295236/"
    },
    "tiktok": {
     "ok": true,
@@ -826,7 +838,6 @@
    "hook": "The people of Makkah asked for a sign, and the Prophet ﷺ showed them the moon split in two, with Mount Hira between the halves (Bukhari 3868",
    "idea": "Moon split",
    "format": "Prophet story",
-   "thumb": "data:image/jpeg;base64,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",
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgJm3k4Jttb/"
