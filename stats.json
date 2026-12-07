@@ -1,31 +1,19 @@
 {
  "brand": "HayatTime",
- "updated": "2026-12-07T15:30:58Z",
+ "updated": "2026-12-07T17:07:17Z",
  "slots_utc": [
   "11:47",
   "16:47",
   "20:47"
  ],
- "last_slot": "2026-12-07T11:47",
+ "last_slot": "2026-12-07T16:47",
  "queue": {
-  "pending": 1,
-  "posted": 39,
+  "pending": 0,
+  "posted": 40,
   "partial": 0,
-  "next_up": [
-   "“I'll learn the Quran when I have time.”"
-  ],
-  "upcoming": [
-   {
-    "file": "B2_Quran_When_Free.mp4",
-    "hook": "“I'll learn the Quran when I have time.”",
-    "idea": "I'll start when",
-    "format": "Story / POV",
-    "thumb": "data:image/jpeg;base64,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"
-   }
-  ],
-  "pending_formats": [
-   "Story / POV"
-  ]
+  "next_up": [],
+  "upcoming": [],
+  "pending_formats": []
  },
  "platforms": {
   "instagram": true,
@@ -47,6 +35,35 @@
  },
  "posts": [
   {
+   "file": "B2_Quran_When_Free.mp4",
+   "posted_at": "2026-12-07T17:05:24Z",
+   "status": "posted",
+   "hook": "“I'll learn the Quran when I have time.”",
+   "idea": "I'll start when",
+   "format": "Story / POV",
+   "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARCADVAHgDASIAAhEBAxEB/8QAGwABAQADAQEBAAAAAAAAAAAAAAECAwQFBgf/xAAzEAACAgEBBgMGBAcAAAAAAAAAAQIRAwQFEhMhMVJBUZEGFDNhgbEVIiShMkJTcZLB8f/EABgBAQEBAQEAAAAAAAAAAAAAAAABAgME/8QAHhEBAQEBAAICAwAAAAAAAAAAAAERAgMSITEEI0H/2gAMAwEAAhEDEQA/APxgFB3ZQFAEBR9AIK5WUAQFfXk7Mscd6SQEjByNiwnRixHTHDy6EtXHnSw0a5Jrk/A9WeHkcmbEJTHGDKSp0CogKKKIC0KAlAtCgICgCG7CjUbcLpkqvQwRR7+LZDXsntLb03Jw02SGHHCK6zk1zl8kn9WzwMEuh9T7Ne0+TY2m1Ojy6XBrdBq1WbS5/wCGXhZz63+NR8lotTkzZHDLUuVp10Ms8VzPT1+XR5NRPJodBg0OJqlixSlJL6ybbPMzyTLPlHn5lzBcruQNowXzABUAAAAoAB4AAGWLp2QAdWLKdKzeR5qbRksjJi675ZrXU5suQ0vI2YNt9Rho3bABUUhQUQFAAhQBCur5AvKgMQUAQoAEBQBAUAUEAVafkCACggAoIAKPQgAoIAKCACggAyoUAAoUAAoUVqmQBQoABQoABQoAAl151yFAAKAAFoUAUKDAAUKFFoCLr5ii0KAgoABQoABQoABQACAKVKw0iVmSiVI2KJBrUS7pt3S7pNVq3SOJu3SOI0aHExaN7iYOJUagZNEKICgCA08Wfn+wM+0G9IziiRRtiigkbFERRsSJVYqJkomaRlumLVYQxuclFLmzc9Nh4nB94x8fs+fkZaeXDzQm10Zn+BP8Tv3hVue81Tvdv72dfHz7Rm3HBkxuEnFqmjU0dmqlxM05rlbOeSMq55RMGvI3yRx6ltTVPwLajbT8hT8jlt+b9Rb836mfYR9QAZHdFG2KNcTbE6DZFGyKMIm2JmtMkjNIxj1Pf9k4xlrsqlFNcJ9Vfijj316zVk248OMN6cV5s93aUfdttaXHvJp6aenbXnVm/wBrIxxz0rhGMX+boq8jg1coZtpYHljvS93llTv+dPr+56Pxe/bm1O5lx4eWoXvNJJ9Wc7y4/wCpD/JGe0eenyP+33NGj0+zcmlU9VrJ48+808ai6quXOn4/88TGpVlkx98fU49S05qmny8Gd+fR7JWm38G0pPKo3uSxvm91Oundav5HlC1AAEAAAd8TbE1RNkTrRuibYmmLNkWZsabYnrbA12HQaqeTUb27KG6t1XztHkJmSZy64nUyrLj29v7S0+vlgen3/wAl3vKutHFmnKWsw50lw4Y5QbteMV/s4d4jly6m/F+uZDr5c20X+myfT7njnra9/pp/T7nkis0ABEAAAAAHaXefmKFHYXfl3McSfcyUKAy4uTvfqOLk736mNCgMuLk736ji5O9+pjQoYMc85PFJOTaOM683wpHIc+/sAAZAAAAAB3gA7AAAAAAAADXn+EzkOzP8KRxnPv7AAGQAAAAAegADuAAAAAAAAJJKSpq0Y8LH2oAYHCx9qHCx9qAJkDhY+1DhY+1ADIHCx9qAAyD/2Q==",
+   "instagram": {
+    "ok": true,
+    "link": "https://www.instagram.com/reel/Dgp5Zixgmgw/",
+    "views": 6,
+    "reach": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saved": 0
+   },
+   "facebook": {
+    "ok": true,
+    "link": "https://www.facebook.com/reel/2092230521481141/",
+    "views": 0,
+    "likes": 0
+   },
+   "tiktok": {
+    "ok": true,
+    "scheduled_for": "2026-12-06T20:50:00Z"
+   }
+  },
+  {
    "file": "B1_Pray_When_Ready.mp4",
    "posted_at": "2026-12-07T12:05:55Z",
    "status": "posted",
@@ -57,8 +74,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgpXEqUKB-G/",
-    "views": 62,
-    "reach": 45,
+    "views": 77,
+    "reach": 54,
     "likes": 0,
     "comments": 1,
     "shares": 0,
@@ -86,8 +103,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgnwC78zKMc/",
-    "views": 255,
-    "reach": 220,
+    "views": 258,
+    "reach": 223,
     "likes": 1,
     "comments": 1,
     "shares": 0,
@@ -115,8 +132,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgnUiJEhw2f/",
-    "views": 75,
-    "reach": 53,
+    "views": 78,
+    "reach": 56,
     "likes": 0,
     "comments": 1,
     "shares": 0,
@@ -144,8 +161,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgmyNpEBEUV/",
-    "views": 286,
-    "reach": 246,
+    "views": 291,
+    "reach": 248,
     "likes": 6,
     "comments": 1,
     "shares": 1,
@@ -202,7 +219,7 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgkvvbkTsaZ/",
-    "views": 1834,
+    "views": 1837,
     "reach": 1652,
     "likes": 72,
     "comments": 1,
@@ -339,7 +356,7 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DggBqddBIGR/",
-    "views": 117,
+    "views": 118,
     "reach": 76,
     "likes": 0,
     "comments": 1,
@@ -396,8 +413,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgfD6wOqZhd/",
-    "views": 203,
-    "reach": 171,
+    "views": 205,
+    "reach": 173,
     "likes": 2,
     "comments": 1,
     "shares": 0,
@@ -458,24 +475,15 @@
    "thumb": null,
    "instagram": {
     "ok": true,
-    "link": "https://www.instagram.com/reel/DgdC8QLz5Tt/",
-    "error": "Unsupported get request. Object with ID '18348941101250089' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
+    "link": "https://www.instagram.com/reel/DgdC8QLz5Tt/"
    },
    "trial": {
     "ok": true,
-    "link": "https://www.instagram.com/reel/Dgdc_E1NDQN/",
-    "views": 571,
-    "reach": 523,
-    "likes": 45,
-    "comments": 0,
-    "shares": 4,
-    "saved": 12
+    "link": "https://www.instagram.com/reel/Dgdc_E1NDQN/"
    },
    "facebook": {
     "ok": true,
-    "link": "https://www.facebook.com/reel/986353927529185/",
-    "views": 0,
-    "likes": 0
+    "link": "https://www.facebook.com/reel/986353927529185/"
    },
    "tiktok": {
     "ok": true,
@@ -791,7 +799,6 @@
    "hook": "He walked away from Allah. One notification at a time.",
    "idea": "Walked away from Allah",
    "format": "Story / POV",
-   "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARCADVAHgDASIAAhEBAxEB/8QAGwABAQADAQEBAAAAAAAAAAAAAAECAwQFBgf/xAAyEAACAgIBAQcCBAUFAAAAAAAAAQIDBBEFBgcSEyExYZFicUFDUWMWJlKBwTJCU6Gi/8QAGAEBAQEBAQAAAAAAAAAAAAAAAAECAwT/xAAbEQEBAQEBAAMAAAAAAAAAAAAAARFBAiExQv/aAAwDAQACEQMRAD8A/FQEU2wzpW7EZZC1MYy3ajPMWrAOYFZAICgCAoAgLogAAAAABUUiKB0YS3ejPkFq1fYYC3kxRs5RavX2A4AVogEBQBAUAQFIAAAEBQBUVIiM0B18Yt5cDbzC1kL7GPELebBG7nY6yl9gPLZizNowZRAAAAAAAACFAEBQBUjZFGMUbYoD0en6+/yVcf1Onqmrws6KX9Jl0jX3+bpidnXVXh8pFfSQ4+VaNckbpI1yRRrBloaKjEGWhoDEGWhoDEGWhoDEF0CK2RRtgjCCN0EWo+i6Er7/AFFjxO/tLp8PmorX5Zr7N6+/1Vix+56Xa5V4fUFa1+WY61x+fSRqkjomjTNG4y1AoKICgCAyIBAUAQF0ANsEb4I1VRbOquslH2HZVX3+scNfc9Xttr8PqWtL/iRydk0H/GWH+iTZ6vbfX3upaX+yjn+m+PyyaOeaO62s5LYtHSMNIKQ0IDIAYgoAEKAICgDtprO2qv2MKKzvqrOdrUj63sor11hiv6Wep20197qLH1+NK8zl7K69dW47+iR6fbLDfOY7/ZOW/LePyu2vWziurPYtrOG6B181ix5c4GtrR22QOayB0lZMWmWTlU0QTcrbIwSj6tt68j9B7R+E6U4/Bw6+npRWdCxwuhC5zbik9uab8pbXt+J8h0lV43VPEV+vezal/wC0fYdQ5vA4/UXIZmRC2/LsnOFuGq1GNdibjKTk/XetrS/EskvuS1LbPOx+dzg4PzMDpy5xnNuK0t+Rz6LSIC6GiCAugB79ED0KYexzY8T08apzaSPN6rtI+t7L69dVUv6JHo9r8N8zjP8AZ/ybOzTB7nPRsa/01SZ39qmH42bi2JflNf8AZz3rWPya6s4L4HtZdUobizy8iPqdPNZseXZE5rInfZE5LEdZXOvR6GX848U/6b+8vuk3/g87meSny3KZPIWVxrnkS78oxflvXn8+p7PQGNbkdYYHgwcvDc7J6/2xUJbZ8wvQ3PtOAANIAAAAAPqcfS1tr5Pa4p1uxbkj56qR6GFd4diPH6d4/XuicjExcp2W3QgnW0m/7HX1tlYeXGl1XQm4Jp+x8Bx/JKuK8zZncn4kHtnLmNd15HMOtTepR9f1PBv096a+Tr5DI8SfkzzLJHXyzWi1e6+TktXr5r5N9r9TksZ2jnX1XRHLYPD2VOWRCvJzMjw8iyXkqceMW9b+qbX9o+58Sl5eq+S2s17Nxlnr3XyNe6+TDY2a0Z6918jXuvkw2NjRnr3XyDDYGj3apnVXYeZXYdELDz2Osr1a8qcF5MtmXOS82ecrfcrs9zGLrdZYc9kzGVhonM1IlqWSOSyRssmc1kjpGK1ze2YBsG2QAF0ANk2NFBNgg7IWG6NnucEbDYrDGNa71b7l8U4VYXxCYuuqVhqnYaXZ7muVhZE1nOZolLbI5bIajKggKKCbGyBsEGwKCbAGJVJogIrPvsd9mAAy7zY2YgDLY2YgDLZNkAF2NkAF2QAAAAIXZiUgo2QFF2CDYFBNgCggILsEBRRsgAAgIAAAAAAAAAAAAAAAAAAAAAD/2Q==",
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgLNxWno_X3/"
