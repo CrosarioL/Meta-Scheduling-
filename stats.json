@@ -1,6 +1,6 @@
 {
  "brand": "HayatTime",
- "updated": "2026-12-07T13:09:20Z",
+ "updated": "2026-12-07T15:30:58Z",
  "slots_utc": [
   "11:47",
   "16:47",
@@ -8,13 +8,11 @@
  ],
  "last_slot": "2026-12-07T11:47",
  "queue": {
-  "pending": 4,
+  "pending": 1,
   "posted": 39,
   "partial": 0,
   "next_up": [
-   "“I'll learn the Quran when I have time.”",
-   "“I'll make tawbah tomorrow.”",
-   "He kept tapping “Not now.” Every single Friday."
+   "“I'll learn the Quran when I have time.”"
   ],
   "upcoming": [
    {
@@ -23,34 +21,10 @@
     "idea": "I'll start when",
     "format": "Story / POV",
     "thumb": "data:image/jpeg;base64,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"
-   },
-   {
-    "file": "B3_Tawbah_Tomorrow.mp4",
-    "hook": "“I'll make tawbah tomorrow.”",
-    "idea": "I'll start when",
-    "format": "Story / POV",
-    "thumb": "data:image/jpeg;base64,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"
-   },
-   {
-    "file": "D3_Not_Now.mp4",
-    "hook": "He kept tapping “Not now.” Every single Friday.",
-    "idea": "Not now",
-    "format": "Story / POV",
-    "thumb": "data:image/jpeg;base64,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"
-   },
-   {
-    "file": "F3_Jannah_Home.mp4",
-    "hook": "Your home in Jannah 🤍",
-    "idea": "Jannah",
-    "format": "Visual metaphor",
-    "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAgABQQFAAAD//gAPTGF2YzYzLjEuMTAyAP/bAEMACA4OEA4QExMTExMTFhUWFxcXFhYWFhcXFxkZGR0dHRkZGRcXGRkcHB0dICEgHh4dHiEhIyMjKiooKDExMjw8SP/EAGsAAQADAQEBAQAAAAAAAAAAAAAGAQQDBQcCAQEBAQEAAAAAAAAAAAAAAAAAAQIDEAEAAgICAgAGAgMBAAAAAAAAAQIDERIhBDETBSJBUWFCgeHxcTIRAQEBAQAAAAAAAAAAAAAAAAABERL/wAARCADWAHgDASIAAhEAAxEA/9oADAMBAAIRAxEAPwD4MA6AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAANXj5Iw5a3tSuWsT9VLRuLVnqY/U69THcT2kWXwKfEtj+Jxpiy5sMW413HCvOL5Zj7X9R+IidekETEpn5XWJ7vk4zOTU8I7ivjxmrMd/wAu6s3hYqZYzxu0VvOPFXqJtqbTfevW4jH2luTVR8SCPApETyyTFory1ERPKJpW1ePfqbWin/Z2/eXwMePlaMl7Upy3MVibTrJekTEb1x+nuZ9bj8s9xcqOClujIAAC9SCgAAAHSazHXU7iJ+md9TG+9fePvH2c0nx/NPhzSeOT6Z8WZ1fXKMGO1Jj1/Pf+0Hg0w2viyZYmOOLhy77+udRr+2fU/iXueJlpgwZZtO+eTBNa1tEX1jvyt+ePXqZjTbX5pFLRMUya5YJmOf8A6jFhnFMT1/Pe53v19wRbv9tU4ZjBGbfvJfHNdTuOMVnc/qeT2Y+YxNK0tXJNax48dXiJj4Nb1ma7idTbl/WnS3zOJ3ql4i3xOUc+rc/Hrh7671Neff8AkEXAUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAUsAAAAAFLAAAAAAAAAAAAAAAAAAAf/9k="
    }
   ],
   "pending_formats": [
-   "Story / POV",
-   "Story / POV",
-   "Story / POV",
-   "Visual metaphor"
+   "Story / POV"
   ]
  },
  "platforms": {
@@ -63,7 +37,7 @@
  "followers": {
   "instagram": {
    "username": "hayattime.app",
-   "followers": 26544
+   "followers": 26543
   },
   "avatar": "data:image/jpeg;base64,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",
   "facebook": {
@@ -83,12 +57,12 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgpXEqUKB-G/",
-    "views": 41,
-    "reach": 25,
+    "views": 62,
+    "reach": 45,
     "likes": 0,
     "comments": 1,
     "shares": 0,
-    "saved": 0
+    "saved": 1
    },
    "facebook": {
     "ok": true,
@@ -112,8 +86,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgnwC78zKMc/",
-    "views": 254,
-    "reach": 219,
+    "views": 255,
+    "reach": 220,
     "likes": 1,
     "comments": 1,
     "shares": 0,
@@ -141,8 +115,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgnUiJEhw2f/",
-    "views": 74,
-    "reach": 52,
+    "views": 75,
+    "reach": 53,
     "likes": 0,
     "comments": 1,
     "shares": 0,
@@ -199,8 +173,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DglLMdVBEFx/",
-    "views": 130,
-    "reach": 107,
+    "views": 131,
+    "reach": 108,
     "likes": 0,
     "comments": 1,
     "shares": 0,
@@ -228,7 +202,7 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgkvvbkTsaZ/",
-    "views": 1833,
+    "views": 1834,
     "reach": 1652,
     "likes": 72,
     "comments": 1,
@@ -257,8 +231,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgkNZTyBXfb/",
-    "views": 452,
-    "reach": 371,
+    "views": 453,
+    "reach": 372,
     "likes": 3,
     "comments": 2,
     "shares": 0,
@@ -423,7 +397,7 @@
     "ok": true,
     "link": "https://www.instagram.com/reel/DgfD6wOqZhd/",
     "views": 203,
-    "reach": 170,
+    "reach": 171,
     "likes": 2,
     "comments": 1,
     "shares": 0,
@@ -456,12 +430,12 @@
    "trial": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgfECm3BV6H/",
-    "views": 631,
-    "reach": 568,
+    "views": 632,
+    "reach": 569,
     "likes": 33,
     "comments": 0,
     "shares": 2,
-    "saved": 10
+    "saved": 9
    },
    "facebook": {
     "ok": true,
