@@ -1122,6 +1122,11 @@
    },
    "ig_comment": {
     "id": "18132196636882807"
+   },
+   "trial": {
+    "id": "18080814524725954",
+    "permalink": "https://www.instagram.com/reel/DgseU3SpDAU/",
+    "tries": 1
    }
   },
   "posted_at": "2026-12-08T12:05:59Z"
@@ -1130,7 +1135,7 @@
   "file": "hayattime_python_c_yusuf.mp4",
   "caption": "A python that slept in her bed stopped eating, and started lying straight beside her every night. She thought it was lonely.\n\nShaytan works the same way: step by step, until you trust him. Yusuf (AS) was alone, the doors were locked, and the temptation was right in front of him. His answer? \"Ma'adh Allah\", I seek refuge in Allah (Yusuf 12:23).\n\nYou say those same words of refuge in every salah and most of us don't know what they mean. You're holding the cure and can't read the label.\n\nComment APP and I'll DM you HayatTime 👇\n\n#hayattime #quran #prophetyusuf",
   "comment": "Comment APP 👇 and I'll DM you HayatTime",
-  "status": "pending",
+  "status": "posted",
   "priority": 6,
   "sha256": "f980a4e90813e402178e135e287d8d6ee5df91f25e0d330de128b4087644272d",
   "trial_file": "trial_hayattime_python_c_yusuf.mp4",
@@ -1138,6 +1143,20 @@
   "tiktok_studio": {
    "scheduled_for": "2026-12-08T20:50:00Z",
    "account": "hayattime"
-  }
+  },
+  "results": {
+   "fb": {
+    "id": "1174359072196515",
+    "permalink": "https://www.facebook.com/reel/1174359072196515/"
+   },
+   "ig": {
+    "id": "18073470674790316",
+    "permalink": "https://www.instagram.com/reel/DgseL9tPNiv/"
+   },
+   "ig_comment": {
+    "id": "17959820925329008"
+   }
+  },
+  "posted_at": "2026-12-08T17:05:48Z"
  }
 ]
