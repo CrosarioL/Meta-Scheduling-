@@ -1,6 +1,6 @@
 {
  "brand": "HayatTime",
- "updated": "2026-12-07T20:50:47Z",
+ "updated": "2026-12-08T02:37:25Z",
  "slots_utc": [
   "11:47",
   "16:47",
@@ -8,19 +8,49 @@
  ],
  "last_slot": "2026-12-07T20:47",
  "queue": {
-  "pending": 0,
+  "pending": 3,
   "posted": 40,
   "partial": 0,
-  "next_up": [],
-  "upcoming": [],
-  "pending_formats": []
+  "next_up": [
+   "She let her python sleep in her bed every night. It stopped eating and started stretching out straig",
+   "Her python stopped eating. At night it stretched out straight beside her, and she let it closer ever",
+   "A python that slept in her bed stopped eating, and started lying straight beside her every night. Sh"
+  ],
+  "upcoming": [
+   {
+    "file": "hayattime_python_a_annas.mp4",
+    "hook": "She let her python sleep in her bed every night. It stopped eating and started stretching out straight beside her. Head to head.",
+    "idea": "Python in the bed (Shaytan's steps)",
+    "format": "Story / POV",
+    "thumb": "data:image/jpeg;base64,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"
+   },
+   {
+    "file": "hayattime_python_b_adam.mp4",
+    "hook": "Her python stopped eating. At night it stretched out straight beside her, and she let it closer every night.",
+    "idea": "Python in the bed (Shaytan's steps)",
+    "format": "Story / POV",
+    "thumb": "data:image/jpeg;base64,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"
+   },
+   {
+    "file": "hayattime_python_c_yusuf.mp4",
+    "hook": "A python that slept in her bed stopped eating, and started lying straight beside her every night. She thought it was lonely.",
+    "idea": "Python in the bed (Shaytan's steps)",
+    "format": "Story / POV",
+    "thumb": "data:image/jpeg;base64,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"
+   }
+  ],
+  "pending_formats": [
+   "Story / POV",
+   "Story / POV",
+   "Story / POV"
+  ]
  },
  "platforms": {
   "instagram": true,
   "trials": true,
   "facebook": true,
   "tiktok": "STUDIO",
-  "tiktok_scheduled": 17
+  "tiktok_scheduled": 18
  },
  "followers": {
   "instagram": {
@@ -45,9 +75,9 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/Dgp5Zixgmgw/",
-    "views": 238,
-    "reach": 198,
-    "likes": 3,
+    "views": 270,
+    "reach": 230,
+    "likes": 4,
     "comments": 1,
     "shares": 1,
     "saved": 1
@@ -74,8 +104,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgpXEqUKB-G/",
-    "views": 98,
-    "reach": 70,
+    "views": 105,
+    "reach": 77,
     "likes": 0,
     "comments": 1,
     "shares": 0,
@@ -103,7 +133,7 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgnwC78zKMc/",
-    "views": 261,
+    "views": 263,
     "reach": 227,
     "likes": 1,
     "comments": 1,
@@ -132,8 +162,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgnUiJEhw2f/",
-    "views": 80,
-    "reach": 58,
+    "views": 82,
+    "reach": 60,
     "likes": 0,
     "comments": 1,
     "shares": 0,
@@ -161,8 +191,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgmyNpEBEUV/",
-    "views": 294,
-    "reach": 253,
+    "views": 296,
+    "reach": 256,
     "likes": 6,
     "comments": 1,
     "shares": 1,
@@ -190,8 +220,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DglLMdVBEFx/",
-    "views": 133,
-    "reach": 110,
+    "views": 135,
+    "reach": 112,
     "likes": 0,
     "comments": 1,
     "shares": 0,
@@ -219,7 +249,7 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgkvvbkTsaZ/",
-    "views": 1837,
+    "views": 1839,
     "reach": 1652,
     "likes": 72,
     "comments": 1,
@@ -248,8 +278,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgkNZTyBXfb/",
-    "views": 453,
-    "reach": 372,
+    "views": 456,
+    "reach": 375,
     "likes": 3,
     "comments": 2,
     "shares": 0,
@@ -289,10 +319,6 @@
     "link": "https://www.facebook.com/reel/1168675532515311/",
     "views": 0,
     "likes": 0
-   },
-   "tiktok": {
-    "ok": true,
-    "scheduled_for": "2026-12-08T11:50:00Z"
    }
   },
   {
@@ -318,10 +344,6 @@
     "link": "https://www.facebook.com/reel/1161024909957290/",
     "views": 0,
     "likes": 0
-   },
-   "tiktok": {
-    "ok": true,
-    "scheduled_for": "2026-12-07T20:50:00Z"
    }
   },
   {
@@ -364,8 +386,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DggBqddBIGR/",
-    "views": 122,
-    "reach": 79,
+    "views": 123,
+    "reach": 80,
     "likes": 0,
     "comments": 1,
     "shares": 0,
@@ -393,8 +415,8 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgfmP_ABxlG/",
-    "views": 145,
-    "reach": 107,
+    "views": 148,
+    "reach": 109,
     "likes": 1,
     "comments": 1,
     "shares": 0,
@@ -455,7 +477,7 @@
    "trial": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgfECm3BV6H/",
-    "views": 632,
+    "views": 633,
     "reach": 569,
     "likes": 33,
     "comments": 0,
