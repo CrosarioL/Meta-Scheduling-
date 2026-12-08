@@ -1087,7 +1087,11 @@
    }
   },
   "posted_at": "2026-12-08T03:20:32Z",
-  "tiktok_backfill": 1
+  "tiktok_backfill": 1,
+  "tiktok_studio": {
+   "scheduled_for": "2026-12-08T03:45:00Z",
+   "account": "hayattime"
+  }
  },
  {
   "file": "hayattime_python_b_adam.mp4",
