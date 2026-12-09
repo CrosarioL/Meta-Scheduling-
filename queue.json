@@ -1184,6 +1184,11 @@
    },
    "ig_comment": {
     "id": "18361080928216483"
+   },
+   "trial": {
+    "id": "18124576037283441",
+    "permalink": "https://www.instagram.com/reel/DgveuMYyWRs/",
+    "tries": 1
    }
   },
   "posted_at": "2026-12-09T15:39:32Z",
@@ -1197,7 +1202,7 @@
   "file": "hayattime_snake8bit_adam.mp4",
   "caption": "\"Just this once.\" That's how every step starts.\n\nShe thought the python sleeping beside her was lonely. It was measuring her. Shaytan works the same way, and he did it first to Adam (AS): he whispered, then swore to him that he was a sincere adviser (Al-A'raf 7:20-21).\n\nAllah already warned us: \"Do not follow the footsteps of Shaytan\" (2:168). The protection is in the surahs you recite every day. Learn what they mean.\n\nComment APP and I'll DM you HayatTime 👇\n\n#hayattime #quran #islamicreminder",
   "comment": "Comment APP 👇 and I'll DM you HayatTime",
-  "status": "pending",
+  "status": "posted",
   "priority": 7,
   "sha256": "543b097c75ddd723c46e2001aad7108dae0e6885f1b80d8cd507ae1ac742a29d",
   "trial_file": "trial_hayattime_snake8bit_adam.mp4",
@@ -1205,7 +1210,21 @@
   "tiktok_studio": {
    "scheduled_for": "2026-12-09T20:50:00Z",
    "account": "hayattime"
-  }
+  },
+  "results": {
+   "fb": {
+    "id": "1679149563671706",
+    "permalink": "https://www.facebook.com/reel/1679149563671706/"
+   },
+   "ig": {
+    "id": "18392072482232494",
+    "permalink": "https://www.instagram.com/reel/Dgvef1hNhoT/"
+   },
+   "ig_comment": {
+    "id": "18028724924949023"
+   }
+  },
+  "posted_at": "2026-12-09T21:06:16Z"
  },
  {
   "file": "hayattime_snake8bit_yusuf.mp4",
