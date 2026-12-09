@@ -1187,7 +1187,11 @@
    }
   },
   "posted_at": "2026-12-09T15:39:32Z",
-  "tiktok_backfill": 1
+  "tiktok_backfill": 1,
+  "tiktok_studio": {
+   "scheduled_for": "2026-12-09T16:10:00Z",
+   "account": "hayattime"
+  }
  },
  {
   "file": "hayattime_snake8bit_adam.mp4",
