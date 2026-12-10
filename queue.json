@@ -682,7 +682,11 @@
   "posted_at": "2026-11-28T06:09:15Z",
   "retries": 1,
   "tiktok_caption": "6 things that erase your sins. Most of them happen around salah.\n\nGet HayatTime from the link in our bio 🔗\n\n#hayattime #islam #salah",
-  "tiktok_backfill": 3
+  "tiktok_backfill": 3,
+  "tiktok_studio": {
+   "scheduled_for": "2026-12-12T05:30:00Z",
+   "account": "hayattime"
+  }
  },
  {
   "file": "sixthings_v2.mp4",
