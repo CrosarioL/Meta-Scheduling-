@@ -773,7 +773,11 @@
   },
   "posted_at": "2026-11-29T19:52:22Z",
   "tiktok_caption": "Half this list happens at salah.\n\nGet HayatTime from the link in our bio 🔗\n\n#hayattime #islam #salah",
-  "tiktok_backfill": 1
+  "tiktok_backfill": 1,
+  "tiktok_studio": {
+   "scheduled_for": "2026-12-10T05:30:00Z",
+   "account": "hayattime"
+  }
  },
  {
   "file": "sixthings_v5.mp4",
