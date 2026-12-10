@@ -147,16 +147,48 @@ def ig_trial(fname, caption):
     return {'id': p['id'], 'permalink': info.get('permalink')}
 
 
-def fb_video(path, caption):
-    pt = get(f'{PAGE}?fields=access_token').get('access_token')
-    if not pt:
-        return {'error': 'no page token'}
+def fb_plain_video(path, caption, pt):
+    """Old way: a normal Page video (not a Reel). Only used if the Reel upload never started."""
     r = curl(['-X', 'POST', f'{G}/{PAGE}/videos', '-F', f'access_token={pt}', '-F', f'source=@{path}',
               '--form-string', f'description={caption}'], timeout=1500)
     if 'id' not in r:
         return {'error': r}
-    log('LIVE facebook', r['id'])
-    return {'id': r['id'], 'permalink': f"https://www.facebook.com/reel/{r['id']}/"}
+    log('LIVE facebook (plain video)', r['id'])
+    return {'id': r['id'], 'permalink': f"https://www.facebook.com/{PAGE}/videos/{r['id']}/", 'kind': 'video'}
+
+
+def fb_video(path, caption):
+    """One Facebook Reel per video (Reels Publishing API: start -> upload -> finish).
+    Reels get recommended to non-followers; plain /videos posts mostly don't."""
+    pt = get(f'{PAGE}?fields=access_token').get('access_token')
+    if not pt:
+        return {'error': 'no page token'}
+    s = post(f'{PAGE}/video_reels', {'upload_phase': 'start'}, token=pt)
+    vid = s.get('video_id')
+    if not vid:
+        log('reel start failed, posting as a plain video instead:', str(s)[:200])
+        return fb_plain_video(path, caption, pt)
+    size = os.path.getsize(path)
+    up = curl(['-X', 'POST', s.get('upload_url') or f'https://rupload.facebook.com/video-upload/v24.0/{vid}',
+               '-H', f'Authorization: OAuth {pt}', '-H', 'offset: 0', '-H', f'file_size: {size}',
+               '--data-binary', f'@{path}'], timeout=1500)
+    if not up.get('success'):
+        log('reel upload failed, posting as a plain video instead:', str(up)[:200])
+        return fb_plain_video(path, caption, pt)
+    f = post(f'{PAGE}/video_reels', {'upload_phase': 'finish', 'video_id': vid,
+                                    'video_state': 'PUBLISHED', 'description': caption}, token=pt)
+    if not f.get('success'):
+        return {'id': vid, 'warning': f'reel finish failed: {f}'}   # 'warning', not 'error': never retried, so never a 2nd FB post
+    st = {}
+    for _ in range(40):                         # wait up to ~10 min for Facebook to finish processing
+        st = get(f'{vid}?fields=status', token=pt).get('status') or {}
+        if st.get('video_status') in ('ready', 'error') or (st.get('publishing_phase') or {}).get('status') in ('complete', 'error'):
+            break
+        time.sleep(15)
+    if st.get('video_status') == 'error' or (st.get('publishing_phase') or {}).get('status') == 'error':
+        return {'id': vid, 'warning': f'reel processing error: {st}'}   # not retried (one FB post only)
+    log('LIVE facebook reel', vid, st.get('video_status'))
+    return {'id': vid, 'permalink': f'https://www.facebook.com/reel/{vid}/', 'kind': 'reel'}
 
 
 def main():
