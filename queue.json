@@ -1240,6 +1240,11 @@
    },
    "ig_comment": {
     "id": "18028724924949023"
+   },
+   "trial": {
+    "id": "18245579662317987",
+    "permalink": "https://www.instagram.com/reel/DgxF1-oNj5g/",
+    "tries": 1
    }
   },
   "posted_at": "2026-12-09T21:06:16Z"
@@ -1248,7 +1253,7 @@
   "file": "hayattime_snake8bit_yusuf.mp4",
   "caption": "It looked like love, right up until the attack.\n\nShaytan gets close until you trust him. Yusuf (AS) was alone, the doors were locked, and the temptation was right in front of him. He didn't negotiate. He said \"Ma'adh Allah\": I seek refuge in Allah (Yusuf 12:23).\n\nYou say words of refuge in every salah. If you don't know what they mean, you're holding the cure and can't read the label.\n\nComment APP and I'll DM you HayatTime 👇\n\n#hayattime #prophetyusuf #quran",
   "comment": "Comment APP 👇 and I'll DM you HayatTime",
-  "status": "pending",
+  "status": "posted",
   "priority": 7,
   "sha256": "787f44adce2367ee4331971a51edfc95a5f809d9de224c7cc6a5d4e71d92f333",
   "trial_file": "trial_hayattime_snake8bit_yusuf.mp4",
@@ -1256,6 +1261,21 @@
   "tiktok_studio": {
    "scheduled_for": "2026-12-10T11:50:00Z",
    "account": "hayattime"
-  }
+  },
+  "results": {
+   "fb": {
+    "id": "1690915175742759",
+    "permalink": "https://www.facebook.com/reel/1690915175742759/",
+    "kind": "reel"
+   },
+   "ig": {
+    "id": "18138627613823886",
+    "permalink": "https://www.instagram.com/reel/DgxFsPXNfeE/"
+   },
+   "ig_comment": {
+    "id": "17983537410176513"
+   }
+  },
+  "posted_at": "2026-12-10T12:08:07Z"
  }
 ]
