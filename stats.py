@@ -70,7 +70,7 @@ def idea_of(fname):
 
 
 def get(path, **params):
-    params['access_token'] = TOKEN
+    params['access_token'] = params.pop('access_token_override', None) or TOKEN
     try:
         with urllib.request.urlopen(f'{G}/{path}?{urllib.parse.urlencode(params)}', timeout=30) as r:
             return json.load(r)
@@ -109,6 +109,36 @@ def fb_numbers(video_id):
             out['views'] = v
         elif isinstance(v, dict):
             out['likes'] = sum(v.values())
+    return out
+
+def account_daily_views(days=14):
+    """Account-wide views per day (all content, old posts included), newest last. Read-only."""
+    now = datetime.datetime.now(datetime.timezone.utc).replace(hour=0, minute=0, second=0, microsecond=0)
+    out = {}
+    ig_days = []
+    for k in range(days, 0, -1):             # one total per day (Instagram's 'views' only comes as total_value)
+        s = now - datetime.timedelta(days=k)
+        r = get(f"{BRAND['ig_user_id']}/insights", metric='views', period='day', metric_type='total_value',
+                since=int(s.timestamp()), until=int((s + datetime.timedelta(days=1)).timestamp()))
+        if 'error' in r:
+            print('instagram account views:', r['error']); ig_days = None; break
+        v = ((r.get('data') or [{}])[0].get('total_value') or {}).get('value', 0)
+        ig_days.append({'date': s.strftime('%Y-%m-%d'), 'views': v})
+    if ig_days:
+        out['instagram'] = ig_days
+    pt = get(BRAND['fb_page_id'], fields='access_token').get('access_token')
+    if pt:
+        for metric in ('page_media_view', 'page_video_views', 'page_impressions'):
+            r = get(f"{BRAND['fb_page_id']}/insights", metric=metric, period='day', access_token_override=pt,
+                    since=int((now - datetime.timedelta(days=days)).timestamp()), until=int(now.timestamp()))
+            if 'error' in r:
+                print('facebook account views', metric, r['error']); continue
+            vals = ((r.get('data') or [{}])[0].get('values') or [])
+            if vals:
+                out['facebook'] = [{'date': (datetime.datetime.strptime(v['end_time'][:10], '%Y-%m-%d') - datetime.timedelta(days=1)).strftime('%Y-%m-%d'),
+                                    'views': v.get('value', 0) if isinstance(v.get('value'), int) else sum((v.get('value') or {}).values())} for v in vals]
+                out['facebook_metric'] = metric
+                break
     return out
 
 
@@ -181,6 +211,7 @@ out = {
                   'tiktok': ({'draft': 'DRAFT', 'studio': 'STUDIO'}.get(BRAND['tiktok'].get('mode'), BRAND['tiktok'].get('privacy')) if BRAND.get('tiktok') else None),
                   'tiktok_scheduled': sum(1 for q in Q if q.get('tiktok_studio'))},
     'followers': followers,
+    'account_views': account_daily_views() if TOKEN else {},
     'posts': posts[:40],
 }
 json.dump(out, open('stats.json', 'w'), indent=1, ensure_ascii=False)
