@@ -1,6 +1,6 @@
 {
  "brand": "HayatTime",
- "updated": "2026-12-11T04:35:34Z",
+ "updated": "2026-12-11T04:38:10Z",
  "slots_utc": [
   "11:47",
   "16:47",
@@ -153,28 +153,24 @@
   "facebook_metric": "page_media_view",
   "instagram_follows": [
    {
-    "date": "2026-11-26",
-    "follows": 6
-   },
-   {
     "date": "2026-11-27",
-    "follows": 9
+    "follows": 6
    },
    {
     "date": "2026-11-28",
-    "follows": 5
+    "follows": 9
    },
    {
     "date": "2026-11-29",
-    "follows": 8
+    "follows": 5
    },
    {
     "date": "2026-11-30",
-    "follows": 6
+    "follows": 8
    },
    {
     "date": "2026-12-01",
-    "follows": 7
+    "follows": 6
    },
    {
     "date": "2026-12-02",
@@ -182,15 +178,15 @@
    },
    {
     "date": "2026-12-03",
-    "follows": 100
+    "follows": 7
    },
    {
     "date": "2026-12-04",
-    "follows": 68
+    "follows": 100
    },
    {
     "date": "2026-12-05",
-    "follows": 3
+    "follows": 68
    },
    {
     "date": "2026-12-06",
@@ -198,14 +194,18 @@
    },
    {
     "date": "2026-12-07",
-    "follows": 2
+    "follows": 3
    },
    {
     "date": "2026-12-08",
-    "follows": 6
+    "follows": 2
    },
    {
     "date": "2026-12-09",
+    "follows": 6
+   },
+   {
+    "date": "2026-12-10",
     "follows": 0
    }
   ],
@@ -310,7 +310,7 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/Dgvef1hNhoT/",
-    "views": 2099,
+    "views": 2100,
     "reach": 1877,
     "likes": 77,
     "comments": 2,
@@ -320,7 +320,7 @@
    "trial": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DgxF1-oNj5g/",
-    "views": 1627,
+    "views": 1628,
     "reach": 1440,
     "likes": 64,
     "comments": 1,
