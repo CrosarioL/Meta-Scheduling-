@@ -139,6 +139,39 @@ def account_daily_views(days=14):
                                     'views': v.get('value', 0) if isinstance(v.get('value'), int) else sum((v.get('value') or {}).values())} for v in vals]
                 out['facebook_metric'] = metric
                 break
+    out.update(daily_follows(days, now, pt))
+    return out
+
+
+def _day_values(r):
+    """[{date, value}] from a period=day insights answer (end_time is the end of the day it counts)."""
+    vals = ((r.get('data') or [{}])[0].get('values') or [])
+    return [{'date': (datetime.datetime.strptime(v['end_time'][:10], '%Y-%m-%d') - datetime.timedelta(days=1)).strftime('%Y-%m-%d'),
+             'value': v.get('value', 0) if isinstance(v.get('value'), int) else sum((v.get('value') or {}).values())} for v in vals if v.get('end_time')]
+
+
+def daily_follows(days, now, pt):
+    """New followers per day on Instagram and Facebook, newest last. Read-only."""
+    out = {}
+    since, until = int((now - datetime.timedelta(days=days)).timestamp()), int(now.timestamp())
+    r = get(f"{BRAND['ig_user_id']}/insights", metric='follower_count', period='day', since=since, until=until)
+    if 'error' in r:
+        print('instagram follows:', r['error'])
+    elif _day_values(r):
+        out['instagram_follows'] = [{'date': d['date'], 'follows': d['value']} for d in _day_values(r)]
+    if pt:
+        for metric in ('page_daily_follows_unique', 'page_daily_follows', 'page_fan_adds_unique', 'page_follows'):
+            r = get(f"{BRAND['fb_page_id']}/insights", metric=metric, period='day', access_token_override=pt, since=since, until=until)
+            if 'error' in r:
+                print('facebook follows', metric, r['error']); continue
+            vals = _day_values(r)
+            if not vals:
+                continue
+            if metric == 'page_follows':      # running total: turn into gains per day
+                vals = [{'date': b['date'], 'value': max(0, b['value'] - a['value'])} for a, b in zip(vals, vals[1:])]
+            out['facebook_follows'] = [{'date': d['date'], 'follows': d['value']} for d in vals]
+            out['facebook_follows_metric'] = metric
+            break
     return out
 
 
