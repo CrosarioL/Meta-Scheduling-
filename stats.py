@@ -158,7 +158,9 @@ def daily_follows(days, now, pt):
     if 'error' in r:
         print('instagram follows:', r['error'])
     elif _day_values(r):
-        out['instagram_follows'] = [{'date': d['date'], 'follows': d['value']} for d in _day_values(r)]
+        # Instagram's follower_count end_time already names the day it counts (checked against Business Suite)
+        out['instagram_follows'] = [{'date': (datetime.datetime.strptime(d['date'], '%Y-%m-%d') + datetime.timedelta(days=1)).strftime('%Y-%m-%d'),
+                                     'follows': d['value']} for d in _day_values(r)]
     if pt:
         for metric in ('page_daily_follows_unique', 'page_daily_follows', 'page_fan_adds_unique', 'page_follows'):
             r = get(f"{BRAND['fb_page_id']}/insights", metric=metric, period='day', access_token_override=pt, since=since, until=until)
