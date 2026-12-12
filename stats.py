@@ -189,7 +189,7 @@ def audience():
             try:
                 res = r['data'][0]['total_value']['breakdowns'][0]['results']
                 rows = sorted(((x['dimension_values'][0], x['value']) for x in res), key=lambda t: -t[1])
-                out.setdefault(metric, {})[bd] = dict(rows[:12])
+                out.setdefault(metric, {})[bd] = dict(rows if bd == 'country' else rows[:12])   # every country, so shares add up
             except (KeyError, IndexError, TypeError):
                 errors[f'{metric}/{bd}'] = 'no data'
     now = datetime.datetime.now(datetime.timezone.utc)
