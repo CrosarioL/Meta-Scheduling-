@@ -83,15 +83,58 @@ def get(path, **params):
         return {'error': str(e)[:160]}
 
 
+# Every per-reel metric Meta might give. Each run checks them one by one on the newest reel and then
+# asks for the ones that work (Meta refuses a whole request if one name is unknown or not allowed).
+IG_METRICS = ['views', 'reach', 'likes', 'comments', 'shares', 'saved', 'total_interactions',
+              'ig_reels_avg_watch_time', 'ig_reels_video_view_total_time', 'follows', 'profile_visits',
+              'profile_activity', 'reels_skip_rate', 'crossposted_views', 'facebook_views',
+              'clips_replays_count', 'ig_reels_aggregated_all_plays_count']
+FB_METRICS = ['blue_reels_play_count', 'fb_reels_total_plays', 'fb_reels_replay_count', 'post_impressions_unique',
+              'post_video_avg_time_watched', 'post_video_view_time', 'post_video_followers',
+              'post_video_social_actions', 'post_video_retention_graph', 'post_video_likes_by_reaction_type',
+              'post_video_view_time_by_age_bucket_and_gender', 'post_video_view_time_by_country_id',
+              'post_video_view_time_by_distribution_type', 'post_video_views_by_distribution_type']
+CHECKED = {}
+
+
+def _value(m):
+    v = (m.get('values') or [{}])[0].get('value') if m.get('values') else None
+    if v is None:
+        v = (m.get('total_value') or {}).get('value')
+    return v
+
+
+def check_metrics(kind, path, candidates):
+    """Try each metric alone on one reel; remember which ones Meta answers. Read-only."""
+    ok, refused = [], {}
+    for name in candidates:
+        r = get(path, metric=name)
+        if 'error' in r:
+            refused[name] = r['error'][:120]
+        elif r.get('data'):
+            ok.append(name)
+        else:
+            refused[name] = 'no data returned'
+    CHECKED[kind] = {'checked_on': path.split('/')[0], 'ok': ok, 'refused': refused}
+    print(kind, 'metrics ok:', ok)
+    return ok
+
+
 def ig_numbers(media_id):
-    r = get(f'{media_id}/insights', metric='views,reach,likes,comments,shares,saved')
+    names = CHECKED.get('instagram', {}).get('ok') or ['views', 'reach', 'likes', 'comments', 'shares', 'saved']
+    r = get(f'{media_id}/insights', metric=','.join(names))
     if 'error' in r:
         return {'error': r['error']}
-    return {m['name']: (m.get('values') or [{}])[0].get('value', 0) for m in r.get('data', [])}
+    out = {m['name']: _value(m) for m in r.get('data', [])}
+    for k in ('ig_reels_avg_watch_time', 'ig_reels_video_view_total_time'):
+        if isinstance(out.get(k), (int, float)):        # Meta gives milliseconds
+            out[k.replace('ig_reels_', '') + '_s'] = round(out.pop(k) / 1000, 1)
+    return out
 
 
 def fb_numbers(video_id):
-    r = get(f'{video_id}/video_insights', metric='blue_reels_play_count,post_video_likes_by_reaction_type')
+    names = CHECKED.get('facebook', {}).get('ok') or ['blue_reels_play_count', 'post_video_likes_by_reaction_type']
+    r = get(f'{video_id}/video_insights', metric=','.join(names))
     if 'error' in r:
         # token without read_insights: fall back to the public counts on the video itself
         v = get(video_id, fields='views,likes.summary(true).limit(0),comments.summary(true).limit(0)')
@@ -104,12 +147,71 @@ def fb_numbers(video_id):
         return out
     out = {}
     for m in r.get('data', []):
-        v = (m.get('values') or [{}])[0].get('value', 0)
-        if m['name'] == 'blue_reels_play_count':
+        v = _value(m)
+        name = m['name']
+        if name == 'blue_reels_play_count':
             out['views'] = v
-        elif isinstance(v, dict):
-            out['likes'] = sum(v.values())
+        elif name == 'post_video_likes_by_reaction_type':
+            out['likes'] = sum(v.values()) if isinstance(v, dict) else v
+        elif name == 'post_video_retention_graph' and isinstance(v, dict):
+            # share of viewers still watching at each point of the video (0 = start), as percentages
+            out['retention_pct'] = [round(v[k] * 100, 1) for k in sorted(v, key=int)]
+        elif name in ('post_video_avg_time_watched', 'post_video_view_time') and isinstance(v, (int, float)):
+            out[name.replace('post_video_', '') + '_s'] = round(v / 1000, 1)
+        else:
+            out[name] = v
     return out
+
+
+def video_seconds(fname):
+    """Length of a queued video file, so watch time can be read as a share of the video."""
+    try:
+        import imageio_ffmpeg
+        p = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), '-i', os.path.join('videos', fname)],
+                           capture_output=True, text=True, timeout=60)
+        m = re.search(r'Duration: (\d+):(\d+):([\d.]+)', p.stderr)
+        return round(int(m[1]) * 3600 + int(m[2]) * 60 + float(m[3]), 1) if m else None
+    except Exception:
+        return None
+
+
+def audience():
+    """Who watches: Instagram audience by age, gender, country and city, plus followers vs non-followers
+    for the last 7 days. Each piece is asked separately so one refusal does not lose the rest."""
+    out, errors = {}, {}
+    ig = BRAND['ig_user_id']
+    for metric in ('follower_demographics', 'engaged_audience_demographics', 'reached_audience_demographics'):
+        for bd in ('age', 'gender', 'country', 'city'):
+            kw = {'timeframe': 'this_month'} if metric != 'follower_demographics' else {}
+            r = get(f'{ig}/insights', metric=metric, period='lifetime', metric_type='total_value', breakdown=bd, **kw)
+            if 'error' in r:
+                errors[f'{metric}/{bd}'] = r['error'][:120]; continue
+            try:
+                res = r['data'][0]['total_value']['breakdowns'][0]['results']
+                rows = sorted(((x['dimension_values'][0], x['value']) for x in res), key=lambda t: -t[1])
+                out.setdefault(metric, {})[bd] = dict(rows[:12])
+            except (KeyError, IndexError, TypeError):
+                errors[f'{metric}/{bd}'] = 'no data'
+    now = datetime.datetime.now(datetime.timezone.utc)
+    since, until = int((now - datetime.timedelta(days=7)).timestamp()), int(now.timestamp())
+    for metric in ('views', 'reach', 'accounts_engaged', 'total_interactions', 'profile_links_taps', 'follows_and_unfollows'):
+        for bd in ((None, 'follow_type', 'media_product_type') if metric in ('views', 'reach') else (None,)):
+            kw = {'breakdown': bd} if bd else {}
+            r = get(f'{ig}/insights', metric=metric, period='day', metric_type='total_value', since=since, until=until, **kw)
+            key = f'{metric}' + (f'/{bd}' if bd else '')
+            if 'error' in r:
+                errors[key] = r['error'][:120]; continue
+            try:
+                tv = r['data'][0]['total_value']
+                if bd:
+                    out.setdefault('last_7_days', {})[key] = {x['dimension_values'][0]: x['value'] for x in tv['breakdowns'][0]['results']}
+                else:
+                    out.setdefault('last_7_days', {})[metric] = tv.get('value')
+            except (KeyError, IndexError, TypeError):
+                errors[key] = 'no data'
+    out['refused'] = errors
+    return out
+
 
 def account_daily_views(days=14):
     """Account-wide views per day (all content, old posts included), newest last. Read-only."""
@@ -180,12 +282,19 @@ def daily_follows(days, now, pt):
 posts = []
 posted = [q for q in Q if q.get('status') in ('posted', 'partial')]
 posted.sort(key=lambda q: q.get('posted_at', ''), reverse=True)
+if TOKEN:
+    for key, kind, path, cands in (('ig', 'instagram', '{}/insights', IG_METRICS), ('fb', 'facebook', '{}/video_insights', FB_METRICS)):
+        sample = next((((q.get('results') or {}).get(key) or {}).get('id') for q in posted if ((q.get('results') or {}).get(key) or {}).get('id')), None)
+        if sample:
+            check_metrics(kind, path.format(sample), cands)
 for n, q in enumerate(posted):
     res = q.get('results') or {}
     c = CONTENT.get(q['file'], {})
     p = {'file': q['file'], 'posted_at': q.get('posted_at'), 'status': q['status'],
          'hook': hook_of(q['caption']),
          'idea': c.get('idea') or idea_of(q['file']), 'format': c.get('format') or 'Untagged'}
+    if n < RECENT:
+        p['length_s'] = video_seconds(q['file'])
     ig_id = (res.get('ig') or {}).get('id')
     if TOKEN and ig_id and n < 30:
         m = get(ig_id, fields='thumbnail_url')
@@ -247,6 +356,8 @@ out = {
                   'tiktok_scheduled': sum(1 for q in Q if q.get('tiktok_studio'))},
     'followers': followers,
     'account_views': account_daily_views() if TOKEN else {},
+    'audience': audience() if TOKEN else {},
+    'metrics_checked': CHECKED,
     'posts': posts[:40],
 }
 json.dump(out, open('stats.json', 'w'), indent=1, ensure_ascii=False)
