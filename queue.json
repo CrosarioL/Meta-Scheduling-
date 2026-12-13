@@ -1391,6 +1391,11 @@
    },
    "ig_comment": {
     "id": "17923305123520827"
+   },
+   "trial": {
+    "id": "17894846022687999",
+    "permalink": "https://www.instagram.com/reel/Dg5xyUrsb9S/",
+    "tries": 1
    }
   },
   "posted_at": "2026-12-13T17:06:45Z"
@@ -1399,7 +1404,7 @@
   "file": "hayattime_cuckoo8bit_b_nest.mp4",
   "caption": "The first thing this chick does is wipe out the nest.\n\nIts egg matched hers spot for spot, so she never noticed. Hours after hatching, still blind, it rolls every one of her eggs onto its back and over the edge. Then she raises it as her own until it's three times her size.\n\nNothing takes over your heart all at once. One small thing gets in, looks harmless, and pushes out everything else, until there's no room left for Allah. \"Allah has not made for any man two hearts in his chest\" (Al-Ahzab 33:4).\n\nComment APP and I'll DM you HayatTime 👇\n\n#hayattime #quran #muslimreminder",
   "comment": "Comment APP 👇 and I'll DM you HayatTime",
-  "status": "pending",
+  "status": "posted",
   "priority": 8,
   "sha256": "df3d12ce7fa77afcd161a40e527ce4a1a8f0b9aa2108208f414a43d7ce4cba83",
   "trial_file": "trial_hayattime_cuckoo8bit_b_nest.mp4",
@@ -1407,7 +1412,22 @@
   "tiktok_studio": {
    "scheduled_for": "2026-12-13T20:50:00Z",
    "account": "hayattime"
-  }
+  },
+  "results": {
+   "fb": {
+    "id": "2180347779356769",
+    "permalink": "https://www.facebook.com/reel/2180347779356769/",
+    "kind": "reel"
+   },
+   "ig": {
+    "id": "17960986512324322",
+    "permalink": "https://www.instagram.com/reel/Dg5xp7AC7UK/"
+   },
+   "ig_comment": {
+    "id": "17875831971671817"
+   }
+  },
+  "posted_at": "2026-12-13T21:06:01Z"
  },
  {
   "file": "hayattime_snake8bit_annas_recut.mp4",
