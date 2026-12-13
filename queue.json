@@ -1357,6 +1357,11 @@
    },
    "ig_comment": {
     "id": "18164986768503073"
+   },
+   "trial": {
+    "id": "18503738620128737",
+    "permalink": "https://www.instagram.com/reel/Dg5WgyKh--d/",
+    "tries": 1
    }
   },
   "posted_at": "2026-12-13T12:06:13Z"
@@ -1365,7 +1370,7 @@
   "file": "hayattime_wolf8bit.mp4",
   "caption": "The wolf wasn't hunted. It obeyed its hunger.\n\nThe old Arctic story: a blade coated in layers of frozen blood, left in the snow. The wolf licks it. The ice numbs its tongue, so it never feels the cut. It tastes warm blood, its own, and keeps going. By sunrise it's gone.\n\nThat's the 2 AM scroll. It feels like getting something. Every time, you're losing. Allah described this exact person: \"Have you seen the one who takes his own desire as his god?\" (Al-Jathiyah 45:23)\n\nComment APP and I'll DM you HayatTime 👇\n\n#hayattime #quran #nafs",
   "comment": "Comment APP 👇 and I'll DM you HayatTime",
-  "status": "pending",
+  "status": "posted",
   "priority": 8,
   "sha256": "7f2c4f3c2c3e6cd8d3da13381af3ef72c0bfbc77ca0eacbea21022f5b5a7c154",
   "trial_file": "trial_hayattime_wolf8bit.mp4",
@@ -1373,7 +1378,22 @@
   "tiktok_studio": {
    "scheduled_for": "2026-12-13T16:50:00Z",
    "account": "hayattime"
-  }
+  },
+  "results": {
+   "fb": {
+    "id": "29726293267002230",
+    "permalink": "https://www.facebook.com/reel/29726293267002230/",
+    "kind": "reel"
+   },
+   "ig": {
+    "id": "18074694497507677",
+    "permalink": "https://www.instagram.com/reel/Dg5WSnqzOu-/"
+   },
+   "ig_comment": {
+    "id": "17923305123520827"
+   }
+  },
+  "posted_at": "2026-12-13T17:06:45Z"
  },
  {
   "file": "hayattime_cuckoo8bit_b_nest.mp4",
