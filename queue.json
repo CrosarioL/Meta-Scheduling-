@@ -1324,6 +1324,11 @@
    },
    "ig_comment": {
     "id": "18115436231186681"
+   },
+   "trial": {
+    "id": "18104791343424680",
+    "permalink": "https://www.instagram.com/reel/Dg40BGzi3na/",
+    "tries": 1
    }
   }
  },
@@ -1331,7 +1336,7 @@
   "file": "hayattime_cuckoo8bit_a_raising.mp4",
   "caption": "She's feeding the chick that killed her babies.\n\nA cuckoo slipped one egg into her nest while she was away. It hatched first, pushed her eggs over the edge, and now it's three times her size. She still feeds it, because it begs like a whole nest of her own chicks.\n\nThat's what we do with our hearts. We let one small thing in. Bit by bit it pushes out salah, dua and Quran, until there's no room left for Allah. \"Allah has not made for any man two hearts in his chest\" (Al-Ahzab 33:4).\n\nComment APP and I'll DM you HayatTime 👇\n\n#hayattime #quran #islamicreminder",
   "comment": "Comment APP 👇 and I'll DM you HayatTime",
-  "status": "pending",
+  "status": "posted",
   "priority": 8,
   "sha256": "d42e54bc4bf199647b8e35b8de37608e0cd71fa840e23f00a8a31d2ab26a73a1",
   "trial_file": "trial_hayattime_cuckoo8bit_a_raising.mp4",
@@ -1339,7 +1344,22 @@
   "tiktok_studio": {
    "scheduled_for": "2026-12-13T11:50:00Z",
    "account": "hayattime"
-  }
+  },
+  "results": {
+   "fb": {
+    "id": "29753806354216002",
+    "permalink": "https://www.facebook.com/reel/29753806354216002/",
+    "kind": "reel"
+   },
+   "ig": {
+    "id": "18102617762661216",
+    "permalink": "https://www.instagram.com/reel/Dg4z3SKTjPU/"
+   },
+   "ig_comment": {
+    "id": "18164986768503073"
+   }
+  },
+  "posted_at": "2026-12-13T12:06:13Z"
  },
  {
   "file": "hayattime_wolf8bit.mp4",
