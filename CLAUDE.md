@@ -36,3 +36,9 @@ Facebook posts automatically get `fb_link_line` from `brand.json` as the FIRST l
 - `stats.yml` runs `stats.py` (read-only) after every post and every 6 hours and commits `stats.json`: Instagram/trial/Facebook numbers, thumbnails, queue, idea + format per video.
 - When queuing, add every new file to `content_map.json` as `{"file.mp4": {"idea": "...", "format": "..."}}` so the dashboard can rank ideas (average across versions) and formats. Reuse existing format names.
 - The dashboard is the Claude artifact "Posting HQ"; a scheduled task ("Sync Posting HQ", every 3 hours while the Claude app is open) copies stats.json into it via `~/.posting-hq/build_docs.py`. New brands go in that script's ACCOUNTS list.
+
+## Stories (Instagram + Facebook Page stories, separate content)
+- Story files go in `stories/`, the queue is `stories.json`. Queue new ones with `python3 stories.py --add <files>` (jpg/png images or mp4 videos 3–60 s, 9:16; PNG is converted to JPEG; exact duplicates are refused), then `git add stories stories.json && git commit -m "Queue stories" && git push`.
+- `post.yml` runs `stories.py` right after each reel run: ONE story per posting time, to the Instagram story and the Facebook Page story (a story is not a feed post, so the one-Facebook-post rule is unaffected). Set `"fb_stories": false` in brand.json to skip Facebook stories. A story failure never blocks the reels.
+- TikTok stories can't be automated: TikTok only allows stories from its phone app (not TikTok Studio on a computer).
+- The user drops new story files in ~/Documents/Claude/<Brand>/Stories.

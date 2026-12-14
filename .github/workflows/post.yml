@@ -60,22 +60,30 @@ jobs:
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
         run: python3 post.py ${{ github.event.inputs.now == 'true' && '--now' || '' }}
 
+      - name: Post the next story
+        if: always() && steps.slot.outputs.due == 'true'
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+        run: python3 stories.py || true   # a story problem never blocks the reels
+
       - name: Save queue progress
         if: always() && steps.slot.outputs.due == 'true'
         run: |
           echo "${{ steps.slot.outputs.slot }}" > last_slot.txt
           git config user.name "hayattime-bot"
           git config user.email "hayattime-bot@users.noreply.github.com"
-          git add queue.json last_slot.txt
+          git add queue.json last_slot.txt stories.json 2>/dev/null || git add queue.json last_slot.txt
           git diff --cached --quiet || git commit -m "Posted: update queue"
           for i in 1 2 3 4; do
             git push && break
             # someone else (stats, the TikTok script) changed queue.json meanwhile: merge, don't lose our "posted" mark
             cp queue.json /tmp/ours.json
+            [ -f stories.json ] && cp stories.json /tmp/ours_stories.json
             git fetch -q origin main && git reset -q --hard origin/main
             python3 merge_queue.py /tmp/ours.json
+            [ -f /tmp/ours_stories.json ] && python3 stories.py --merge /tmp/ours_stories.json
             echo "${{ steps.slot.outputs.slot }}" > last_slot.txt
-            git add queue.json last_slot.txt
+            git add queue.json last_slot.txt stories.json 2>/dev/null || git add queue.json last_slot.txt
             git diff --cached --quiet || git commit -q -m "Posted: update queue (merged)"
             sleep 3
           done
