@@ -4,15 +4,20 @@ Reads queue.json + brand.json, asks Meta for each posted reel's numbers (Instagr
 Instagram trial reel, Facebook reel) and writes stats.json. The token comes from the META_TOKEN
 secret; nothing secret is written to the file.
 """
-import base64, datetime, json, os, re, subprocess, tempfile, urllib.parse, urllib.request
+import base64, datetime, json, os, re, subprocess, tempfile, time, urllib.parse, urllib.request
 
 G = 'https://graph.facebook.com/v24.0'
 TOKEN = os.environ.get('META_TOKEN', '').strip()
 BRAND = json.load(open('brand.json'))
 Q = json.load(open('queue.json'))
 SLOTS = os.environ.get('SLOTS', '')
-RECENT = 15   # how many recent posts get fresh numbers
+RECENT = 15   # at least this many recent posts get fresh numbers (plus everything from the last 15 days, up to 60)
 CONTENT = json.load(open('content_map.json')) if os.path.exists('content_map.json') else {}
+try:                                     # last snapshot: older posts keep the numbers they had
+    PREV = json.load(open('stats.json'))
+except Exception:
+    PREV = {}
+PREV_POSTS = {p.get('file'): p for p in PREV.get('posts', [])}
 
 
 def small_jpeg(url, width):
@@ -69,7 +74,20 @@ def idea_of(fname):
     return re.sub(r'(_v\d+.*|_newmix)$', '', stem)
 
 
+TRANSIENT = ('unexpected error', 'unknown error', 'retry your request', 'timed out', 'temporarily')
+
+
 def get(path, **params):
+    """GET from the Graph API (read-only). Meta's 'unexpected error, retry later' answers get two more tries."""
+    for attempt in range(3):
+        r = _get(path, **dict(params))
+        if 'error' not in r or not any(t in str(r['error']).lower() for t in TRANSIENT):
+            return r
+        time.sleep(3 * (attempt + 1))
+    return r
+
+
+def _get(path, **params):
     params['access_token'] = params.pop('access_token_override', None) or TOKEN
     try:
         with urllib.request.urlopen(f'{G}/{path}?{urllib.parse.urlencode(params)}', timeout=30) as r:
@@ -242,6 +260,9 @@ def account_daily_views(days=14):
                 out['facebook_metric'] = metric
                 break
     out.update(daily_follows(days, now, pt))
+    for k, v in (PREV.get('account_views') or {}).items():
+        if k not in out and v:
+            out[k] = v                  # Meta refused this run: keep the last good numbers
     return out
 
 
@@ -287,18 +308,25 @@ if TOKEN:
         sample = next((((q.get('results') or {}).get(key) or {}).get('id') for q in posted if ((q.get('results') or {}).get(key) or {}).get('id')), None)
         if sample:
             check_metrics(kind, path.format(sample), cands)
+_cut = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=15)).strftime('%Y-%m-%dT%H:%M:%SZ')
+FRESH = min(60, max(RECENT, sum(1 for q in posted if q.get('posted_at', '') >= _cut)))
 for n, q in enumerate(posted):
     res = q.get('results') or {}
+    old_p = PREV_POSTS.get(q['file'], {})
     c = CONTENT.get(q['file'], {})
     p = {'file': q['file'], 'posted_at': q.get('posted_at'), 'status': q['status'],
          'hook': hook_of(q['caption']),
          'idea': c.get('idea') or idea_of(q['file']), 'format': c.get('format') or 'Untagged'}
-    if n < RECENT:
+    if n < FRESH:
         p['length_s'] = video_seconds(q['file'])
+    elif old_p.get('length_s'):
+        p['length_s'] = old_p['length_s']
     ig_id = (res.get('ig') or {}).get('id')
     if TOKEN and ig_id and n < 30:
         m = get(ig_id, fields='thumbnail_url')
         p['thumb'] = small_jpeg(m.get('thumbnail_url'), 120)
+    if not p.get('thumb') and old_p.get('thumb'):
+        p['thumb'] = old_p['thumb']
     for key, label in (('ig', 'instagram'), ('trial', 'trial'), ('fb', 'facebook'), ('tt', 'tiktok')):
         r = res.get(key) or {}
         entry = {'ok': 'id' in r}
@@ -306,11 +334,16 @@ for n, q in enumerate(posted):
             entry['link'] = r['permalink']
         if r.get('error'):
             entry['error'] = str(r['error'])[:160]
-        if TOKEN and n < RECENT and 'id' in r:
+        if TOKEN and n < FRESH and 'id' in r:
             if key in ('ig', 'trial'):
                 entry.update(ig_numbers(r['id']))
             elif key == 'fb':
                 entry.update(fb_numbers(r['id']))
+        prev_lane = old_p.get(label) or {}
+        if 'id' in r and entry.get('views') is None and prev_lane.get('views') is not None:
+            # not refreshed this run (older post, or Meta refused just now): keep the last numbers
+            entry.update({k: v for k, v in prev_lane.items() if k not in entry or k == 'error'})
+            entry.pop('error', None)
         if r or key in ('ig', 'fb'):
             p[label] = entry
     ts = q.get('tiktok_studio')

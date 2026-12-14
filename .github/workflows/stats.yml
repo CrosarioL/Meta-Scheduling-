@@ -7,6 +7,9 @@ on:
     types: [completed]
   schedule:
     - cron: '41 */6 * * *'
+  push:                       # queue changes show on Posting HQ within minutes
+    branches: [main]
+    paths: ['queue.json', 'content_map.json']
   workflow_dispatch:
 
 permissions:
@@ -19,7 +22,7 @@ concurrency:
 jobs:
   stats:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - name: Collect stats
