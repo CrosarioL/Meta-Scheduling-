@@ -216,7 +216,9 @@ def main():
     i = next((k for k, q in enumerate(Q) if q['status'] == 'partial' and q.get('retries', 0) < 2), None)
     if i is None:
         # newest curated batch first (higher priority), otherwise queue order
-        pend = [k for k, q in enumerate(Q) if q['status'] == 'pending']
+        # an entry may say "not_before": "<ISO UTC>" (date-tied videos wait until then)
+        now_iso = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+        pend = [k for k, q in enumerate(Q) if q['status'] == 'pending' and q.get('not_before', '') <= now_iso]
         i = max(pend, key=lambda k: (Q[k].get('priority', 0), -k)) if pend else None
     if i is None:
         print('QUEUE EMPTY')
