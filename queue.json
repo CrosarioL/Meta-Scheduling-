@@ -1561,6 +1561,11 @@
    },
    "ig_comment": {
     "id": "17868453312696273"
+   },
+   "trial": {
+    "id": "18235779355335047",
+    "permalink": "https://www.instagram.com/reel/Dg-gTzJJo2N/",
+    "tries": 1
    }
   },
   "posted_at": "2026-12-15T12:07:19Z"
@@ -1569,7 +1574,7 @@
   "file": "hayattime_grave_b.mp4",
   "caption": "Everyone knows the three questions of the grave. Almost nobody gets ready for the fourth.\n\nWho is your Lord? What is your religion? Who is this man who was sent to you? Then the angels ask: \"And how did you know?\" (Abu Dawud 4753)\n\nThe believer says: \"I read the Book of Allah, believed in it and affirmed it.\" A caller from the sky answers: \"My servant has spoken the truth. Open for him a door to Paradise.\"\n\nThe one who just said what the people around him said is told: \"You didn't know, and you didn't read.\" (Sahih al-Bukhari 1338)\n\nReading it in a language you understand is how that answer becomes yours.\n\nComment APP and I'll DM you HayatTime 👇\n\n#hayattime #quran #islamicreminder",
   "comment": "Comment APP 👇 and I'll DM you HayatTime",
-  "status": "pending",
+  "status": "posted",
   "priority": 6,
   "sha256": "bede760e72f536808e9baf2b34e1034b5571cf0892f9a03875f6291f8d159104",
   "trial_file": "trial_hayattime_grave_b.mp4",
@@ -1577,7 +1582,22 @@
   "tiktok_studio": {
    "scheduled_for": "2026-12-15T20:50:00Z",
    "account": "hayattime"
-  }
+  },
+  "results": {
+   "fb": {
+    "id": "1957690368728033",
+    "permalink": "https://www.facebook.com/reel/1957690368728033/",
+    "kind": "reel"
+   },
+   "ig": {
+    "id": "18103656581437140",
+    "permalink": "https://www.instagram.com/reel/Dg-gLg6x3cc/"
+   },
+   "ig_comment": {
+    "id": "18107111558359625"
+   }
+  },
+  "posted_at": "2026-12-15T17:09:28Z"
  },
  {
   "file": "hayattime_claim1_tribunal_a.mp4",
