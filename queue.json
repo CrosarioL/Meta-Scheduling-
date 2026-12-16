@@ -1629,10 +1629,6 @@
   },
   "posted_at": "2026-12-15T21:08:07Z",
   "tiktok_backfill": 4,
-  "tiktok_studio_to_delete": {
-   "scheduled_for": "2026-12-17T20:50:00Z",
-   "account": "hayattime"
-  },
   "tiktok_studio": {
    "scheduled_for": "2026-12-16T02:10:00Z",
    "account": "hayattime"
