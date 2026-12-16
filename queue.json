@@ -1692,6 +1692,11 @@
    },
    "ig_comment": {
     "id": "18124885172595745"
+   },
+   "trial": {
+    "id": "18085306433549463",
+    "permalink": "https://www.instagram.com/reel/DhBFDQChGCB/",
+    "tries": 1
    }
   },
   "posted_at": "2026-12-16T12:07:35Z"
@@ -1700,7 +1705,7 @@
   "file": "hayattime_claim1_ref_a.mp4",
   "caption": "Sharia law, on trial: cutting hands, stoning, and what the sources really say.\n\nCutting a hand needs a stolen amount of at least a quarter dinar (Sahih al-Bukhari 6789), and Umar (RA) paused the punishment in the Year of Ashes, when people were starving (Musannaf Abd al-Razzaq).\n\nBefore any of that, zakat makes the rich give 2.5% every year, so the poor are fed first (Quran 9:60).\n\nAdultery needs four witnesses to the act itself (Quran 24:4), and when a man came to confess, the Prophet ﷺ turned away from him again and again (Sahih al-Bukhari 6815, Sahih Muslim 1691).\n\nThe law is there to protect families, and the Quran's first step is \"do not even come near\" (Quran 17:32).\n\nMeanwhile 9 in 10 US federal cases end in a plea deal (Pew Research 2019), and most released prisoners are arrested again (BJS 2021).\n\nCheck every hadith you hear. Normal AI makes up hadith that don't exist; HayatTime answers from the Quran and Sunnah with the source shown.\n\nComment APP and I'll DM you HayatTime 👇\n\n#hayattime #islam #sharia",
   "comment": "Comment APP 👇 and I'll DM you HayatTime",
-  "status": "pending",
+  "status": "posted",
   "priority": 4.8,
   "sha256": "96c4427a4e7db8ea2f71fd72110ec8603e6123158a41dff3f2b364f35178595b",
   "trial_file": "trial_hayattime_claim1_ref_a.mp4",
@@ -1708,7 +1713,22 @@
   "tiktok_studio": {
    "scheduled_for": "2026-12-17T11:50:00Z",
    "account": "hayattime"
-  }
+  },
+  "results": {
+   "fb": {
+    "id": "1878943900103800",
+    "permalink": "https://www.facebook.com/reel/1878943900103800/",
+    "kind": "reel"
+   },
+   "ig": {
+    "id": "18109677713018398",
+    "permalink": "https://www.instagram.com/reel/DhBE0uvhd63/"
+   },
+   "ig_comment": {
+    "id": "18099235853492847"
+   }
+  },
+  "posted_at": "2026-12-16T17:08:13Z"
  },
  {
   "file": "hayattime_claim1_ref_b.mp4",
