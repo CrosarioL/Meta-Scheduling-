@@ -3,7 +3,7 @@
   python3 comments.py list            -> comments.json (recent posts' comments + replies, with likes)
   python3 comments.py hide ID1,ID2... -> hides those comments (Instagram: hide=true; Facebook: is_hidden=true)
 The workflow encrypts comments.json with comments_pub.pem before uploading it, because this repo is public."""
-import json, os, sys, urllib.parse, urllib.request
+import json, os, re, sys, urllib.parse, urllib.request
 
 G = 'https://graph.facebook.com/v24.0'
 TOKEN = os.environ['META_TOKEN']
@@ -94,7 +94,44 @@ def do_hide(ids):
     print(f'hidden {ok}, failed {bad}')
 
 
+# Auto filter: hides new comments that match these (insults to Islam, the Prophet ﷺ, Muslims, and slurs).
+# Only hides; anyone can still see their own comment. Logs IDs and counts only, never the text (logs are public).
+BLOCK = re.compile(r'''(p(a)?edo|p(a)?edophile|child\s*bride|camel\s*(f|j)|pisslam|muzz(ie|y)|moslem|
+    towel\s*head|rag\s*head|sand\s*n|goat\s*f|false\s*prophet|fake\s*prophet|allah\s*(is|isn.?t)\s*(fake|real|a\s*demon|satan)|
+    moon\s*god|satan(ic)?\s*(cult|religion)|death\s*cult|terrorist\s*religion|burn\s*(the|a)?\s*(quran|koran)|
+    islam\s*is\s*(cancer|a\s*cancer|evil|trash|garbage|a\s*cult|cult|disgusting)|
+    \bgoy(im|um)?\b|good\s*goy|\bk[i1]ke|\bchud\b|🤮|🖕|🐷|🐖)''', re.I | re.X)
+
+
+def do_auto():
+    hidden = 0
+    ig = BRAND['ig_user_id']
+    media = call(f'{ig}/media', fields='id,comments_count', limit=N_MEDIA).get('data', [])
+    for m in media:
+        if not m.get('comments_count'):
+            continue
+        for c in pages(f"{m['id']}/comments", fields='id,text,hidden,replies{id,text,hidden}', limit=50):
+            for x in [c] + (c.get('replies') or {}).get('data', []):
+                if not x.get('hidden') and BLOCK.search(x.get('text') or ''):
+                    if call(x['id'], method='POST', hide='true').get('success'):
+                        hidden += 1
+                        print('hid IG', x['id'])
+    pt = page_token()
+    if pt:
+        for p in call(f"{BRAND['fb_page_id']}/video_reels", token=pt, fields='id', limit=N_MEDIA).get('data', []) + \
+                 call(f"{BRAND['fb_page_id']}/posts", token=pt, fields='id', limit=N_MEDIA).get('data', []):
+            for c in pages(f"{p['id']}/comments", token=pt, filter='stream', fields='id,message,is_hidden', limit=100):
+                if not c.get('is_hidden') and BLOCK.search(c.get('message') or ''):
+                    if call(c['id'], method='POST', token=pt, is_hidden='true').get('success'):
+                        hidden += 1
+                        print('hid FB', c['id'])
+    print('auto filter: hidden', hidden)
+
+
 if __name__ == '__main__':
+    if sys.argv[1] == 'auto':
+        do_auto()
+        sys.exit()
     if sys.argv[1] == 'list':
         do_list()
     elif sys.argv[1] == 'hide':

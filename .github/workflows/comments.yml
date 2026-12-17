@@ -3,12 +3,14 @@ name: Comments
 # Comment moderation: "list" reads recent comments (saved encrypted, since this repo is public);
 # "hide" hides the comment IDs given. Never posts, replies or deletes.
 on:
+  schedule:
+    - cron: '23 * * * *'        # auto filter every hour
   workflow_dispatch:
     inputs:
       mode:
-        description: 'list or hide'
+        description: 'list, hide or auto'
         required: true
-        default: list
+        default: auto
       ids:
         description: 'comma-separated comment IDs (hide only)'
         required: false
@@ -53,3 +55,8 @@ jobs:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           IDS: ${{ inputs.ids }}
         run: python3 comments.py hide "$IDS"
+      - name: Auto filter
+        if: github.event_name == 'schedule' || inputs.mode == 'auto'
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+        run: python3 comments.py auto
