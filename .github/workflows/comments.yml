@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'list, hide, auto or dry (decide without hiding)'
+        description: 'list, hide, auto, dry or probe'
         required: true
         default: auto
       ids:
@@ -80,3 +80,12 @@ jobs:
             decisions.json.enc
             k.enc
           retention-days: 1
+      - name: Probe GitHub Models
+        if: inputs.mode == 'probe'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          for m in openai/gpt-4.1 openai/gpt-4.1-mini meta/llama-3.3-70b-instruct; do
+            curl -s -D - -o body.txt https://models.github.ai/inference/chat/completions -H "Authorization: Bearer $GITHUB_TOKEN" -H "Content-Type: application/json" -H "Accept: application/json" -d "{\"model\":\"$m\",\"messages\":[{\"role\":\"user\",\"content\":\"Say yes\"}],\"max_tokens\":5}" | grep -iE "^HTTP|content-type|x-ratelimit|server"
+            echo "BODY($m): $(head -c 300 body.txt)"
+          done
