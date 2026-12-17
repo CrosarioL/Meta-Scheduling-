@@ -1,0 +1,55 @@
+name: Comments
+
+# Comment moderation: "list" reads recent comments (saved encrypted, since this repo is public);
+# "hide" hides the comment IDs given. Never posts, replies or deletes.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'list or hide'
+        required: true
+        default: list
+      ids:
+        description: 'comma-separated comment IDs (hide only)'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  comments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            comments.py
+            brand.json
+            comments_pub.pem
+          sparse-checkout-cone-mode: false
+      - name: List comments (encrypted)
+        if: inputs.mode == 'list'
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+        run: |
+          python3 comments.py list
+          openssl rand -hex 32 > k.txt
+          openssl enc -aes-256-cbc -pbkdf2 -salt -in comments.json -out comments.json.enc -pass file:k.txt
+          openssl pkeyutl -encrypt -pubin -inkey comments_pub.pem -pkeyopt rsa_padding_mode:oaep -in k.txt -out k.enc
+          rm comments.json k.txt
+      - uses: actions/upload-artifact@v4
+        if: inputs.mode == 'list'
+        with:
+          name: comments
+          path: |
+            comments.json.enc
+            k.enc
+          retention-days: 1
+      - name: Hide comments
+        if: inputs.mode == 'hide'
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          IDS: ${{ inputs.ids }}
+        run: python3 comments.py hide "$IDS"
