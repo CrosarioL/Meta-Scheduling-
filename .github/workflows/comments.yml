@@ -63,6 +63,7 @@ jobs:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DRY: ${{ inputs.mode == 'dry' && '1' || '0' }}
+          NO_MODEL: '1'          # backup layer: obvious words only; Claude on the Mac does the reading
         run: |
           python3 moderate.py
           if [ "$DRY" = 1 ]; then

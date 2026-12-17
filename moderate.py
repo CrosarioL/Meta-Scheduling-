@@ -31,6 +31,8 @@ severe and critical, choose severe. Answer ONLY JSON: {"items":[{"id":"...","lab
 
 
 def ask(batch):
+    if os.environ.get('NO_MODEL') == '1':
+        return None
     body = json.dumps({'model': MODEL, 'temperature': 0, 'response_format': {'type': 'json_object'},
                        'messages': [{'role': 'system', 'content': RULES},
                                     {'role': 'user', 'content': json.dumps(batch, ensure_ascii=False)}]}).encode()
