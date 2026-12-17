@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'list, hide or auto'
+        description: 'list, hide, auto or dry (decide without hiding)'
         required: true
         default: auto
       ids:
@@ -18,6 +18,7 @@ on:
 
 permissions:
   contents: read
+  models: read
 
 jobs:
   comments:
@@ -30,6 +31,7 @@ jobs:
             comments.py
             brand.json
             comments_pub.pem
+            moderate.py
           sparse-checkout-cone-mode: false
       - name: List comments (encrypted)
         if: inputs.mode == 'list'
@@ -55,8 +57,25 @@ jobs:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           IDS: ${{ inputs.ids }}
         run: python3 comments.py hide "$IDS"
-      - name: Auto filter
-        if: github.event_name == 'schedule' || inputs.mode == 'auto'
+      - name: Read and moderate
+        if: github.event_name == 'schedule' || inputs.mode == 'auto' || inputs.mode == 'dry'
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
-        run: python3 comments.py auto
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DRY: ${{ inputs.mode == 'dry' && '1' || '0' }}
+        run: |
+          python3 moderate.py
+          if [ "$DRY" = 1 ]; then
+            openssl rand -hex 32 > k.txt
+            openssl enc -aes-256-cbc -pbkdf2 -salt -in decisions.json -out decisions.json.enc -pass file:k.txt
+            openssl pkeyutl -encrypt -pubin -inkey comments_pub.pem -pkeyopt rsa_padding_mode:oaep -in k.txt -out k.enc
+          fi
+          rm -f decisions.json k.txt
+      - uses: actions/upload-artifact@v4
+        if: inputs.mode == 'dry'
+        with:
+          name: decisions
+          path: |
+            decisions.json.enc
+            k.enc
+          retention-days: 1
