@@ -1,6 +1,6 @@
 {
  "brand": "HayatTime",
- "updated": "2026-12-18T02:30:07Z",
+ "updated": "2026-12-18T03:04:15Z",
  "slots_utc": [
   "11:47",
   "16:47",
@@ -41,7 +41,7 @@
   "trials": true,
   "facebook": true,
   "tiktok": "STUDIO",
-  "tiktok_scheduled": 39
+  "tiktok_scheduled": 41
  },
  "followers": {
   "instagram": {
@@ -110,7 +110,7 @@
    },
    {
     "date": "2026-12-17",
-    "views": 13426
+    "views": 13464
    }
   ],
   "facebook": [
@@ -168,7 +168,7 @@
    },
    {
     "date": "2026-12-17",
-    "views": 9671
+    "views": 9715
    }
   ],
   "facebook_metric": "page_media_view",
@@ -523,29 +523,29 @@
    }
   },
   "last_7_days": {
-   "views": 123240,
+   "views": 123278,
    "views/follow_type": {
-    "FOLLOWER": 2550,
-    "NON_FOLLOWER": 120688,
-    "UNKNOWN": 2
+    "UNKNOWN": 2,
+    "NON_FOLLOWER": 120725,
+    "FOLLOWER": 2551
    },
    "views/media_product_type": {
     "POST": 22,
     "STORY": 625,
-    "REEL": 122593
+    "REEL": 122631
    },
-   "reach": 98509,
+   "reach": 98547,
    "reach/follow_type": {
-    "NON_FOLLOWER": 98023,
+    "NON_FOLLOWER": 98060,
     "FOLLOWER": 635
    },
    "reach/media_product_type": {
     "STORY": 160,
     "POST": 6,
-    "REEL": 98509
+    "REEL": 98547
    },
-   "accounts_engaged": 10025,
-   "total_interactions": 11769,
+   "accounts_engaged": 10082,
+   "total_interactions": 11784,
    "profile_links_taps": 0
   },
   "refused": {
@@ -612,16 +612,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhDppsjTs05/",
-    "views": 2631,
-    "reach": 2276,
+    "views": 2639,
+    "reach": 2279,
     "likes": 105,
     "comments": 4,
     "shares": 7,
-    "saved": 34,
-    "total_interactions": 157,
-    "reels_skip_rate": 41.7,
+    "saved": 35,
+    "total_interactions": 158,
+    "reels_skip_rate": 41.6,
     "avg_watch_time_s": 23.8,
-    "video_view_total_time_s": 55082.3
+    "video_view_total_time_s": 55213.8
    },
    "facebook": {
     "ok": true,
@@ -695,16 +695,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhDHOJ8IjEG/",
-    "views": 3011,
-    "reach": 2762,
-    "likes": 147,
+    "views": 3038,
+    "reach": 2787,
+    "likes": 148,
     "comments": 3,
     "shares": 30,
-    "saved": 81,
-    "total_interactions": 273,
-    "reels_skip_rate": 41.4,
+    "saved": 82,
+    "total_interactions": 275,
+    "reels_skip_rate": 41.3,
     "avg_watch_time_s": 27.2,
-    "video_view_total_time_s": 71633.1
+    "video_view_total_time_s": 71952.6
    },
    "trial": {
     "ok": true,
@@ -723,8 +723,8 @@
    "facebook": {
     "ok": true,
     "link": "https://www.facebook.com/reel/2657455008035973/",
-    "views": 221,
-    "fb_reels_total_plays": 243,
+    "views": 222,
+    "fb_reels_total_plays": 244,
     "fb_reels_replay_count": 22,
     "avg_time_watched_s": 13.1,
     "view_time_s": 2902.7,
@@ -795,7 +795,7 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhBgRmlif1M/",
-    "views": 4548,
+    "views": 4554,
     "reach": 3880,
     "likes": 275,
     "comments": 18,
@@ -804,7 +804,7 @@
     "total_interactions": 518,
     "reels_skip_rate": 41.3,
     "avg_watch_time_s": 30.5,
-    "video_view_total_time_s": 120352.3
+    "video_view_total_time_s": 120359.1
    },
    "trial": {
     "ok": true,
@@ -823,11 +823,11 @@
    "facebook": {
     "ok": true,
     "link": "https://www.facebook.com/reel/987135464272757/",
-    "views": 4957,
-    "fb_reels_total_plays": 5310,
-    "fb_reels_replay_count": 353,
+    "views": 4962,
+    "fb_reels_total_plays": 5317,
+    "fb_reels_replay_count": 355,
     "avg_time_watched_s": 13.2,
-    "view_time_s": 65595.1,
+    "view_time_s": 65667.6,
     "post_video_followers": 19,
     "post_video_social_actions": {
      "SHARE": 18,
@@ -836,19 +836,19 @@
     "retention_pct": [
      100.0,
      99.9,
-     83.2,
-     71.1,
-     66.8,
+     83.3,
+     71.2,
+     66.9,
      63.7,
      60.4,
-     55.8,
+     55.9,
      52.6,
      48.3,
      44.3,
-     41.7,
+     41.8,
      39.7,
      37.6,
-     35.9,
+     36.0,
      34.7,
      34.2,
      33.1,
@@ -874,7 +874,7 @@
      3.6,
      2.8,
      2.7,
-     2.4
+     2.3
     ],
     "likes": 72
    },
@@ -923,48 +923,48 @@
    "facebook": {
     "ok": true,
     "link": "https://www.facebook.com/reel/1878943900103800/",
-    "views": 10155,
-    "fb_reels_total_plays": 11285,
-    "fb_reels_replay_count": 1130,
+    "views": 10184,
+    "fb_reels_total_plays": 11318,
+    "fb_reels_replay_count": 1134,
     "avg_time_watched_s": 22.3,
-    "view_time_s": 225972.1,
+    "view_time_s": 227039.4,
     "post_video_followers": 162,
     "post_video_social_actions": {
      "SHARE": 186,
      "COMMENT": 33
     },
     "retention_pct": [
-     99.9,
-     99.9,
-     82.9,
-     71.8,
-     68.3,
+     99.7,
+     99.7,
+     82.8,
+     71.7,
+     68.2,
      66.4,
-     64.8,
+     64.7,
      63.2,
-     60.5,
+     60.4,
      59.2,
      55.6,
-     53.2,
-     52.2,
+     53.1,
+     52.1,
      50.7,
-     48.9,
-     48.0,
+     48.8,
+     47.9,
      47.4,
      46.8,
      46.1,
-     45.4,
+     45.3,
      44.6,
-     44.0,
-     42.4,
-     38.8,
+     43.9,
+     42.3,
+     38.7,
      28.1,
      26.3,
      25.9,
      25.5,
      24.9,
      24.3,
-     23.7,
+     23.6,
      20.2,
      18.6,
      17.0,
@@ -995,30 +995,30 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhAidJfhWba/",
-    "views": 4209,
+    "views": 4210,
     "reach": 3648,
-    "likes": 216,
+    "likes": 217,
     "comments": 3,
     "shares": 115,
-    "saved": 105,
-    "total_interactions": 450,
+    "saved": 106,
+    "total_interactions": 452,
     "reels_skip_rate": 44.1,
     "avg_watch_time_s": 27.9,
-    "video_view_total_time_s": 103387.5
+    "video_view_total_time_s": 103438.6
    },
    "trial": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhBFDQChGCB/",
-    "views": 2555,
+    "views": 2556,
     "reach": 2243,
-    "likes": 114,
+    "likes": 115,
     "comments": 2,
     "shares": 48,
     "saved": 63,
-    "total_interactions": 238,
+    "total_interactions": 239,
     "reels_skip_rate": 44.3,
-    "avg_watch_time_s": 27.5,
-    "video_view_total_time_s": 61694.1
+    "avg_watch_time_s": 27.6,
+    "video_view_total_time_s": 61764.4
    },
    "facebook": {
     "ok": true,
@@ -1094,30 +1094,30 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/Dg-7eqmMHhh/",
-    "views": 55876,
-    "reach": 48963,
-    "likes": 3986,
+    "views": 55908,
+    "reach": 49062,
+    "likes": 3994,
     "comments": 156,
     "shares": 476,
-    "saved": 1482,
-    "total_interactions": 6447,
+    "saved": 1483,
+    "total_interactions": 6458,
     "reels_skip_rate": 35.4,
     "avg_watch_time_s": 31.1,
-    "video_view_total_time_s": 1530244.5
+    "video_view_total_time_s": 1530573.5
    },
    "trial": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhAijn9zvPm/",
-    "views": 24459,
+    "views": 24471,
     "reach": 20896,
-    "likes": 1196,
+    "likes": 1197,
     "comments": 50,
     "shares": 303,
     "saved": 581,
-    "total_interactions": 2212,
+    "total_interactions": 2213,
     "reels_skip_rate": 39.2,
     "avg_watch_time_s": 28.5,
-    "video_view_total_time_s": 618387.8
+    "video_view_total_time_s": 618417.2
    },
    "facebook": {
     "ok": true,
