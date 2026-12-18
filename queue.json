@@ -1847,7 +1847,7 @@
   "file": "hayattime_claim2_short.mp4",
   "caption": "\"Your Quran just copied the Bible.\" The defence had one question. Wait for the last one 👀\n\nThe Prophet ﷺ couldn't read or write (Quran 29:48), and the oldest Arabic Bible copies come from the 800s, two centuries after him (S. Griffith, The Bible in Arabic, 2013).\n\nThe Bible says on the seventh day God \"rested\" (Genesis 2:2). The Quran says \"no weariness touched Us\" (Quran 50:38).\n\nIn Yusuf's story Egypt's ruler is \"the king\" (Quran 12:43). In Musa's story he is \"Pharaoh\", the title Egyptians only started using around Musa's time, and hieroglyphs weren't read again until 1822.\n\nNext on trial: where the sun sets. Follow so you don't miss it.\n\nGot doubts? Ask DeenGPT inside HayatTime. It answers from the Quran and Sunnah and shows its sources. Normal AI makes hadith up.\n\nComment DEEN and I'll DM you HayatTime 👇\n\n#hayattime #islam #quran",
   "comment": "Comment DEEN 👇 and I'll DM you HayatTime",
-  "status": "pending",
+  "status": "posted",
   "priority": 9,
   "sha256": "1887ae6f62ecee1eb069fd16e6b0f799f4eb7bdb4f17794f93ef470dff675471",
   "trial_file": "trial_hayattime_claim2_short.mp4",
@@ -1855,7 +1855,22 @@
   "tiktok_studio": {
    "scheduled_for": "2026-12-18T11:50:00Z",
    "account": "hayattime"
-  }
+  },
+  "results": {
+   "fb": {
+    "id": "1198987962574707",
+    "permalink": "https://www.facebook.com/reel/1198987962574707/",
+    "kind": "reel"
+   },
+   "ig": {
+    "id": "18142243108705107",
+    "permalink": "https://www.instagram.com/reel/DhGOVYwNA7M/"
+   },
+   "ig_comment": {
+    "id": "18090871421711464"
+   }
+  },
+  "posted_at": "2026-12-18T17:07:37Z"
  },
  {
   "file": "hayattime_claim_2_tribunal_tight.mp4",
@@ -1882,6 +1897,11 @@
    },
    "ig_comment": {
     "id": "18170592766473180"
+   },
+   "trial": {
+    "id": "18661382020017152",
+    "permalink": "https://www.instagram.com/reel/DhGOevJBYht/",
+    "tries": 1
    }
   },
   "posted_at": "2026-12-18T12:09:15Z"
