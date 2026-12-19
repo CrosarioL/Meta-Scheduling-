@@ -1935,7 +1935,11 @@
     "id": "18122725681800981"
    }
   },
-  "tiktok_backfill": "2026-12-19T15:35:35Z"
+  "tiktok_backfill": "2026-12-19T15:35:35Z",
+  "tiktok_studio": {
+   "scheduled_for": "2026-12-19T18:25:00Z",
+   "account": "hayattime"
+  }
  },
  {
   "file": "hayattime_clothes_dua_a.mp4",
