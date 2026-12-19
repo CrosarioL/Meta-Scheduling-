@@ -1,0 +1,61 @@
+name: Comments (cloud guard)
+
+# The cloud comment guard (a Claude Code cloud scheduled task) talks to this workflow through the
+# claude/moderation branch, because it has no GitHub CLI login: it pushes moderation/request.json,
+# this workflow answers in moderation/out/. Comments are encrypted (this repo is public).
+on:
+  push:
+    branches: ['claude/moderation']
+    paths: ['moderation/request.json']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: comments-cloud
+  cancel-in-progress: false
+
+jobs:
+  answer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            comments.py
+            brand.json
+            comments_pub.pem
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/moderation
+          path: mod
+          sparse-checkout: moderation
+      - name: Do the request
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+        run: |
+          MODE=$(python3 -c "import json;print(json.load(open('mod/moderation/request.json'))['mode'])")
+          NONCE=$(python3 -c "import json;print(json.load(open('mod/moderation/request.json'))['nonce'])")
+          OUT=mod/moderation/out; rm -rf $OUT; mkdir -p $OUT
+          if [ "$MODE" = list ]; then
+            python3 comments.py list
+            openssl rand -hex 32 > k.txt
+            openssl enc -aes-256-cbc -pbkdf2 -salt -in comments.json -out $OUT/comments.json.enc -pass file:k.txt
+            openssl pkeyutl -encrypt -pubin -inkey comments_pub.pem -pkeyopt rsa_padding_mode:oaep -in k.txt -out $OUT/k.enc
+            rm comments.json k.txt
+            echo ok > $OUT/status.txt
+          elif [ "$MODE" = hide ]; then
+            IDS=$(python3 -c "import json;print(json.load(open('mod/moderation/request.json'))['ids'])")
+            python3 comments.py hide "$IDS" 2>&1 | grep -E "hidden|could not" > $OUT/status.txt || echo "hide produced no summary" > $OUT/status.txt
+          else
+            echo "unknown mode" > $OUT/status.txt
+          fi
+          echo "$NONCE" > $OUT/nonce.txt
+          cd mod
+          git config user.name "github-actions[bot]"; git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add -A moderation/out
+          git commit -qm "Moderation answer ($MODE)"
+          git push -q origin HEAD:claude/moderation
