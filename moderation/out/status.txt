@@ -1,1 +1,1 @@
-ok
+hidden 3, failed 0
