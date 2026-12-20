@@ -264,12 +264,8 @@ def main():
             pr['trial'] = ig_trial(pq['trial_file'], alt_caption(pq['caption']))
             pr['trial']['tries'] = tries
             log('trial for', pq['file'], 'ok' if 'id' in pr['trial'] else pr['trial'])
-    # CTA comment goes up about 15 minutes after the reel, not the instant it publishes
+    # CTA comment goes up straight after the reel (the owner asked for no wait)
     if 'id' in res.get('ig', {}) and q.get('comment') and 'ig_comment' not in res:
-        wait = 15 * 60 - (time.time() - locals().get('ig_live_at', 0))
-        if wait > 0:
-            log('waiting', int(wait // 60), 'min before the CTA comment')
-            time.sleep(wait)
         res['ig_comment'] = post(f"{res['ig']['id']}/comments", {'message': q['comment']})
     ok = all('id' in res.get(k, {}) for k in ('ig', 'fb'))
     if q['status'] == 'partial':
