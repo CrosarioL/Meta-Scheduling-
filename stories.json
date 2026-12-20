@@ -1,10 +1,19 @@
 [
  {
   "file": "hayattime_hadith_1_leave_him.jpg",
-  "status": "pending",
+  "status": "posted",
   "priority": 1,
   "sha": "fe7a9e7d3068db9449e83ee5815e95580f6b7a679fde4f125de5ffdbb05b8706",
-  "added_at": "2026-12-20T09:01:03Z"
+  "added_at": "2026-12-20T09:01:03Z",
+  "results": {
+   "ig": {
+    "id": "18020723393981690"
+   },
+   "fb": {
+    "id": "1933979850944671"
+   }
+  },
+  "posted_at": "2026-12-20T11:58:51Z"
  },
  {
   "file": "hayattime_hadith_2_the_lesson.jpg",
