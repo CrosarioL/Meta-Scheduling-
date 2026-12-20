@@ -17,10 +17,19 @@
  },
  {
   "file": "hayattime_hadith_2_the_lesson.jpg",
-  "status": "pending",
+  "status": "posted",
   "priority": 1,
   "sha": "b448f811b2be1f656454873bd42fa582cb48321357a4bc4d3c6a286f8302ee14",
-  "added_at": "2026-12-20T09:01:03Z"
+  "added_at": "2026-12-20T09:01:03Z",
+  "results": {
+   "ig": {
+    "id": "18100206068159850"
+   },
+   "fb": {
+    "id": "1143406558524256"
+   }
+  },
+  "posted_at": "2026-12-20T16:54:08Z"
  },
  {
   "file": "hayattime_update_soon.jpg",
