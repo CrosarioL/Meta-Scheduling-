@@ -233,6 +233,21 @@ def main():
     todo = lambda k: k not in res or 'error' in res[k]
     if not BRAND.get('facebook', True):
         res['fb'] = {'id': 'off'}
+    # TEST (22 Dec 2026, owner's OK): brand.json "trial_first_test": N = for the next N videos the trial goes up BEFORE
+    # the main reel, to see if fewer trials get stuck at 0 views. Set it to 0 to go back to main first, trial hours later.
+    done_first = sum(1 for p in Q if p.get('results', {}).get('trial', {}).get('order') == 'first')
+    trial_first = (BRAND.get('trials', True) and bool(q.get('trial_file')) and not res
+                   and done_first < BRAND.get('trial_first_test', 0))
+    if trial_first:
+        try:
+            res['trial'] = ig_trial(q['trial_file'], alt_caption(q['caption']))
+        except Exception as e:   # a trial problem never blocks the main reel
+            res['trial'] = {'error': f'trial crashed: {e}'}
+        res['trial'].update(tries=1, order='first')
+        q['status'] = 'partial'   # saved now, so a crash after this point can't post the trial twice
+        json.dump(Q, open(QF, 'w'), ensure_ascii=False, indent=1)
+        log('trial FIRST for', q['file'], 'ok' if 'id' in res['trial'] else res['trial'])
+        q['status'] = 'pending'
     if todo('fb'):
         fb_text = q.get('fb_caption') or q['caption']
         for a, b in BRAND.get('fb_replace', {}).items():   # e.g. 'link in bio' -> 'link above' (the FB link line sits on top)
@@ -257,8 +272,9 @@ def main():
     elif tt and not tiktok.configured():
         log('tiktok: skipped, TIKTOK_* secrets not set yet (run tiktok_auth.py)')
     # Trial reel of the PREVIOUS video (a few hours after its main reel), using its own altered copy (make_trial.py)
-    if BRAND.get('trials', True):
+    if BRAND.get('trials', True) and not trial_first:
         prev = [p for p in Q if p is not q and p['status'] == 'posted' and p.get('trial_file')
+                and p.get('results', {}).get('trial', {}).get('order') != 'first'
                 and 'id' not in p.get('results', {}).get('trial', {}) and p.get('results', {}).get('trial', {}).get('tries', 0) < 2]
         if prev:
             pq = max(prev, key=lambda p: p.get('posted_at', ''))

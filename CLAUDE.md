@@ -23,6 +23,7 @@ Facebook posts automatically get `fb_link_line` from `brand.json` as the FIRST l
 ## Rules
 - Every version must be a real variation (different hook, pixels, CTA or body), never the same file re-uploaded.
 - Do not add a second Facebook post, and do not post anything by hand with the API; let the schedule do it.
+- TEST from 22 Dec 2026 (owner approved): `trial_first_test: 6` in brand.json makes the next 6 videos post the trial BEFORE the main reel (entries get `results.trial.order = "first"`). It returns to the old order by itself after 6; set it to 0 to stop early.
 - Do not change the trial logic in `post.py` (trials use the public video link; the repo must stay public for that).
 - Videos must be under 95 MB.
 
