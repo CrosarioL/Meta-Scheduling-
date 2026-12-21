@@ -234,7 +234,10 @@ def main():
     if not BRAND.get('facebook', True):
         res['fb'] = {'id': 'off'}
     if todo('fb'):
-        res['fb'] = fb_video(path, ((BRAND['fb_link_line'] + '\n\n') if BRAND.get('fb_link_line') else '') + q.get('fb_caption', q['caption']))
+        fb_text = q.get('fb_caption') or q['caption']
+        for a, b in BRAND.get('fb_replace', {}).items():   # e.g. 'link in bio' -> 'link above' (the FB link line sits on top)
+            fb_text = fb_text.replace(a, b)
+        res['fb'] = fb_video(path, ((BRAND['fb_link_line'] + '\n\n') if BRAND.get('fb_link_line') else '') + fb_text)
     if todo('ig'):
         res['ig'] = ig_reel(path, q['caption'])
         ig_live_at = time.time()
