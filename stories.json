@@ -88,9 +88,18 @@
  },
  {
   "file": "hayattime_follow_fr.jpg",
-  "status": "pending",
+  "status": "posted",
   "priority": 1,
   "sha": "08b798f0fb3acaee919f4d02f40ab714d2b8371ebe796ea26fbef8a25e861700",
-  "added_at": "2026-12-21T00:46:34Z"
+  "added_at": "2026-12-21T00:46:34Z",
+  "results": {
+   "ig": {
+    "id": "17983993185130818"
+   },
+   "fb": {
+    "id": "1180861787777610"
+   }
+  },
+  "posted_at": "2026-12-21T20:49:47Z"
  }
 ]
