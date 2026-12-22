@@ -355,7 +355,10 @@
   "status": "posted",
   "tiktok_studio": {
    "scheduled_for": "2026-12-03T11:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 259,
+   "likes": 17,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -379,7 +382,10 @@
   "status": "posted",
   "tiktok_studio": {
    "scheduled_for": "2026-12-03T16:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 586,
+   "likes": 89,
+   "comments": 2
   },
   "results": {
    "fb": {
@@ -403,7 +409,10 @@
   "status": "posted",
   "tiktok_studio": {
    "scheduled_for": "2026-12-03T20:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 100,
+   "likes": 3,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -427,7 +436,10 @@
   "status": "posted",
   "tiktok_studio": {
    "scheduled_for": "2026-12-04T11:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 152,
+   "likes": 10,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -451,7 +463,10 @@
   "status": "posted",
   "tiktok_studio": {
    "scheduled_for": "2026-12-04T16:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 261,
+   "likes": 18,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -475,7 +490,10 @@
   "status": "posted",
   "tiktok_studio": {
    "scheduled_for": "2026-12-04T20:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 558,
+   "likes": 51,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -499,7 +517,10 @@
   "status": "posted",
   "tiktok_studio": {
    "scheduled_for": "2026-12-05T11:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 483,
+   "likes": 55,
+   "comments": 0
   },
   "posted_at": "2026-12-05T21:05:11Z",
   "results": {
@@ -523,7 +544,10 @@
   "status": "posted",
   "tiktok_studio": {
    "scheduled_for": "2026-12-05T16:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 48,
+   "likes": 4,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -547,7 +571,10 @@
   "status": "posted",
   "tiktok_studio": {
    "scheduled_for": "2026-12-05T20:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 399,
+   "likes": 37,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -571,7 +598,10 @@
   "status": "posted",
   "tiktok_studio": {
    "scheduled_for": "2026-12-06T11:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 135,
+   "likes": 7,
+   "comments": 0
   },
   "posted_at": "2026-12-06T21:05:48Z",
   "results": {
@@ -595,7 +625,10 @@
   "status": "posted",
   "tiktok_studio": {
    "scheduled_for": "2026-12-06T16:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 562,
+   "likes": 64,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -619,7 +652,10 @@
   "status": "posted",
   "tiktok_studio": {
    "scheduled_for": "2026-12-06T20:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 131,
+   "likes": 8,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -700,7 +736,10 @@
   "tiktok_backfill": 3,
   "tiktok_studio": {
    "scheduled_for": "2026-12-12T05:30:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 604,
+   "likes": 88,
+   "comments": 2
   }
  },
  {
@@ -734,7 +773,10 @@
   "tiktok_backfill": 2,
   "tiktok_studio": {
    "scheduled_for": "2026-12-11T05:30:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 679,
+   "likes": 74,
+   "comments": 1
   }
  },
  {
@@ -795,7 +837,10 @@
   "tiktok_backfill": 1,
   "tiktok_studio": {
    "scheduled_for": "2026-12-10T05:30:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 797,
+   "likes": 96,
+   "comments": 1
   }
  },
  {
@@ -865,7 +910,10 @@
   "trial_file": "trial_v1_1_ssTBuS.mp4",
   "tiktok_studio": {
    "scheduled_for": "2026-12-02T11:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 167,
+   "likes": 13,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -897,7 +945,10 @@
   "trial_file": "trial_v2_1UNo0Pcn.mp4",
   "tiktok_studio": {
    "scheduled_for": "2026-12-02T16:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 681,
+   "likes": 74,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -929,7 +980,10 @@
   "trial_file": "trial_v3_1vjXe1An.mp4",
   "tiktok_studio": {
    "scheduled_for": "2026-12-02T20:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 669,
+   "likes": 79,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -1128,7 +1182,10 @@
   "tiktok_backfill": 1,
   "tiktok_studio": {
    "scheduled_for": "2026-12-08T03:45:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 1145,
+   "likes": 85,
+   "comments": 0
   }
  },
  {
@@ -1142,7 +1199,10 @@
   "tiktok_caption": "Her python stopped eating. At night it stretched out straight beside her, and she let it closer every night.\n\nShaytan never attacks on day one. He gets close until you trust him. He did it to Adam (AS) in Jannah: he whispered, then swore he was a sincere adviser (Al-A'raf 7:20-21).\n\n\"Do not follow the footsteps of Shaytan. Indeed, he is to you a clear enemy\" (2:168). You recite the protection from him every day. Stop reading words you can't feel.\n\nGet HayatTime from the link in our bio 🔗\n\n#hayattime #quran #islam",
   "tiktok_studio": {
    "scheduled_for": "2026-12-08T16:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 670,
+   "likes": 58,
+   "comments": 1
   },
   "results": {
    "fb": {
@@ -1175,7 +1235,10 @@
   "tiktok_caption": "A python that slept in her bed stopped eating, and started lying straight beside her every night. She thought it was lonely.\n\nShaytan works the same way: step by step, until you trust him. Yusuf (AS) was alone, the doors were locked, and the temptation was right in front of him. His answer? \"Ma'adh Allah\", I seek refuge in Allah (Yusuf 12:23).\n\nYou say those same words of refuge in every salah and most of us don't know what they mean. You're holding the cure and can't read the label.\n\nGet HayatTime from the link in our bio 🔗\n\n#hayattime #quran #prophetyusuf",
   "tiktok_studio": {
    "scheduled_for": "2026-12-08T20:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 580,
+   "likes": 57,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -1228,7 +1291,10 @@
   "tiktok_backfill": 1,
   "tiktok_studio": {
    "scheduled_for": "2026-12-09T16:10:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 522,
+   "likes": 49,
+   "comments": 0
   }
  },
  {
@@ -1242,7 +1308,10 @@
   "tiktok_caption": "\"Just this once.\" That's how every step starts.\n\nShe thought the python sleeping beside her was lonely. It was measuring her. Shaytan works the same way, and he did it first to Adam (AS): he whispered, then swore to him that he was a sincere adviser (Al-A'raf 7:20-21).\n\nAllah already warned us: \"Do not follow the footsteps of Shaytan\" (2:168). The protection is in the surahs you recite every day. Learn what they mean.\n\nGet HayatTime from the link in our bio 🔗\n\n#hayattime #quran #islamicreminder",
   "tiktok_studio": {
    "scheduled_for": "2026-12-09T20:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 705,
+   "likes": 68,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -1275,7 +1344,10 @@
   "tiktok_caption": "It looked like love, right up until the attack.\n\nShaytan gets close until you trust him. Yusuf (AS) was alone, the doors were locked, and the temptation was right in front of him. He didn't negotiate. He said \"Ma'adh Allah\": I seek refuge in Allah (Yusuf 12:23).\n\nYou say words of refuge in every salah. If you don't know what they mean, you're holding the cure and can't read the label.\n\nGet HayatTime from the link in our bio 🔗\n\n#hayattime #prophetyusuf #quran",
   "tiktok_studio": {
    "scheduled_for": "2026-12-10T11:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 207,
+   "likes": 16,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -1309,7 +1381,10 @@
   "tiktok_caption": "This rat isn't brave. Something inside it switched off its fear.\n\nA tiny parasite can only breed inside a cat, so it rewires the rat: the smell that should send it running starts to feel good. The cat never has to hunt. The rat walks in.\n\nThat's how Shaytan works. He doesn't drag you to sin, he makes it look beautiful. Allah describes this exact trick: \"Is the one whose evil deed is made to look good to him, so he sees it as good...?\" (Fatir 35:8)\n\nThe warning is already in the Quran. If you can't read it, you walk right past it.\n\nGet HayatTime from the link in our bio 🔗\n\n#hayattime #quran #islamicreminder",
   "tiktok_studio": {
    "scheduled_for": "2026-12-13T06:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 675,
+   "likes": 58,
+   "comments": 1
   },
   "posted_at": "2026-12-13T06:35:52Z",
   "results": {
@@ -1343,7 +1418,10 @@
   "tiktok_caption": "She's feeding the chick that killed her babies.\n\nA cuckoo slipped one egg into her nest while she was away. It hatched first, pushed her eggs over the edge, and now it's three times her size. She still feeds it, because it begs like a whole nest of her own chicks.\n\nThat's what we do with our hearts. We let one small thing in. Bit by bit it pushes out salah, dua and Quran, until there's no room left for Allah. \"Allah has not made for any man two hearts in his chest\" (Al-Ahzab 33:4).\n\nGet HayatTime from the link in our bio 🔗\n\n#hayattime #quran #islamicreminder",
   "tiktok_studio": {
    "scheduled_for": "2026-12-13T11:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 663,
+   "likes": 58,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -1377,7 +1455,10 @@
   "tiktok_caption": "The wolf wasn't hunted. It obeyed its hunger.\n\nThe old Arctic story: a blade coated in layers of frozen blood, left in the snow. The wolf licks it. The ice numbs its tongue, so it never feels the cut. It tastes warm blood, its own, and keeps going. By sunrise it's gone.\n\nThat's the 2 AM scroll. It feels like getting something. Every time, you're losing. Allah described this exact person: \"Have you seen the one who takes his own desire as his god?\" (Al-Jathiyah 45:23)\n\nGet HayatTime from the link in our bio 🔗\n\n#hayattime #quran #nafs",
   "tiktok_studio": {
    "scheduled_for": "2026-12-13T16:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 396,
+   "likes": 15,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -1411,7 +1492,10 @@
   "tiktok_caption": "The first thing this chick does is wipe out the nest.\n\nIts egg matched hers spot for spot, so she never noticed. Hours after hatching, still blind, it rolls every one of her eggs onto its back and over the edge. Then she raises it as her own until it's three times her size.\n\nNothing takes over your heart all at once. One small thing gets in, looks harmless, and pushes out everything else, until there's no room left for Allah. \"Allah has not made for any man two hearts in his chest\" (Al-Ahzab 33:4).\n\nGet HayatTime from the link in our bio 🔗\n\n#hayattime #quran #muslimreminder",
   "tiktok_studio": {
    "scheduled_for": "2026-12-13T20:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 423,
+   "likes": 19,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -1445,7 +1529,10 @@
   "tiktok_caption": "It wasn't cuddling her. It was measuring her.\n\nEvery night the python lay a little closer, stretched out straight beside her, and stopped eating. She thought it was love, right up until the attack.\n\nThat's how Shaytan gets close: slowly, until you trust him. Allah gave you one surah for exactly this, and you've recited it since you were a child. An-Nas: \"from the evil of the whisperer who withdraws\" (114:4). He whispers, then he hides.\n\nWords we said our whole lives and never felt, because we never understood them.\n\nGet HayatTime from the link in our bio 🔗\n\n#hayattime #surahannas #quran",
   "tiktok_studio": {
    "scheduled_for": "2026-12-14T11:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 2342,
+   "likes": 51,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -1479,7 +1566,10 @@
   "tiktok_caption": "A whole month of fasting, in just 3 days.\n\nThe Prophet ﷺ said fasting three days every month is like fasting the whole year, because every good deed counts ten times (Sahih al-Bukhari 1979). 3 days × 10 = a month.\n\nAnd he ﷺ named which three: the 13th, 14th and 15th of the month, the White Days, when the moon is full (Tirmidhi 761).\n\nThis time they fall in Rajab, one of the four sacred months Allah names in the Quran (9:36). Ibn Abbas (RA) said good deeds in these months weigh heavier.\n\n🌕 13–15 Rajab 1448: Tue 22 – Thu 24 Dec (check your local calendar, it can differ by a day).\n\nSend this to your fasting buddy, and follow so we remind you the night before.\n\nGet HayatTime from the link in our bio 🔗\n\n#hayattime #whitedays #rajab",
   "tiktok_studio": {
    "scheduled_for": "2026-12-14T20:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 922,
+   "likes": 94,
+   "comments": 1
   },
   "results": {
    "fb": {
@@ -1513,7 +1603,10 @@
   "tiktok_caption": "Most people will sleep through this.\n\nNext week are the White Days: 13, 14 and 15 Rajab 1448, Tue 22 – Thu 24 Dec (check your local calendar, it can differ by a day).\n\nThe Prophet ﷺ said fasting three days every month is like fasting the whole year, because every good deed counts ten times (Sahih al-Bukhari 1979). And this time it's Rajab, one of the four sacred months (Quran 9:36). Ibn Abbas (RA) said good deeds in these months weigh heavier.\n\nSo set your alarm the night before (Mon 21 Dec). Suhoor before Fajr. 🌕\n\nSend this to the one you'd fast with.\n\nGet HayatTime from the link in our bio 🔗\n\n#hayattime #whitedays #rajab",
   "tiktok_studio": {
    "scheduled_for": "2026-12-15T11:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 390,
+   "likes": 20,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -1547,7 +1640,10 @@
   "tiktok_caption": "POV: it's 5:52 PM and you're being buried.\n\nThe Prophet ﷺ said the one in the grave hears the footsteps of the people as they walk away. Then two angels come and sit him up (Sahih al-Bukhari 1338).\n\nWho is your Lord? What is your religion? Who is this man who was sent to you? Then one more question: \"And how did you know?\"\n\nThe believer answers: \"I read the Book of Allah, believed in it and affirmed it.\" A caller from the sky says: \"My servant has spoken the truth,\" and a door to Paradise is opened for him (Abu Dawud 4753).\n\nThe one who only repeated what everyone said is told: \"You didn't know, and you didn't read.\" (Sahih al-Bukhari 1338)\n\nWould you have that answer?\n\nGet HayatTime from the link in our bio 🔗\n\n#hayattime #quran #islamicreminder",
   "tiktok_studio": {
    "scheduled_for": "2026-12-15T16:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 1386,
+   "likes": 74,
+   "comments": 1
   },
   "results": {
    "fb": {
@@ -1581,7 +1677,10 @@
   "tiktok_caption": "Everyone knows the three questions of the grave. Almost nobody gets ready for the fourth.\n\nWho is your Lord? What is your religion? Who is this man who was sent to you? Then the angels ask: \"And how did you know?\" (Abu Dawud 4753)\n\nThe believer says: \"I read the Book of Allah, believed in it and affirmed it.\" A caller from the sky answers: \"My servant has spoken the truth. Open for him a door to Paradise.\"\n\nThe one who just said what the people around him said is told: \"You didn't know, and you didn't read.\" (Sahih al-Bukhari 1338)\n\nReading it in a language you understand is how that answer becomes yours.\n\nGet HayatTime from the link in our bio 🔗\n\n#hayattime #quran #islamicreminder",
   "tiktok_studio": {
    "scheduled_for": "2026-12-15T20:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 258,
+   "likes": 17,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -1636,7 +1735,10 @@
   "tiktok_backfill": 4,
   "tiktok_studio": {
    "scheduled_for": "2026-12-16T02:10:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 194,
+   "likes": 10,
+   "comments": 1
   }
  },
  {
@@ -1650,7 +1752,10 @@
   "tiktok_caption": "They put Sharia on trial. The defence brought the sources.\n\nCutting a hand needs a stolen amount of at least a quarter dinar (Sahih al-Bukhari 6789), and Umar (RA) paused the punishment in the Year of Ashes, when people were starving (Musannaf Abd al-Razzaq).\n\nBefore any of that, zakat makes the rich give 2.5% every year, so the poor are fed first (Quran 9:60).\n\nAdultery needs four witnesses to the act itself (Quran 24:4), and when a man came to confess, the Prophet ﷺ turned away from him again and again (Sahih al-Bukhari 6815, Sahih Muslim 1691).\n\nThe law is there to protect families, and the Quran's first step is \"do not even come near\" (Quran 17:32).\n\nMeanwhile 9 in 10 US federal cases end in a plea deal (Pew Research 2019), and most released prisoners are arrested again (BJS 2021).\n\nCheck every hadith you hear. Normal AI makes up hadith that don't exist; HayatTime answers from the Quran and Sunnah with the source shown.\n\nGet HayatTime from the link in our bio 🔗\n\n#hayattime #islam #sharia",
   "tiktok_studio": {
    "scheduled_for": "2026-12-16T11:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 668,
+   "likes": 56,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -1684,7 +1789,10 @@
   "tiktok_caption": "Everyone has an opinion on Sharia. Almost nobody has read the sources.\n\nCutting a hand needs a stolen amount of at least a quarter dinar (Sahih al-Bukhari 6789), and Umar (RA) paused the punishment in the Year of Ashes, when people were starving (Musannaf Abd al-Razzaq).\n\nBefore any of that, zakat makes the rich give 2.5% every year, so the poor are fed first (Quran 9:60).\n\nAdultery needs four witnesses to the act itself (Quran 24:4), and when a man came to confess, the Prophet ﷺ turned away from him again and again (Sahih al-Bukhari 6815, Sahih Muslim 1691).\n\nThe law is there to protect families, and the Quran's first step is \"do not even come near\" (Quran 17:32).\n\nMeanwhile 9 in 10 US federal cases end in a plea deal (Pew Research 2019), and most released prisoners are arrested again (BJS 2021).\n\nCheck every hadith you hear. Normal AI makes up hadith that don't exist; HayatTime answers from the Quran and Sunnah with the source shown.\n\nGet HayatTime from the link in our bio 🔗\n\n#hayattime #islam #sharia",
   "tiktok_studio": {
    "scheduled_for": "2026-12-16T16:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 261,
+   "likes": 13,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -1718,7 +1826,10 @@
   "tiktok_caption": "\"You cut off a man's hand?\" Here's what the conditions actually are.\n\nCutting a hand needs a stolen amount of at least a quarter dinar (Sahih al-Bukhari 6789), and Umar (RA) paused the punishment in the Year of Ashes, when people were starving (Musannaf Abd al-Razzaq).\n\nBefore any of that, zakat makes the rich give 2.5% every year, so the poor are fed first (Quran 9:60).\n\nAdultery needs four witnesses to the act itself (Quran 24:4), and when a man came to confess, the Prophet ﷺ turned away from him again and again (Sahih al-Bukhari 6815, Sahih Muslim 1691).\n\nThe law is there to protect families, and the Quran's first step is \"do not even come near\" (Quran 17:32).\n\nMeanwhile 9 in 10 US federal cases end in a plea deal (Pew Research 2019), and most released prisoners are arrested again (BJS 2021).\n\nCheck every hadith you hear. Normal AI makes up hadith that don't exist; HayatTime answers from the Quran and Sunnah with the source shown.\n\nGet HayatTime from the link in our bio 🔗\n\n#hayattime #islam #sharia",
   "tiktok_studio": {
    "scheduled_for": "2026-12-16T20:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 152,
+   "likes": 2,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -1752,7 +1863,10 @@
   "tiktok_caption": "Sharia law, on trial: cutting hands, stoning, and what the sources really say.\n\nCutting a hand needs a stolen amount of at least a quarter dinar (Sahih al-Bukhari 6789), and Umar (RA) paused the punishment in the Year of Ashes, when people were starving (Musannaf Abd al-Razzaq).\n\nBefore any of that, zakat makes the rich give 2.5% every year, so the poor are fed first (Quran 9:60).\n\nAdultery needs four witnesses to the act itself (Quran 24:4), and when a man came to confess, the Prophet ﷺ turned away from him again and again (Sahih al-Bukhari 6815, Sahih Muslim 1691).\n\nThe law is there to protect families, and the Quran's first step is \"do not even come near\" (Quran 17:32).\n\nMeanwhile 9 in 10 US federal cases end in a plea deal (Pew Research 2019), and most released prisoners are arrested again (BJS 2021).\n\nCheck every hadith you hear. Normal AI makes up hadith that don't exist; HayatTime answers from the Quran and Sunnah with the source shown.\n\nGet HayatTime from the link in our bio 🔗\n\n#hayattime #islam #sharia",
   "tiktok_studio": {
    "scheduled_for": "2026-12-17T11:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 469,
+   "likes": 34,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -1786,7 +1900,10 @@
   "tiktok_caption": "If Sharia is so barbaric, why does it need four witnesses?\n\nCutting a hand needs a stolen amount of at least a quarter dinar (Sahih al-Bukhari 6789), and Umar (RA) paused the punishment in the Year of Ashes, when people were starving (Musannaf Abd al-Razzaq).\n\nBefore any of that, zakat makes the rich give 2.5% every year, so the poor are fed first (Quran 9:60).\n\nAdultery needs four witnesses to the act itself (Quran 24:4), and when a man came to confess, the Prophet ﷺ turned away from him again and again (Sahih al-Bukhari 6815, Sahih Muslim 1691).\n\nThe law is there to protect families, and the Quran's first step is \"do not even come near\" (Quran 17:32).\n\nMeanwhile 9 in 10 US federal cases end in a plea deal (Pew Research 2019), and most released prisoners are arrested again (BJS 2021).\n\nCheck every hadith you hear. Normal AI makes up hadith that don't exist; HayatTime answers from the Quran and Sunnah with the source shown.\n\nGet HayatTime from the link in our bio 🔗\n\n#hayattime #islam #sharia",
   "tiktok_studio": {
    "scheduled_for": "2026-12-17T16:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 452,
+   "likes": 40,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -1820,7 +1937,10 @@
   "tiktok_caption": "\"The Quran copied the Bible.\" Put it on trial and see who wins.\n\nThe Quran never read the Bible. The Prophet ﷺ couldn't read or write: \"You did not recite any scripture before it, nor write one with your right hand\" (Quran 29:48). And the oldest Arabic Bible copies come from the 800s, two centuries after him (S. Griffith, The Bible in Arabic, 2013).\n\nCreation: the Bible says on the seventh day God \"rested\" (Genesis 2:2). The Quran says six days, \"and no weariness touched Us\" (Quran 50:38). That's a correction, not a copy.\n\nMary: she has a whole surah named after her (Surah 19, Maryam), and she is the only woman named in the entire Quran.\n\nThe final exhibit: in Yusuf's story the ruler of Egypt is called \"the king\" (Quran 12:43). In Musa's story he is \"Pharaoh\". Egyptians only started calling their king per-aa, \"great house\", around Musa's time, and nobody could read hieroglyphs until Champollion in 1822. So who told a man in the desert?\n\nGot doubts? Ask DeenGPT inside HayatTime. It answers from the Quran and Sunnah and shows its sources. Normal AI makes hadith up.\n\nGet HayatTime from the link in our bio 🔗\n\n#hayattime #islam #quran",
   "tiktok_studio": {
    "scheduled_for": "2026-12-18T03:15:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 724,
+   "likes": 66,
+   "comments": 0
   },
   "posted_at": "2026-12-18T03:16:07Z",
   "results": {
@@ -1854,7 +1974,10 @@
   "tiktok_caption": "\"Your Quran just copied the Bible.\" The defence had one question. Wait for the last one 👀\n\nThe Prophet ﷺ couldn't read or write (Quran 29:48), and the oldest Arabic Bible copies come from the 800s, two centuries after him (S. Griffith, The Bible in Arabic, 2013).\n\nThe Bible says on the seventh day God \"rested\" (Genesis 2:2). The Quran says \"no weariness touched Us\" (Quran 50:38).\n\nIn Yusuf's story Egypt's ruler is \"the king\" (Quran 12:43). In Musa's story he is \"Pharaoh\", the title Egyptians only started using around Musa's time, and hieroglyphs weren't read again until 1822.\n\nNext on trial: where the sun sets. Follow so you don't miss it.\n\nGot doubts? Ask DeenGPT inside HayatTime. It answers from the Quran and Sunnah and shows its sources. Normal AI makes hadith up.\n\nGet HayatTime from the link in our bio 🔗\n\n#hayattime #islam #quran",
   "tiktok_studio": {
    "scheduled_for": "2026-12-18T11:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 727,
+   "likes": 66,
+   "comments": 1
   },
   "results": {
    "fb": {
@@ -1888,7 +2011,10 @@
   "tiktok_caption": "They said Muhammad ﷺ copied the Bible. So the defence asked one question about Pharaoh.\n\nHe couldn't read or write: \"You did not recite any scripture before it, nor write one with your right hand\" (Quran 29:48). And the oldest Arabic Bible copies come from the 800s, two centuries after him (S. Griffith, The Bible in Arabic, 2013).\n\nCreation: the Bible says God \"rested\" on the seventh day (Genesis 2:2). The Quran says six days, \"and no weariness touched Us\" (Quran 50:38).\n\nThe final exhibit: the Bible calls Egypt's ruler \"Pharaoh\" in both Yusuf's and Musa's story (Genesis 41, Exodus 5). The Quran calls him \"the king\" in Yusuf's story (Quran 12:43) and \"Pharaoh\" only in Musa's, matching when Egyptians started using the title per-aa, \"great house\". Nobody could read hieroglyphs until 1822.\n\nNext on trial: where the sun sets. Follow so you don't miss it.\n\nGot doubts? Ask DeenGPT inside HayatTime. It answers from the Quran and Sunnah and shows its sources.\n\nGet HayatTime from the link in our bio 🔗\n\n#hayattime #islam #quran",
   "tiktok_studio": {
    "scheduled_for": "2026-12-18T14:20:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 409,
+   "likes": 27,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -1943,7 +2069,10 @@
   "tiktok_backfill": "2026-12-19T15:35:35Z",
   "tiktok_studio": {
    "scheduled_for": "2026-12-19T18:25:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 642,
+   "likes": 30,
+   "comments": 0
   }
  },
  {
@@ -1957,7 +2086,10 @@
   "tiktok_caption": "Next time you put your clothes on, you can drop every past sin. And it doesn't even ask for forgiveness 👕\n\nThe dua when you get dressed:\nاَلْحَمْدُ لِلّٰهِ الَّذِي كَسَانِي هٰذَا الثَّوْبَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ\nAl-hamdu lillahil-ladhi kasani hadha-th-thawba wa razaqanihi min ghayri hawlin minni wa la quwwah\n\n\"All praise is for Allah, who clothed me with this garment and provided it for me, without any power or strength from me.\"\n\nThe Prophet ﷺ said whoever says it when putting on a garment, his past sins are forgiven (Sunan Abu Dawud 4023).\n\nAnd whoever guides someone to good gets a reward like the one who does it (Sahih Muslim 1893). Send this to someone 🤍\n\nGet HayatTime from the link in our bio 🔗\n\n#dua #sunnah #islam",
   "tiktok_studio": {
    "scheduled_for": "2026-12-19T16:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 4673,
+   "likes": 582,
+   "comments": 7
   },
   "results": {
    "fb": {
@@ -1991,7 +2123,10 @@
   "tiktok_caption": "He comes home after a 10-hour shift and the pot is empty. So he takes her to court 🍲\n\nThe scholars genuinely differ:\n⚖️ Hanafis: she should cook for him\n⚖️ Shafi'is & Hanbalis: it was never her obligation\n⚖️ Malikis: it depends on custom\n\nThen the evidence from the best homes there ever were:\n🌾 Fatimah ground grain on a hand mill until her hands hurt (Sahih al-Bukhari 3705)\n🌴 Asma carried date stones on her head two miles for her husband (Sahih al-Bukhari 5224)\n🧵 The Prophet ﷺ mended his own sandals and patched his own clothes (Al-Adab al-Mufrad 540)\n🍲 He ﷺ served his family at home (Sahih al-Bukhari 676)\n🤲 When there was no food, he didn't take anyone to court. He said: \"Then I'm fasting.\" (Sahih Muslim 1154)\n\nGet HayatTime from the link in our bio 🔗\n\n#islam #marriage #sunnah",
   "tiktok_studio": {
    "scheduled_for": "2026-12-19T20:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 514,
+   "likes": 35,
+   "comments": 1
   },
   "results": {
    "fb": {
@@ -2025,7 +2160,10 @@
   "tiktok_caption": "What if getting dressed made your past sins fall right off? 🤍\n\nThe dua when you get dressed:\nاَلْحَمْدُ لِلّٰهِ الَّذِي كَسَانِي هٰذَا الثَّوْبَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ\nAl-hamdu lillahil-ladhi kasani hadha-th-thawba wa razaqanihi min ghayri hawlin minni wa la quwwah\n\n\"All praise is for Allah, who clothed me with this garment and provided it for me, without any power or strength from me.\"\n\nThe Prophet ﷺ said whoever says it when putting on a garment, his past sins are forgiven (Sunan Abu Dawud 4023).\n\nAnd whoever guides someone to good gets a reward like the one who does it (Sahih Muslim 1893). Send this to someone 🤍\n\nGet HayatTime from the link in our bio 🔗\n\n#dua #sunnah #islam",
   "tiktok_studio": {
    "scheduled_for": "2026-12-20T11:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 13,
+   "likes": 2,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -2059,7 +2197,10 @@
   "tiktok_caption": "Your wife refuses to cook for you. So what does the court say? ⚖️\n\nThe scholars genuinely differ:\n⚖️ Hanafis: she should cook for him\n⚖️ Shafi'is & Hanbalis: it was never her obligation\n⚖️ Malikis: it depends on custom\n\nThen the evidence from the best homes there ever were:\n🌾 Fatimah ground grain on a hand mill until her hands hurt (Sahih al-Bukhari 3705)\n🌴 Asma carried date stones on her head two miles for her husband (Sahih al-Bukhari 5224)\n🧵 The Prophet ﷺ mended his own sandals and patched his own clothes (Al-Adab al-Mufrad 540)\n🍲 He ﷺ served his family at home (Sahih al-Bukhari 676)\n🤲 When there was no food, he didn't take anyone to court. He said: \"Then I'm fasting.\" (Sahih Muslim 1154)\n\nGet HayatTime from the link in our bio 🔗\n\n#islam #marriage #sunnah",
   "tiktok_studio": {
    "scheduled_for": "2026-12-20T16:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 359,
+   "likes": 24,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -2093,7 +2234,10 @@
   "tiktok_caption": "He says cooking is her job. Even the scholars are split. So who's right? 🤔\n\nThe scholars genuinely differ:\n⚖️ Hanafis: she should cook for him\n⚖️ Shafi'is & Hanbalis: it was never her obligation\n⚖️ Malikis: it depends on custom\n\nThen the evidence from the best homes there ever were:\n🌾 Fatimah ground grain on a hand mill until her hands hurt (Sahih al-Bukhari 3705)\n🌴 Asma carried date stones on her head two miles for her husband (Sahih al-Bukhari 5224)\n🧵 The Prophet ﷺ mended his own sandals and patched his own clothes (Al-Adab al-Mufrad 540)\n🍲 He ﷺ served his family at home (Sahih al-Bukhari 676)\n🤲 When there was no food, he didn't take anyone to court. He said: \"Then I'm fasting.\" (Sahih Muslim 1154)\n\nGet HayatTime from the link in our bio 🔗\n\n#islam #marriage #sunnah",
   "tiktok_studio": {
    "scheduled_for": "2026-12-20T20:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 550,
+   "likes": 46,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -2127,7 +2271,10 @@
   "tiktok_caption": "A man once took his wife to court: \"Eighteen days! Not one meal!\" Then the judge checked the last exhibit 📜\n\nThe scholars genuinely differ:\n⚖️ Hanafis: she should cook for him\n⚖️ Shafi'is & Hanbalis: it was never her obligation\n⚖️ Malikis: it depends on custom\n\nThen the evidence from the best homes there ever were:\n🌾 Fatimah ground grain on a hand mill until her hands hurt (Sahih al-Bukhari 3705)\n🌴 Asma carried date stones on her head two miles for her husband (Sahih al-Bukhari 5224)\n🧵 The Prophet ﷺ mended his own sandals and patched his own clothes (Al-Adab al-Mufrad 540)\n🍲 He ﷺ served his family at home (Sahih al-Bukhari 676)\n🤲 When there was no food, he didn't take anyone to court. He said: \"Then I'm fasting.\" (Sahih Muslim 1154)\n\nGet HayatTime from the link in our bio 🔗\n\n#islam #marriage #sunnah",
   "tiktok_studio": {
    "scheduled_for": "2026-12-21T11:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 597,
+   "likes": 47,
+   "comments": 0
   },
   "results": {
    "fb": {
@@ -2178,7 +2325,10 @@
   "tiktok_backfill": "2026-12-22T09:11:12Z",
   "tiktok_studio": {
    "scheduled_for": "2026-12-23T11:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
   }
  },
  {
@@ -2214,7 +2364,10 @@
   "posted_at": "2026-12-22T11:54:34Z",
   "tiktok_studio": {
    "scheduled_for": "2026-12-22T20:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
   }
  },
  {
@@ -2230,7 +2383,10 @@
   "tiktok_backfill": "2026-12-23T11:47:00Z",
   "tiktok_studio": {
    "scheduled_for": "2026-12-23T20:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
   }
  },
  {
@@ -2246,7 +2402,10 @@
   "tiktok_backfill": "2026-12-22T16:47:00Z",
   "tiktok_studio": {
    "scheduled_for": "2026-12-22T16:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
   }
  },
  {
@@ -2262,7 +2421,10 @@
   "tiktok_backfill": "2026-12-23T16:47:00Z",
   "tiktok_studio": {
    "scheduled_for": "2026-12-23T16:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
   }
  }
 ]
