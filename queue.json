@@ -2175,7 +2175,11 @@
     "id": "18118796246144998"
    }
   },
-  "tiktok_backfill": "2026-12-22T09:11:12Z"
+  "tiktok_backfill": "2026-12-22T09:11:12Z",
+  "tiktok_studio": {
+   "scheduled_for": "2026-12-23T11:50:00Z",
+   "account": "hayattime"
+  }
  },
  {
   "file": "hayattime_why_dating_is_haram_3d_clay.mp4",
