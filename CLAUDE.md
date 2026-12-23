@@ -1,6 +1,6 @@
 # Posting system (read before touching anything)
 
-This repo posts videos automatically: GitHub Actions runs `post.py` at 11:47, 16:47 and 20:47 (UTC). Each run posts ONE video from `queue.json`:
+This repo posts videos automatically: GitHub Actions runs `post.py` at 00:47, 04:47, 11:47, 16:47 and 20:47 (UTC). Each run posts ONE video from `queue.json`:
 1. Instagram reel (the CTA comment is added about 15 minutes later)
 2. Instagram trial reel of the PREVIOUS video, a few hours after its main reel, using its own altered copy `videos/trial_<name>.mp4` (3% zoom, slight colour shift, near-silent noise, fresh encode; made automatically by `make_trial.py` when videos are queued). Posting the identical file minutes after the main reel got flagged as "similar content" with 0 views, so never post the same file as both.
 3. ONE Facebook Page post (never two)

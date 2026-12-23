@@ -2,7 +2,7 @@ name: Post next HayatTime video
 
 on:
   schedule:
-    # posting times 11:47, 16:47, 20:47 UTC (= UK time in winter; one hour later in UK summer time)
+    # posting times 00:47, 04:47, 11:47, 16:47, 20:47 UTC (= 07:47, 11:47, 18:47, 23:47, 03:47 in UTC+7)
     # GitHub often runs schedules late or skips them, so this wakes every 20 minutes;
     # slot.py lets only the first run after each posting time post.
     - cron: '7,27,47 * * * *'
@@ -42,7 +42,7 @@ jobs:
       - name: Check posting time
         id: slot
         env:
-          SLOTS: '11:47,16:47,20:47'
+          SLOTS: '00:47,04:47,11:47,16:47,20:47'
           FORCE: ${{ github.event_name == 'workflow_dispatch' }}
         run: python3 probe/slot.py probe/last_slot.txt
 

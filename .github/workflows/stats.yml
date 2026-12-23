@@ -28,7 +28,7 @@ jobs:
       - name: Collect stats
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
-          SLOTS: '11:47,16:47,20:47'
+          SLOTS: '00:47,04:47,11:47,16:47,20:47'
         run: pip install -q pillow imageio-ffmpeg && python3 stats.py
       - name: Save stats.json
         run: |

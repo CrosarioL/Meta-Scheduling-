@@ -1,6 +1,6 @@
 # Auto-poster (Instagram + Facebook)
 
-Posts one video 3 times a day (11:47, 16:47, 20:47 UK winter time). Each video goes out as: an Instagram reel with a CTA comment, an Instagram trial reel (non-followers only, different caption) and one Facebook Page post.
+Posts one video up to 5 times a day (00:47, 04:47, 11:47, 16:47, 20:47 UTC). Each video goes out as: an Instagram reel with a CTA comment, an Instagram trial reel (non-followers only, different caption) and one Facebook Page post.
 
 - `brand.json`: which Instagram account and Facebook Page to post to, and whether trials / Facebook are on.
 - `queue.json`: the posting order. New batches added with `add_videos.py` go ahead of older videos. The bot marks each one `posted`.
