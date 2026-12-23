@@ -363,11 +363,29 @@ if TOKEN:
     if 'error' not in fb:
         followers['facebook'] = {'name': fb.get('name'), 'followers': fb.get('followers_count')}
 
+def planned():
+    """(video, posting time) in the order post.py will really take them: at each slot, the highest-priority
+    video whose not_before has passed; a slot with nothing ready stays empty."""
+    left, plan, now = next_order(), [], datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None)
+    slots = [tuple(map(int, s.split(':'))) for s in SLOTS.split(',') if s.strip()]
+    for day in range(30):
+        for h, m in sorted(slots):
+            t = (now + datetime.timedelta(days=day)).replace(hour=h, minute=m, second=0, microsecond=0)
+            iso = t.strftime('%Y-%m-%dT%H:%M:%SZ')
+            q = next((q for q in left if q.get('not_before', '') <= iso), None) if t > now else None
+            if q:
+                left.remove(q)
+                plan.append((q, iso))
+    return plan + [(q, None) for q in left]
+
+
 upcoming = []
-for n, q in enumerate(next_order()[:9]):
+for n, (q, at) in enumerate(planned()[:9]):
     c = CONTENT.get(q['file'], {})
     u = {'file': q['file'], 'hook': hook_of(q['caption']),
          'idea': c.get('idea') or idea_of(q['file']), 'format': c.get('format') or 'Untagged'}
+    if at:
+        u['at'] = at
     if n < 6 and os.path.exists(os.path.join('videos', q['file'])):
         u['thumb'] = frame_jpeg(os.path.join('videos', q['file']))
     upcoming.append(u)
