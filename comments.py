@@ -65,7 +65,7 @@ def do_list():
                     limit=N_MEDIA).get('data', [])
         for p in posts + vids:
             cs = pages(f"{p['id']}/comments", token=pt, filter='stream', fields='id,message,like_count,created_time,'
-                       'is_hidden,parent{id}', limit=100)
+                       'is_hidden,from{id},parent{id}', limit=100)
             if cs:
                 res['facebook'].append({'post': p['id'], 'link': p.get('permalink_url'),
                                         'hook': (p.get('message') or p.get('description') or '')[:80], 'comments': cs})

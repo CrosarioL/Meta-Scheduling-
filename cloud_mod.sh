@@ -32,12 +32,15 @@ import json,re,datetime
 now=datetime.datetime.now(datetime.timezone.utc)
 def age(ts):
     t=datetime.datetime.strptime(ts[:19],'%Y-%m-%dT%H:%M:%S').replace(tzinfo=datetime.timezone.utc); return round((now-t).total_seconds()/3600,1)
-triv=re.compile(r'^\W*(deen|app|seen|ameen|amin|masha\s*allah|mashallah|subhan\s*allah|alhamdulillah|allahu\s*akbar)?\W*$',re.I)
+triv=re.compile(r'^\W*(deen|app|seen|dua|learn|guide|ameen|amin|masha\s*allah|mashallah|subhan\s*allah|alhamdulillah|allahu\s*akbar)?\W*$',re.I)
 own={'hayattime.app'}
+OWN_FB='738913292646016'   # our own Page: its automatic replies are not spam and Meta refuses to hide them
+AUTO={'just messaged you','sent! check your dms','on its way, check your inbox'}
+def ours(c): return (c.get('from') or {}).get('id')==OWN_FB or (c.get('message') or '').strip().lower().rstrip('.!') in AUTO
 d=json.load(open('comments.json')); out=[]
 for m in d['instagram']:
     for c in m['comments']:
-        if 'error' in c: continue
+        if 'error' in c or c.get('username') in own: continue
         reps=[r for r in (c.get('replies') or {}).get('data',[]) if r.get('username') not in own]
         for x,par in [(c,None)]+[(r,c) for r in reps]:
             if x.get('hidden') or triv.match(x.get('text') or ''): continue
@@ -48,7 +51,7 @@ for m in d['instagram']:
 seen=set()
 for p in d['facebook']:
     for c in p['comments']:
-        if c.get('id') in seen or c.get('is_hidden') or triv.match(c.get('message') or ''): continue
+        if c.get('id') in seen or c.get('is_hidden') or ours(c) or triv.match(c.get('message') or ''): continue
         seen.add(c['id']); out.append({'net':'fb','id':c['id'],'likes':c.get('like_count',0),'age_h':age(c['created_time']),'text':c.get('message'),'post':p['hook'][:70]})
 print(json.dumps(out,ensure_ascii=False,indent=0))
 PY
