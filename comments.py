@@ -96,11 +96,11 @@ def do_hide(ids):
 
 # Auto filter: hides new comments that match these (insults to Islam, the Prophet ﷺ, Muslims, and slurs).
 # Only hides; anyone can still see their own comment. Logs IDs and counts only, never the text (logs are public).
-BLOCK = re.compile(r'''(p(a)?edo|p(a)?edophile|child\s*bride|camel\s*(f|j)|pisslam|muzz(ie|y)|moslem|
+BLOCK = re.compile(r'''(\bp(a)?[eé]do(s|ph\w*|f[iy]l\w*)?\b|child\s*bride|camel\s*(f|j)|pisslam|muzz(ie|y)|
     towel\s*head|rag\s*head|sand\s*n|goat\s*f|false\s*prophet|fake\s*prophet|allah\s*(is|isn.?t)\s*(fake|real|a\s*demon|satan)|
     moon\s*god|satan(ic)?\s*(cult|religion)|death\s*cult|terrorist\s*religion|burn\s*(the|a)?\s*(quran|koran)|
     islam\s*is\s*(cancer|a\s*cancer|evil|trash|garbage|a\s*cult|cult|disgusting)|
-    \bgoy(im|um)?\b|good\s*goy|\bk[i1]ke|\bchud\b|🤮|🖕|🐷|🐖)''', re.I | re.X)
+    \bgoy(im|um)?\b|good\s*goy|\bk[i1]kes?\b|\bchud\b|🤮|🖕|🐷|🐖)''', re.I | re.X)
 
 
 def do_auto():
