@@ -6,6 +6,7 @@
 # Needs COMMENTS_KEY_B64 (the private key, base64) in the environment. Never prints it.
 set -e
 B=claude/moderation
+export KEEP_FILE="$PWD/comments_keep.txt"   # IDs checked by hand: never offered for hiding again
 W=$(mktemp -d); cd "$W"
 URL=$(git -C "$OLDPWD" remote get-url origin)
 git clone -q --depth 1 --single-branch -b $B "$URL" m || { echo "FAILED: could not clone the $B branch"; exit 1; }
@@ -53,6 +54,9 @@ for p in d['facebook']:
     for c in p['comments']:
         if c.get('id') in seen or c.get('is_hidden') or ours(c) or triv.match(c.get('message') or ''): continue
         seen.add(c['id']); out.append({'net':'fb','id':c['id'],'likes':c.get('like_count',0),'age_h':age(c['created_time']),'text':c.get('message'),'post':p['hook'][:70]})
+import os
+keep=set(open(os.environ['KEEP_FILE']).read().split()) if os.path.exists(os.environ['KEEP_FILE']) else set()
+out=[x for x in out if x['id'] not in keep]
 print(json.dumps(out,ensure_ascii=False,indent=0))
 PY
 rm -f comments.json
