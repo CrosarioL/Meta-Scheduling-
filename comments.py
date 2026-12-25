@@ -135,7 +135,7 @@ def blocked(text):
 def do_auto():
     hidden = 0
     ig = BRAND['ig_user_id']
-    media = call(f'{ig}/media', fields='id,comments_count', limit=N_MEDIA).get('data', [])
+    media = call(f'{ig}/media', fields='id,comments_count', limit=100).get('data', [])
     for m in media:
         if not m.get('comments_count'):
             continue
@@ -147,8 +147,8 @@ def do_auto():
                         print('hid IG', x['id'])
     pt = page_token()
     if pt:
-        for p in call(f"{BRAND['fb_page_id']}/video_reels", token=pt, fields='id', limit=N_MEDIA).get('data', []) + \
-                 call(f"{BRAND['fb_page_id']}/posts", token=pt, fields='id', limit=N_MEDIA).get('data', []):
+        for p in call(f"{BRAND['fb_page_id']}/video_reels", token=pt, fields='id', limit=100).get('data', []) + \
+                 call(f"{BRAND['fb_page_id']}/posts", token=pt, fields='id', limit=100).get('data', []):
             for c in pages(f"{p['id']}/comments", token=pt, filter='stream', fields='id,message,is_hidden', limit=100):
                 if not c.get('is_hidden') and blocked(c.get('message') or ''):
                     if call(c['id'], method='POST', token=pt, is_hidden='true').get('success'):
