@@ -3,11 +3,12 @@
   severe   -> hide now: insulting Allah, the Prophet ﷺ, the Quran, Islam or Muslims; mockery; blasphemy; slurs of any kind.
   critical -> disagreement or criticism of Islam that is not insulting. Left up only if, after 6 hours, a reply defending
               Islam has MORE likes than it (the Muslims won the argument). Otherwise hidden.
-  ok       -> everything else (questions, "Deen"/"App", praise, other faiths stating their belief politely, off-topic).
+  (promoting another religion or shirk, e.g. "Jesus is king", counts as severe: owner's rule, 25 Dec 2026)
+  ok       -> everything else (questions, "Deen"/"App", praise, off-topic).
 Only hides, never deletes or replies. Logs IDs and decisions only, never comment text (the repo's logs are public).
 DRY=1 decides without hiding and saves decisions.json for checking."""
 import json, os, re, sys, time, datetime
-from comments import call, pages, page_token, BRAND, BLOCK
+from comments import call, pages, page_token, BRAND, blocked
 
 WAIT_H = 6
 DRY = os.environ.get('DRY') == '1'
@@ -20,11 +21,12 @@ Muslims' iman: viewers must not be shown hatred or mockery of Islam. Sort every 
 - "severe": insults or mocks Allah, the Prophet Muhammad ﷺ (e.g. calling him a paedophile, warlord, false prophet),
   the Quran, Islam or Muslims; blasphemy; "Islam is a cult/cancer/evil"; disgust emojis aimed at Islam (🤮🖕🐷);
   hate or slurs against ANY group, including Jews, Christians, Hindus (even when written by a Muslim defending Islam);
-  sexual or violent content; spam/scams. Sarcasm that mocks Allah or the religion counts (e.g. "Snake to allah 👏").
+  sexual or violent content; spam/scams; promoting or preaching any religion but Islam, or shirk, however polite
+  ("Jesus is king", "Jesus is God", "Jesus is the only way"), but NOT a Muslim quoting that to refute it. Sarcasm that mocks Allah or the religion counts (e.g. "Snake to allah 👏").
 - "critical": disagrees with or criticises Islam, Sharia or Muslims WITHOUT insults or mockery, e.g. "It doesn't make it
   okay", "Modern laws over shariah", "No justification is okay for these laws", "the laws favour the believer".
-- "ok": everything else: support, questions, "Deen"/"App", app requests, Muslims arguing politely, a Christian/other
-  stating their own belief without attacking Islam ("Jesus is the only way"), jokes not aimed at the religion.
+- "ok": everything else: support, questions, "Deen"/"App", app requests, Muslims arguing politely, respectful
+  non-Muslims who are not promoting their faith, jokes not aimed at the religion.
 For each "critical" item also say whether any reply below it (given with its like count) DEFENDS Islam, and the highest
 like count among those defending replies (0 if none). Judge meaning, not keywords; any language. When unsure between
 severe and critical, choose severe. Return one entry per item id."""
@@ -71,7 +73,7 @@ def collect():
     own = BRAND.get('ig_username', 'hayattime.app')
     threads = []
     ig = BRAND['ig_user_id']
-    for m in call(f'{ig}/media', fields='id,caption,comments_count', limit=int(os.environ.get('N_MEDIA', '25'))).get('data', []):
+    for m in call(f'{ig}/media', fields='id,caption,comments_count', limit=int(os.environ.get('N_MEDIA', '100'))).get('data', []):
         if not m.get('comments_count'):
             continue
         for c in pages(f"{m['id']}/comments", fields='id,text,username,like_count,timestamp,hidden,'
@@ -83,7 +85,7 @@ def collect():
     pt = page_token()
     if pt:
         seen = set()
-        for p in call(f"{BRAND['fb_page_id']}/video_reels", token=pt, fields='id,description', limit=25).get('data', []):
+        for p in call(f"{BRAND['fb_page_id']}/video_reels", token=pt, fields='id,description', limit=100).get('data', []):
             cs = pages(f"{p['id']}/comments", token=pt, filter='stream',
                        fields='id,message,like_count,created_time,is_hidden,from{id},parent{id}', limit=100)
             for c in cs:
@@ -131,7 +133,7 @@ def main():
                 if it['id'] in got:
                     state[it['id']] = {**got[it['id']], 'key': it['_key']}
         if got is None:                         # model down: fall back to the obvious-words list for this batch
-            got = {it['id']: {'label': 'severe' if BLOCK.search(it['text'] or '') else 'ok'} for it in items[i:i + 40]}
+            got = {it['id']: {'label': 'severe' if blocked(it['text'] or '') else 'ok'} for it in items[i:i + 40]}
             print('fallback to keyword list for this batch')
         decisions.update(got)
     hide, wait = [], 0
