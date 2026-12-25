@@ -94,6 +94,16 @@ def do_hide(ids):
     print(f'hidden {ok}, failed {bad}')
 
 
+def do_look(ids):
+    # reads hidden comments by ID (Instagram leaves them out of the normal list) -> comments.json, encrypted by the workflow
+    json.dump([call(i, fields='id,text,username,hidden,timestamp') for i in ids], open('comments.json', 'w'), ensure_ascii=False)
+
+
+def do_unhide(ids):
+    ok = sum(bool(call(i, method='POST', hide='false').get('success')) for i in ids)
+    print(f'hidden comments shown again: {ok} of {len(ids)}')
+
+
 # Auto filter: hides new comments that match these (insults to Islam, the Prophet ﷺ, Muslims, and slurs).
 # Only hides; anyone can still see their own comment. Logs IDs and counts only, never the text (logs are public).
 BLOCK = re.compile(r'''(\bp(a)?[eé]do(s|ph\w*|f[iy]l\w*)?\b|child\s*bride|camel\s*(f|j)|pisslam|muzz(ie|y)|
@@ -134,5 +144,6 @@ if __name__ == '__main__':
         sys.exit()
     if sys.argv[1] == 'list':
         do_list()
-    elif sys.argv[1] == 'hide':
-        do_hide([i.strip() for i in sys.argv[2].split(',') if i.strip()])
+    else:
+        {'hide': do_hide, 'unhide': do_unhide, 'look': do_look}[sys.argv[1]](
+            [i.strip() for i in sys.argv[2].split(',') if i.strip()])
