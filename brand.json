@@ -3,7 +3,7 @@
  "ig_user_id": "17841462699125665",
  "fb_page_id": "738913292646016",
  "trials": true,
- "trial_first_test": 6,
+ "trial_first": true,
  "facebook": true,
  "tiktok": {
   "mode": "studio",

@@ -233,11 +233,9 @@ def main():
     todo = lambda k: k not in res or 'error' in res[k]
     if not BRAND.get('facebook', True):
         res['fb'] = {'id': 'off'}
-    # TEST (22 Dec 2026, owner's OK): brand.json "trial_first_test": N = for the next N videos the trial goes up BEFORE
-    # the main reel, to see if fewer trials get stuck at 0 views. Set it to 0 to go back to main first, trial hours later.
-    done_first = sum(1 for p in Q if p.get('results', {}).get('trial', {}).get('order') == 'first')
-    trial_first = (BRAND.get('trials', True) and bool(q.get('trial_file')) and not res
-                   and done_first < BRAND.get('trial_first_test', 0))
+    # TRIAL FIRST (owner's rule, 25 Dec 2026, after a 6-video test): brand.json "trial_first": true = each video's trial
+    # goes up just BEFORE its main reel. false = main reel first, its trial with the next post.
+    trial_first = bool(BRAND.get('trials', True) and BRAND.get('trial_first') and q.get('trial_file') and not res)
     if trial_first:
         try:
             res['trial'] = ig_trial(q['trial_file'], alt_caption(q['caption']))
@@ -271,8 +269,8 @@ def main():
         log('tiktok', 'ok' if 'id' in res['tt'] else res['tt'])
     elif tt and not tiktok.configured():
         log('tiktok: skipped, TIKTOK_* secrets not set yet (run tiktok_auth.py)')
-    # Trial reel of the PREVIOUS video (a few hours after its main reel), using its own altered copy (make_trial.py)
-    if BRAND.get('trials', True) and not trial_first:
+    # Trial reel of a PREVIOUS video that never got one (with trial_first on, only a leftover from before the switch)
+    if BRAND.get('trials', True):
         prev = [p for p in Q if p is not q and p['status'] == 'posted' and p.get('trial_file')
                 and p.get('results', {}).get('trial', {}).get('order') != 'first'
                 and 'id' not in p.get('results', {}).get('trial', {}) and p.get('results', {}).get('trial', {}).get('tries', 0) < 2]
