@@ -2735,8 +2735,9 @@
     "id": "18123135421800957"
    },
    "trial": {
-    "error": "trial skipped: video link not public (HTTP 503); the repo must be public",
-    "tries": 1
+    "id": "18120072488119678",
+    "permalink": "https://www.instagram.com/reel/DhYLYpcqNu_/",
+    "tries": 2
    }
   },
   "posted_at": "2026-12-25T04:56:01Z"
@@ -2873,7 +2874,7 @@
   "file": "hayattime_sins_fall_off.mp4",
   "caption": "The moment you stand to pray, your sins are stacked on your head and your shoulders. Then you bow.\n\nIbn Umar (RA) saw a young man praying for a very long time. He said if he knew him, he'd tell him to make his bowing and prostration even longer.\n\nBecause he heard the Prophet ﷺ say that when a servant stands to pray, his sins are brought and placed on his head or his shoulders, and every time he bows or prostrates, they fall off him. (Sahih Ibn Hibban 1734)\n\nSo in your next sujood, don't get up so fast. Let them fall 🤍\n\nComment APP and I'll DM you HayatTime 👇\n\n#salah #sujood #islam",
   "comment": "Comment APP 👇 and I'll DM you HayatTime",
-  "status": "pending",
+  "status": "posted",
   "priority": 20,
   "sha256": "2d12a46aa90f4c3053debb9a26c5141fe2fdc386f959d58768d35b875fa5d259",
   "trial_file": "trial_hayattime_sins_fall_off.mp4",
@@ -2884,6 +2885,27 @@
    "views": 0,
    "likes": 0,
    "comments": 0
+  },
+  "posted_at": "2026-12-25T16:13:31Z",
+  "results": {
+   "trial": {
+    "id": "18669877813034597",
+    "permalink": "https://www.instagram.com/reel/DhYK6t1hiFB/",
+    "tries": 1,
+    "order": "first"
+   },
+   "fb": {
+    "id": "1022849663766224",
+    "permalink": "https://www.facebook.com/reel/1022849663766224/",
+    "kind": "reel"
+   },
+   "ig": {
+    "id": "17976657414211527",
+    "permalink": "https://www.instagram.com/reel/DhYLO6GsqYW/"
+   },
+   "ig_comment": {
+    "id": "18469905358184145"
+   }
   }
  }
 ]
