@@ -2733,6 +2733,10 @@
    },
    "ig_comment": {
     "id": "18123135421800957"
+   },
+   "trial": {
+    "error": "trial skipped: video link not public (HTTP 503); the repo must be public",
+    "tries": 1
    }
   },
   "posted_at": "2026-12-25T04:56:01Z"
@@ -2759,7 +2763,7 @@
   "file": "hayattime_period_in_ramadan.mp4",
   "caption": "She's hiding in the kitchen to eat in Ramadan because her period came. Here's what nobody told her.\n\nAisha (RA) reported that her period came during Hajj, and the Prophet ﷺ told her to do everything the other pilgrims do except the Tawaf around the Kaaba. (Sahih al-Bukhari 294)\n\nYour period pauses your fast and your prayer, but you can still make dhikr, make dua, and do the good deeds that Ramadan is about.\n\nComment APP and I'll DM you HayatTime 👇\n\n#Ramadan #Islam #HayatTime",
   "comment": "Comment APP 👇 and I'll DM you HayatTime",
-  "status": "pending",
+  "status": "posted",
   "priority": 18,
   "sha256": "8c237c9fd70b420a139df2d584e04cc417e22eda48e4c4a4bdc4aea4feaf93aa",
   "trial_file": "trial_hayattime_period_in_ramadan.mp4",
@@ -2770,6 +2774,27 @@
    "views": 0,
    "likes": 0,
    "comments": 0
-  }
+  },
+  "results": {
+   "trial": {
+    "id": "18456663061123309",
+    "permalink": "https://www.instagram.com/reel/DhXtbbVCCwc/",
+    "tries": 1,
+    "order": "first"
+   },
+   "fb": {
+    "id": "1753982309678799",
+    "permalink": "https://www.facebook.com/reel/1753982309678799/",
+    "kind": "reel"
+   },
+   "ig": {
+    "id": "18075662693785469",
+    "permalink": "https://www.instagram.com/reel/DhXttpHtNET/"
+   },
+   "ig_comment": {
+    "id": "18123884348088088"
+   }
+  },
+  "posted_at": "2026-12-25T11:53:46Z"
  }
 ]
