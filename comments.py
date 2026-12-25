@@ -113,6 +113,25 @@ BLOCK = re.compile(r'''(\bp(a)?[eé]do(s|ph\w*|f[iy]l\w*)?\b|child\s*bride|camel
     \bgoy(im|um)?\b|good\s*goy|\bk[i1]kes?\b|\bchud\b|🤮|🖕|🐷|🐖)''', re.I | re.X)
 
 
+# Slogans for another religion / shirk ("Jesus is king"). Only when the WHOLE comment is the slogan, so a Muslim quoting
+# it to answer it is never hidden; longer comments are judged by the cloud comment guard, which reads the meaning.
+SLOGAN = re.compile(r"""(amen|no|yes|but|and|only|because|repent|all\s*hail)?\s*
+    ((jesus|christ|jesus\s*christ|yeshua)\s*(is|=)\s*(the\s*)?(only\s*)?(true\s*)?(king(\s*of\s*kings)?|lord|god|savio(u)?r|way|son\s*of\s*god)|
+     (jesus|christ)\s*(loves|saves)(\s*(you|u|us|everyone|all))?|
+     (yesus|kristus)\s*(adalah\s*|itu\s*)?(tuhan|raja|allah|juru\s*selamat)|
+     j[eé]sus(\s*christ)?\s*est\s*(le\s*)?(roi|seigneur|dieu|sauveur)|
+     (المسيح|يسوع)\s*(هو\s*)?(الله|الرب|رب|ملك|الملك))
+    (\s*(amen|forever|and\s*(king|lord|god|savio(u)?r)))*""", re.I | re.X)
+
+
+def blocked(text):
+    if BLOCK.search(text):
+        return True
+    if '?' in text or '؟' in text:
+        return False
+    words = re.sub(r'\s+', ' ', re.sub(r'@[\w.]+|[^\w\s=]|_', ' ', text)).strip()
+    return bool(SLOGAN.fullmatch(words)) or (not words and '✝' in text)
+
 def do_auto():
     hidden = 0
     ig = BRAND['ig_user_id']
@@ -122,7 +141,7 @@ def do_auto():
             continue
         for c in pages(f"{m['id']}/comments", fields='id,text,hidden,replies{id,text,hidden}', limit=50):
             for x in [c] + (c.get('replies') or {}).get('data', []):
-                if not x.get('hidden') and BLOCK.search(x.get('text') or ''):
+                if not x.get('hidden') and blocked(x.get('text') or ''):
                     if call(x['id'], method='POST', hide='true').get('success'):
                         hidden += 1
                         print('hid IG', x['id'])
@@ -131,7 +150,7 @@ def do_auto():
         for p in call(f"{BRAND['fb_page_id']}/video_reels", token=pt, fields='id', limit=N_MEDIA).get('data', []) + \
                  call(f"{BRAND['fb_page_id']}/posts", token=pt, fields='id', limit=N_MEDIA).get('data', []):
             for c in pages(f"{p['id']}/comments", token=pt, filter='stream', fields='id,message,is_hidden', limit=100):
-                if not c.get('is_hidden') and BLOCK.search(c.get('message') or ''):
+                if not c.get('is_hidden') and blocked(c.get('message') or ''):
                     if call(c['id'], method='POST', token=pt, is_hidden='true').get('success'):
                         hidden += 1
                         print('hid FB', c['id'])
