@@ -40,16 +40,16 @@ jobs:
           MODE=$(python3 -c "import json;print(json.load(open('mod/moderation/request.json'))['mode'])")
           NONCE=$(python3 -c "import json;print(json.load(open('mod/moderation/request.json'))['nonce'])")
           OUT=mod/moderation/out; rm -rf $OUT; mkdir -p $OUT
-          if [ "$MODE" = list ]; then
-            python3 comments.py list
+          IDS=$(python3 -c "import json;print(json.load(open('mod/moderation/request.json')).get('ids',''))")
+          if [ "$MODE" = list ] || [ "$MODE" = look ]; then
+            python3 comments.py "$MODE" "$IDS"
             openssl rand -hex 32 > k.txt
             openssl enc -aes-256-cbc -pbkdf2 -salt -in comments.json -out $OUT/comments.json.enc -pass file:k.txt
             openssl pkeyutl -encrypt -pubin -inkey comments_pub.pem -pkeyopt rsa_padding_mode:oaep -in k.txt -out $OUT/k.enc
             rm comments.json k.txt
             echo ok > $OUT/status.txt
-          elif [ "$MODE" = hide ]; then
-            IDS=$(python3 -c "import json;print(json.load(open('mod/moderation/request.json'))['ids'])")
-            python3 comments.py hide "$IDS" 2>&1 | grep -E "hidden|could not" > $OUT/status.txt || echo "hide produced no summary" > $OUT/status.txt
+          elif [ "$MODE" = hide ] || [ "$MODE" = unhide ]; then
+            python3 comments.py "$MODE" "$IDS" 2>&1 | grep -E "hidden|could not" > $OUT/status.txt || echo "hide produced no summary" > $OUT/status.txt
           else
             echo "unknown mode" > $OUT/status.txt
           fi
