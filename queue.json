@@ -2862,7 +2862,7 @@
   "file": "hayattime_the_day_the_sun_rose_from_the_west.mp4",
   "caption": "The sun rose from the west, and he still hadn't prayed Fajr.\n\nThe Prophet ﷺ said that when people see it, they will all believe, but it won't help anyone who didn't believe before. (Sahih al-Bukhari 4635)\n\nThere is a gate in the west open for repentance, seventy years wide. (Jami at-Tirmidhi 3536)\n\nWhoever repents before the sun rises from the west, Allah accepts it. (Sahih Muslim 2703)\n\nSo that gate is still open, right now. Don't sleep through the next Fajr.\n\nComment APP and I'll DM you HayatTime 👇\n\n#Fajr #Islam #HayatTime",
   "comment": "Comment APP 👇 and I'll DM you HayatTime",
-  "status": "pending",
+  "status": "posted",
   "priority": 19,
   "sha256": "2a37b1dcbb6b8b7d70f4a25c597ac342cc6a4997130526d8c0ffa0b8a55834d5",
   "trial_file": "trial_hayattime_the_day_the_sun_rose_from_the_west.mp4",
@@ -2874,7 +2874,28 @@
    "views": 0,
    "likes": 0,
    "comments": 0
-  }
+  },
+  "results": {
+   "trial": {
+    "id": "17922098865508637",
+    "permalink": "https://www.instagram.com/reel/DhZiRpehrTA/",
+    "tries": 1,
+    "order": "first"
+   },
+   "fb": {
+    "id": "1502154058549610",
+    "permalink": "https://www.facebook.com/reel/1502154058549610/",
+    "kind": "reel"
+   },
+   "ig": {
+    "id": "17944570257401601",
+    "permalink": "https://www.instagram.com/reel/DhZihECh7fJ/"
+   },
+   "ig_comment": {
+    "id": "17953722525359687"
+   }
+  },
+  "posted_at": "2026-12-26T04:54:23Z"
  },
  {
   "file": "hayattime_excused_not_excluded_a_auntie_hook.mp4",
