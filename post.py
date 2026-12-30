@@ -57,9 +57,14 @@ def alt_caption(c):
     return new + ('\n\n' + '\n'.join(tags) if tags else '')
 
 
-def ig_reel_url(fname, caption):
+def cover(thumb):
+    """Optional queue field "thumb_offset": the moment (ms) of the video to show as the reel's cover."""
+    return {'thumb_offset': str(int(thumb))} if thumb else {}
+
+
+def ig_reel_url(fname, caption, thumb=None):
     """Main reel: Instagram downloads the file itself from the public repo link (works for big files)."""
-    c = post(f'{IG}/media', {'media_type': 'REELS', 'video_url': RAW + fname, 'caption': caption})
+    c = post(f'{IG}/media', {'media_type': 'REELS', 'video_url': RAW + fname, 'caption': caption, **cover(thumb)})
     if 'id' not in c:
         return {'error': c}
     st = {}
@@ -79,14 +84,14 @@ def ig_reel_url(fname, caption):
     return {'id': p['id'], 'permalink': info.get('permalink')}
 
 
-def ig_reel(path, caption):
-    r = ig_reel_url(os.path.basename(path), caption)
+def ig_reel(path, caption, thumb=None):
+    r = ig_reel_url(os.path.basename(path), caption, thumb)
     if 'id' in r:
         return r
     log('link upload failed, trying direct upload:', str(r)[:200])
     size = os.path.getsize(path)
     for attempt in range(3):
-        c = post(f'{IG}/media', {'media_type': 'REELS', 'upload_type': 'resumable', 'caption': caption})
+        c = post(f'{IG}/media', {'media_type': 'REELS', 'upload_type': 'resumable', 'caption': caption, **cover(thumb)})
         if 'id' not in c:
             return {'error': c}
         cid = c['id']
@@ -252,7 +257,7 @@ def main():
             fb_text = fb_text.replace(a, b)
         res['fb'] = fb_video(path, ((BRAND['fb_link_line'] + '\n\n') if BRAND.get('fb_link_line') else '') + fb_text)
     if todo('ig'):
-        res['ig'] = ig_reel(path, q['caption'])
+        res['ig'] = ig_reel(path, q['caption'], q.get('thumb_offset'))
         ig_live_at = time.time()
     # TikTok (optional): only when brand.json has "tiktok" and the TIKTOK_* secrets exist. Never blocks IG/FB.
     tt = BRAND.get('tiktok')

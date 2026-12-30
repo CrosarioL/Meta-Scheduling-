@@ -110,5 +110,61 @@
    }
   },
   "posted_at": "2026-12-21T20:49:47Z"
+ },
+ {
+  "file": "hayattime_feature_salah_blocking.mp4",
+  "status": "pending",
+  "priority": 5,
+  "sha": "e6865bf24b28a0b5239f0fa57305409b81b62546e7512d1b2f90c78f7b6d30c6",
+  "added_at": "2026-12-30T10:40:00Z",
+  "not_before": "2026-12-31T00:40:00Z"
+ },
+ {
+  "file": "hayattime_feature_quran_journey.mp4",
+  "status": "pending",
+  "priority": 5,
+  "sha": "1a3390a81b586531acc22323043ec33bd963a7c5201cdc20eb91218d2bf6ea38",
+  "added_at": "2026-12-30T10:40:00Z",
+  "not_before": "2026-12-31T04:40:00Z"
+ },
+ {
+  "file": "hayattime_feature_moon_days.mp4",
+  "status": "pending",
+  "priority": 5,
+  "sha": "480ded378afa05331b22281bfe228375420626839bf3046e5fa9ae6b645e4eeb",
+  "added_at": "2026-12-30T10:40:00Z",
+  "not_before": "2026-12-31T11:40:00Z"
+ },
+ {
+  "file": "hayattime_feature_reels_blocking.mp4",
+  "status": "pending",
+  "priority": 5,
+  "sha": "bfff0131dfb20b8293b03616276da29228ae37ac18c92359738bbd4dda48c98f",
+  "added_at": "2026-12-30T10:40:00Z",
+  "not_before": "2026-12-31T16:40:00Z"
+ },
+ {
+  "file": "hayattime_feature_deen_before_feed.mp4",
+  "status": "pending",
+  "priority": 5,
+  "sha": "c17f12aec2bebd2cd8f1fde91d56f5eeec7e2981e488a04e2e14dbbc06a381ca",
+  "added_at": "2026-12-30T10:40:00Z",
+  "not_before": "2027-01-01T00:40:00Z"
+ },
+ {
+  "file": "hayattime_feature_recitation.mp4",
+  "status": "pending",
+  "priority": 5,
+  "sha": "3d01a1ab89ab7f060414e47250f62cc2d994e09bb750d12695003aff2f0f4d8a",
+  "added_at": "2026-12-30T10:40:00Z",
+  "not_before": "2027-01-01T04:40:00Z"
+ },
+ {
+  "file": "hayattime_feature_deengpt.mp4",
+  "status": "pending",
+  "priority": 5,
+  "sha": "4c70b177dd9716f3504a61aee318c074a1fec619fa2eba1a12bffb0f5f9e36bb",
+  "added_at": "2026-12-30T10:40:00Z",
+  "not_before": "2027-01-01T11:40:00Z"
  }
 ]

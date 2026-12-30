@@ -386,5 +386,33 @@
   "hayattime_dajjal_dua_year_long_day.mp4": {
     "idea": "Dua against the Dajjal",
     "format": "Story / POV"
+  },
+  "hayattime_feature_salah_blocking.mp4": {
+    "idea": "Salah blocking demo",
+    "format": "3D clay"
+  },
+  "hayattime_feature_quran_journey.mp4": {
+    "idea": "Quran Journey demo",
+    "format": "3D clay"
+  },
+  "hayattime_feature_moon_days.mp4": {
+    "idea": "Moon Days demo",
+    "format": "3D clay"
+  },
+  "hayattime_feature_reels_blocking.mp4": {
+    "idea": "Reels blocking demo",
+    "format": "3D clay"
+  },
+  "hayattime_feature_deen_before_feed.mp4": {
+    "idea": "Deen before feed demo",
+    "format": "3D clay"
+  },
+  "hayattime_feature_recitation.mp4": {
+    "idea": "Recitation demo",
+    "format": "3D clay"
+  },
+  "hayattime_feature_deengpt.mp4": {
+    "idea": "DeenGPT demo",
+    "format": "3D clay"
   }
 }
