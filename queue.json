@@ -3175,13 +3175,34 @@
   "file": "hayattime_feature_salah_blocking.mp4",
   "caption": "The adhan goes off. TikTok closes.\nHayatTime pauses the apps you pick at every salah, so you get up and pray first.\nFree on iPhone. Comment APP 👇 and I'll DM you the link, or search HayatTime on the App Store 📲\nSend this to the friend who always says \"I'll pray in 5 minutes\" 🤍\n#salah #islam #hayattime",
   "comment": "Search HayatTime on the App Store 📲",
-  "status": "pending",
+  "status": "posted",
   "priority": 23,
   "sha256": "e6865bf24b28a0b5239f0fa57305409b81b62546e7512d1b2f90c78f7b6d30c6",
   "trial_file": "trial_hayattime_feature_salah_blocking.mp4",
   "not_before": "2026-12-30T16:40:00Z",
   "thumb_offset": 18400,
-  "fb_caption": "The adhan goes off. TikTok closes.\nHayatTime pauses the apps you pick at every salah, so you get up and pray first.\nFree on iPhone. Search HayatTime on the App Store 📲\nSend this to the friend who always says \"I'll pray in 5 minutes\" 🤍\n#salah #islam #hayattime"
+  "fb_caption": "The adhan goes off. TikTok closes.\nHayatTime pauses the apps you pick at every salah, so you get up and pray first.\nFree on iPhone. Search HayatTime on the App Store 📲\nSend this to the friend who always says \"I'll pray in 5 minutes\" 🤍\n#salah #islam #hayattime",
+  "results": {
+   "trial": {
+    "id": "18103649807682446",
+    "permalink": "https://www.instagram.com/reel/DhlHveSAMfY/",
+    "tries": 1,
+    "order": "first"
+   },
+   "fb": {
+    "id": "1532461828755154",
+    "permalink": "https://www.facebook.com/reel/1532461828755154/",
+    "kind": "reel"
+   },
+   "ig": {
+    "id": "18514858216099702",
+    "permalink": "https://www.instagram.com/reel/DhlH5-mPb0k/"
+   },
+   "ig_comment": {
+    "id": "17922884157508202"
+   }
+  },
+  "posted_at": "2026-12-30T16:52:17Z"
  },
  {
   "file": "hayattime_feature_quran_journey.mp4",
