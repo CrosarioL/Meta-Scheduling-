@@ -130,60 +130,89 @@
  },
  {
   "file": "hayattime_feature_quran_journey.mp4",
-  "status": "partial",
+  "status": "posted",
   "priority": 5,
   "sha": "1a3390a81b586531acc22323043ec33bd963a7c5201cdc20eb91218d2bf6ea38",
   "added_at": "2026-12-30T10:40:00Z",
   "not_before": "2026-12-31T04:40:00Z",
   "results": {
    "ig": {
-    "error": {
-     "error": {
-      "message": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-      "code": 190,
-      "type": "OAuthException",
-      "error_subcode": 460,
-      "fbtrace_id": "A58eCI49IcsEhoAxKzxQKNY"
-     }
-    }
+    "id": "18011353353035207"
    },
    "fb": {
-    "error": "no page token"
+    "id": "1542572541061276"
    }
   },
-  "posted_at": "2026-12-31T04:54:01Z"
+  "posted_at": "2026-12-31T09:43:42Z",
+  "retries": 1
  },
  {
   "file": "hayattime_feature_moon_days.mp4",
-  "status": "pending",
+  "status": "posted",
   "priority": 5,
   "sha": "480ded378afa05331b22281bfe228375420626839bf3046e5fa9ae6b645e4eeb",
   "added_at": "2026-12-30T10:40:00Z",
-  "not_before": "2026-12-31T09:00:00Z"
+  "not_before": "2026-12-31T09:00:00Z",
+  "results": {
+   "ig": {
+    "id": "18109096940384877"
+   },
+   "fb": {
+    "id": "1909504670399924"
+   }
+  },
+  "posted_at": "2026-12-31T09:44:30Z"
  },
  {
   "file": "hayattime_feature_reels_blocking.mp4",
-  "status": "pending",
+  "status": "posted",
   "priority": 5,
   "sha": "bfff0131dfb20b8293b03616276da29228ae37ac18c92359738bbd4dda48c98f",
   "added_at": "2026-12-30T10:40:00Z",
-  "not_before": "2026-12-31T09:00:00Z"
+  "not_before": "2026-12-31T09:00:00Z",
+  "results": {
+   "ig": {
+    "id": "18093804209279065"
+   },
+   "fb": {
+    "id": "2239853543630171"
+   }
+  },
+  "posted_at": "2026-12-31T09:45:18Z"
  },
  {
   "file": "hayattime_feature_deen_before_feed.mp4",
-  "status": "pending",
+  "status": "posted",
   "priority": 5,
   "sha": "c17f12aec2bebd2cd8f1fde91d56f5eeec7e2981e488a04e2e14dbbc06a381ca",
   "added_at": "2026-12-30T10:40:00Z",
-  "not_before": "2026-12-31T09:00:00Z"
+  "not_before": "2026-12-31T09:00:00Z",
+  "results": {
+   "ig": {
+    "id": "18125807918083765"
+   },
+   "fb": {
+    "id": "1207764941734984"
+   }
+  },
+  "posted_at": "2026-12-31T09:46:05Z"
  },
  {
   "file": "hayattime_feature_recitation.mp4",
-  "status": "pending",
+  "status": "posted",
   "priority": 5,
   "sha": "3d01a1ab89ab7f060414e47250f62cc2d994e09bb750d12695003aff2f0f4d8a",
   "added_at": "2026-12-30T10:40:00Z",
-  "not_before": "2026-12-31T09:00:00Z"
+  "not_before": "2026-12-31T09:00:00Z",
+  "results": {
+   "ig": {
+    "id": "18447049987177879"
+   },
+   "fb": {
+    "id": "1197471049652289"
+   }
+  },
+  "posted_at": "2026-12-31T09:46:51Z"
  },
  {
   "file": "hayattime_feature_deengpt.mp4",
