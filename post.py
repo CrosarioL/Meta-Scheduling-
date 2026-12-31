@@ -57,14 +57,17 @@ def alt_caption(c):
     return new + ('\n\n' + '\n'.join(tags) if tags else '')
 
 
-def cover(thumb):
-    """Optional queue field "thumb_offset": the moment (ms) of the video to show as the reel's cover."""
+def cover(thumb, image=None):
+    """The reel's cover. Queue field "cover" = a designed 9:16 JPEG in covers/ (Instagram fetches it from the public
+    repo link); "thumb_offset" = the moment (ms) of the video to show instead. "cover" wins when both are set."""
+    if image:
+        return {'cover_url': RAW.replace('/main/videos/', '/main/covers/') + image}
     return {'thumb_offset': str(int(thumb))} if thumb else {}
 
 
-def ig_reel_url(fname, caption, thumb=None):
+def ig_reel_url(fname, caption, thumb=None, image=None):
     """Main reel: Instagram downloads the file itself from the public repo link (works for big files)."""
-    c = post(f'{IG}/media', {'media_type': 'REELS', 'video_url': RAW + fname, 'caption': caption, **cover(thumb)})
+    c = post(f'{IG}/media', {'media_type': 'REELS', 'video_url': RAW + fname, 'caption': caption, **cover(thumb, image)})
     if 'id' not in c:
         return {'error': c}
     st = {}
@@ -84,11 +87,12 @@ def ig_reel_url(fname, caption, thumb=None):
     return {'id': p['id'], 'permalink': info.get('permalink')}
 
 
-def ig_reel(path, caption, thumb=None):
-    r = ig_reel_url(os.path.basename(path), caption, thumb)
+def ig_reel(path, caption, thumb=None, image=None):
+    r = ig_reel_url(os.path.basename(path), caption, thumb, image)
     if 'id' in r:
         return r
     log('link upload failed, trying direct upload:', str(r)[:200])
+    # the direct upload uses thumb_offset, so a problem with the cover picture never blocks the reel
     size = os.path.getsize(path)
     for attempt in range(3):
         c = post(f'{IG}/media', {'media_type': 'REELS', 'upload_type': 'resumable', 'caption': caption, **cover(thumb)})
@@ -257,7 +261,7 @@ def main():
             fb_text = fb_text.replace(a, b)
         res['fb'] = fb_video(path, ((BRAND['fb_link_line'] + '\n\n') if BRAND.get('fb_link_line') else '') + fb_text)
     if todo('ig'):
-        res['ig'] = ig_reel(path, q['caption'], q.get('thumb_offset'))
+        res['ig'] = ig_reel(path, q['caption'], q.get('thumb_offset'), q.get('cover'))
         ig_live_at = time.time()
     # TikTok (optional): only when brand.json has "tiktok" and the TIKTOK_* secrets exist. Never blocks IG/FB.
     tt = BRAND.get('tiktok')

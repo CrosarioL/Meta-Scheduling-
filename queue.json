@@ -3212,27 +3212,27 @@
   "file": "hayattime_feature_quran_journey.mp4",
   "caption": "Your Duolingo streak is 200 days. How's your Quran?\n1 short lesson at a time. Learn what the ayah means, answer a question, open the next one.\nFree on iPhone. Comment APP 👇 and I'll DM you the link, or search HayatTime on the App Store 📲\nSend this to someone who wants to understand the Quran 🤍\n#quran #learnquran #hayattime",
   "comment": "Search HayatTime on the App Store 📲",
-  "status": "on_hold",
+  "status": "pending",
   "priority": 23,
   "sha256": "1a3390a81b586531acc22323043ec33bd963a7c5201cdc20eb91218d2bf6ea38",
   "trial_file": "trial_hayattime_feature_quran_journey.mp4",
-  "not_before": "2026-12-31T16:40:00Z",
+  "not_before": "2027-01-01T04:40:00Z",
   "thumb_offset": 19400,
   "fb_caption": "Your Duolingo streak is 200 days. How's your Quran?\n1 short lesson at a time. Learn what the ayah means, answer a question, open the next one.\nFree on iPhone. Search HayatTime on the App Store 📲\nSend this to someone who wants to understand the Quran 🤍\n#quran #learnquran #hayattime",
-  "note": "Owner, 31 Dec 2026: only 3 demos go up as reels (salah blocking, Quran journey, Moon Days); this reel waits for its connected cover. Set status back to pending with a new not_before once the cover is ready."
+  "cover": "quran_journey.jpg"
  },
  {
   "file": "hayattime_feature_moon_days.mp4",
   "caption": "Sis, your salah is paused. Your iman isn't. 🌙\nTurn on Moon Days. Prayer alerts go quiet, your streak stays safe, and you get 5 gentle things to do every day.\nFree on iPhone. Comment APP 👇 and I'll DM you the link, or search HayatTime on the App Store 📲\nSend this to a sister who needs it 🤍\n#muslimah #sisters #hayattime",
   "comment": "Search HayatTime on the App Store 📲",
-  "status": "on_hold",
+  "status": "pending",
   "priority": 23,
   "sha256": "480ded378afa05331b22281bfe228375420626839bf3046e5fa9ae6b645e4eeb",
   "trial_file": "trial_hayattime_feature_moon_days.mp4",
-  "not_before": "2027-01-01T16:40:00Z",
+  "not_before": "2027-01-01T00:40:00Z",
   "thumb_offset": 20600,
   "fb_caption": "Sis, your salah is paused. Your iman isn't. 🌙\nTurn on Moon Days. Prayer alerts go quiet, your streak stays safe, and you get 5 gentle things to do every day.\nFree on iPhone. Search HayatTime on the App Store 📲\nSend this to a sister who needs it 🤍\n#muslimah #sisters #hayattime",
-  "note": "Owner, 31 Dec 2026: only 3 demos go up as reels (salah blocking, Quran journey, Moon Days); this reel waits for its connected cover. Set status back to pending with a new not_before once the cover is ready."
+  "cover": "moon_days.jpg"
  },
  {
   "file": "hayattime_feature_reels_blocking.mp4",
