@@ -3212,14 +3212,35 @@
   "file": "hayattime_feature_quran_journey.mp4",
   "caption": "Your Duolingo streak is 200 days.\nHow's your Quran?\n\nOne short lesson at a time:\n\n📖 Learn what the ayah means\n✅ Answer a question\n🔓 Open the next one\n\nFree on iPhone 📲\nComment APP and I'll DM you the link\n\nSend this to someone who wants to understand the Quran 🤍\n\n#quran #learnquran #hayattime",
   "comment": "Search HayatTime on the App Store 📲",
-  "status": "pending",
+  "status": "posted",
   "priority": 40,
   "sha256": "1a3390a81b586531acc22323043ec33bd963a7c5201cdc20eb91218d2bf6ea38",
   "trial_file": "trial_hayattime_feature_quran_journey.mp4",
   "not_before": "2026-12-31T13:00:00Z",
   "thumb_offset": 19400,
   "fb_caption": "Your Duolingo streak is 200 days.\nHow's your Quran?\n\nOne short lesson at a time:\n\n📖 Learn what the ayah means\n✅ Answer a question\n🔓 Open the next one\n\nFree on iPhone 📲\nSearch HayatTime on the App Store\n\nSend this to someone who wants to understand the Quran 🤍\n\n#quran #learnquran #hayattime",
-  "cover": "quran_journey_purple.jpg"
+  "cover": "quran_journey_purple.jpg",
+  "posted_at": "2026-12-31T13:35:51Z",
+  "results": {
+   "trial": {
+    "id": "18597498484079881",
+    "permalink": "https://www.instagram.com/reel/DhnV_gTB936/",
+    "tries": 1,
+    "order": "first"
+   },
+   "fb": {
+    "id": "2011253363586820",
+    "permalink": "https://www.facebook.com/reel/2011253363586820/",
+    "kind": "reel"
+   },
+   "ig": {
+    "id": "18040959545908886",
+    "permalink": "https://www.instagram.com/reel/DhnWLl1huwu/"
+   },
+   "ig_comment": {
+    "id": "18137992249745430"
+   }
+  }
  },
  {
   "file": "hayattime_feature_moon_days.mp4",
