@@ -5,6 +5,7 @@ Stories are separate content (not the reels). Images (.jpg/.png) or videos (.mp4
 TikTok stories can't be posted from a computer (TikTok only allows them from its phone app).
 
   python3 stories.py                 post the next story (needs META_TOKEN)
+  python3 stories.py --count 5       post up to 5 stories back to back
   python3 stories.py --add f1 f2 ... queue files (copies them into stories/, refuses exact duplicates)
   python3 stories.py --merge ours.json   after a push conflict: keep our posted marks + their new entries
 """
@@ -115,18 +116,18 @@ def fb_story(path, url, is_video):
 
 def run():
     if not P.TOKEN:
-        print('META_TOKEN missing'); return
+        print('META_TOKEN missing'); return False
     S = load()
     # retry a half-posted story first (max 2 tries per platform), else the next pending one
     cand = [s for s in S if s['status'] == 'partial' and s.get('retries', 0) < 2] or \
            sorted([s for s in S if s['status'] == 'pending' and s.get('not_before', '') <= now_iso()],
                   key=lambda s: (-s.get('priority', 0), S.index(s)))
     if not cand:
-        print('NO STORIES QUEUED'); return
+        print('NO STORIES QUEUED'); return False
     s = cand[0]
     path = os.path.join(DIR, s['file'])
     if not os.path.exists(path):
-        s['status'] = 'missing'; save(S); print('MISSING', s['file']); return
+        s['status'] = 'missing'; save(S); print('MISSING', s['file']); return True
     url = f'https://raw.githubusercontent.com/{REPO}/main/stories/{s["file"]}'
     is_video = s['file'].lower().endswith('.mp4')
     res = s.setdefault('results', {})
@@ -143,6 +144,7 @@ def run():
     s['posted_at'] = now_iso()
     save(S)
     print(json.dumps({'story': s['file'], 'status': s['status'], 'results': res}, ensure_ascii=False)[:600])
+    return True
 
 
 if __name__ == '__main__':
@@ -151,4 +153,8 @@ if __name__ == '__main__':
     elif sys.argv[1:2] == ['--merge']:
         merge(sys.argv[2])
     else:
-        run()
+        # --count N: post up to N stories back to back (stories don't need spacing out)
+        n = int(sys.argv[2]) if sys.argv[1:2] == ['--count'] else 1
+        for _ in range(max(1, n)):
+            if not run():
+                break

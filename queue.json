@@ -3213,10 +3213,10 @@
   "caption": "Your Duolingo streak is 200 days. How's your Quran?\n1 short lesson at a time. Learn what the ayah means, answer a question, open the next one.\nFree on iPhone. Comment APP 👇 and I'll DM you the link, or search HayatTime on the App Store 📲\nSend this to someone who wants to understand the Quran 🤍\n#quran #learnquran #hayattime",
   "comment": "Search HayatTime on the App Store 📲",
   "status": "pending",
-  "priority": 23,
+  "priority": 40,
   "sha256": "1a3390a81b586531acc22323043ec33bd963a7c5201cdc20eb91218d2bf6ea38",
   "trial_file": "trial_hayattime_feature_quran_journey.mp4",
-  "not_before": "2027-01-01T04:40:00Z",
+  "not_before": "2026-12-31T09:00:00Z",
   "thumb_offset": 19400,
   "fb_caption": "Your Duolingo streak is 200 days. How's your Quran?\n1 short lesson at a time. Learn what the ayah means, answer a question, open the next one.\nFree on iPhone. Search HayatTime on the App Store 📲\nSend this to someone who wants to understand the Quran 🤍\n#quran #learnquran #hayattime",
   "cover": "quran_journey.jpg"
@@ -3226,10 +3226,10 @@
   "caption": "Sis, your salah is paused. Your iman isn't. 🌙\nTurn on Moon Days. Prayer alerts go quiet, your streak stays safe, and you get 5 gentle things to do every day.\nFree on iPhone. Comment APP 👇 and I'll DM you the link, or search HayatTime on the App Store 📲\nSend this to a sister who needs it 🤍\n#muslimah #sisters #hayattime",
   "comment": "Search HayatTime on the App Store 📲",
   "status": "pending",
-  "priority": 23,
+  "priority": 41,
   "sha256": "480ded378afa05331b22281bfe228375420626839bf3046e5fa9ae6b645e4eeb",
   "trial_file": "trial_hayattime_feature_moon_days.mp4",
-  "not_before": "2027-01-01T00:40:00Z",
+  "not_before": "2026-12-31T09:00:00Z",
   "thumb_offset": 20600,
   "fb_caption": "Sis, your salah is paused. Your iman isn't. 🌙\nTurn on Moon Days. Prayer alerts go quiet, your streak stays safe, and you get 5 gentle things to do every day.\nFree on iPhone. Search HayatTime on the App Store 📲\nSend this to a sister who needs it 🤍\n#muslimah #sisters #hayattime",
   "cover": "moon_days.jpg"
@@ -3292,7 +3292,8 @@
   "trial_file": "trial_hayattime_dajjal_two_rivers.mp4",
   "fb_caption": "When the Dajjal comes, do not drink the water.\n\nThe Prophet ﷺ said he'll have two rivers with him. One looks like water, but it's fire. The other looks like fire, but it's cool water. So go to the one you see as fire, close your eyes, lower your head and drink. (Sahih Muslim 2934)\n\nWhat protects you? \"Whoever memorises ten ayat from the beginning of Surah Al-Kahf will be protected from the Dajjal.\" (Sahih Muslim 809)\n\nStart with the dua in ayah 10:\n\nرَبَّنَا آتِنَا مِن لَّدُنكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا\n\n\"Our Lord, grant us from Yourself mercy and prepare for us from our affair right guidance.\" (Quran 18:10)\n\nLearn it on HayatTime, what it means first, then the words.\n\nSend this to someone you care about 🤍\n\nSearch HayatTime on the App Store 📲\n\n#Dajjal #AlKahf #HayatTime",
   "tiktok_caption": "When the Dajjal comes, do not drink the water.\n\nThe Prophet ﷺ said he'll have two rivers with him. One looks like water, but it's fire. The other looks like fire, but it's cool water. So go to the one you see as fire, close your eyes, lower your head and drink. (Sahih Muslim 2934)\n\nWhat protects you? \"Whoever memorises ten ayat from the beginning of Surah Al-Kahf will be protected from the Dajjal.\" (Sahih Muslim 809)\n\nStart with the dua in ayah 10:\n\nرَبَّنَا آتِنَا مِن لَّدُنكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا\n\n\"Our Lord, grant us from Yourself mercy and prepare for us from our affair right guidance.\" (Quran 18:10)\n\nLearn it on HayatTime, what it means first, then the words.\n\nSend this to someone you care about 🤍\n\nGet HayatTime from the link in our bio 🔗\n\n#Dajjal #AlKahf #HayatTime",
-  "thumb_offset": 6300
+  "thumb_offset": 6300,
+  "not_before": "2026-12-31T11:40:00Z"
  },
  {
   "file": "hayattime_three_knots.mp4",

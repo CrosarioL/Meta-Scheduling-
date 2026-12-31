@@ -15,6 +15,10 @@ on:
         description: 'Post immediately, even if something posted in the last 50 minutes'
         type: boolean
         default: false
+      stories:
+        description: 'How many stories to post back to back'
+        type: string
+        default: '1'
 
 permissions:
   contents: write
@@ -64,7 +68,8 @@ jobs:
         if: always() && steps.slot.outputs.due == 'true'
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
-        run: python3 stories.py || true   # a story problem never blocks the reels
+          STORIES: ${{ github.event.inputs.stories || '1' }}
+        run: python3 stories.py --count "$STORIES" || true   # a story problem never blocks the reels
 
       - name: Save queue progress
         if: always() && steps.slot.outputs.due == 'true'
