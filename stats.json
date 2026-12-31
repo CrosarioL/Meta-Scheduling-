@@ -1,6 +1,6 @@
 {
  "brand": "HayatTime",
- "updated": "2026-12-31T03:47:01Z",
+ "updated": "2026-12-31T05:00:01Z",
  "slots_utc": [
   "00:47",
   "04:47",
@@ -8,14 +8,27 @@
   "16:47",
   "20:47"
  ],
- "last_slot": "2026-12-31T00:47",
+ "last_slot": "2026-12-31T04:47",
  "queue": {
-  "pending": 0,
+  "pending": 1,
   "posted": 96,
   "partial": 0,
-  "next_up": [],
-  "upcoming": [],
-  "pending_formats": []
+  "next_up": [
+   "When the Dajjal comes, do not drink the water."
+  ],
+  "upcoming": [
+   {
+    "file": "hayattime_dajjal_two_rivers.mp4",
+    "hook": "When the Dajjal comes, do not drink the water.",
+    "idea": "The Dajjal's two rivers",
+    "format": "Story / POV",
+    "at": "2026-12-31T11:47:00Z",
+    "thumb": "data:image/jpeg;base64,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"
+   }
+  ],
+  "pending_formats": [
+   "Story / POV"
+  ]
  },
  "platforms": {
   "instagram": true,
@@ -263,28 +276,28 @@
  },
  "audience": {
   "refused": {
-   "follower_demographics/age": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-   "follower_demographics/gender": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-   "follower_demographics/country": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-   "follower_demographics/city": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-   "engaged_audience_demographics/age": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-   "engaged_audience_demographics/gender": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-   "engaged_audience_demographics/country": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-   "engaged_audience_demographics/city": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-   "reached_audience_demographics/age": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-   "reached_audience_demographics/gender": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-   "reached_audience_demographics/country": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-   "reached_audience_demographics/city": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-   "views": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-   "views/follow_type": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-   "views/media_product_type": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-   "reach": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-   "reach/follow_type": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-   "reach/media_product_type": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-   "accounts_engaged": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-   "total_interactions": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-   "profile_links_taps": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-   "follows_and_unfollows": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user."
+   "follower_demographics/age": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+   "follower_demographics/gender": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+   "follower_demographics/country": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+   "follower_demographics/city": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+   "engaged_audience_demographics/age": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+   "engaged_audience_demographics/gender": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+   "engaged_audience_demographics/country": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+   "engaged_audience_demographics/city": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+   "reached_audience_demographics/age": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+   "reached_audience_demographics/gender": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+   "reached_audience_demographics/country": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+   "reached_audience_demographics/city": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+   "views": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+   "views/follow_type": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+   "views/media_product_type": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+   "reach": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+   "reach/follow_type": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+   "reach/media_product_type": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+   "accounts_engaged": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+   "total_interactions": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+   "profile_links_taps": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+   "follows_and_unfollows": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has "
   }
  },
  "metrics_checked": {
@@ -292,43 +305,43 @@
    "checked_on": "18514858216099702",
    "ok": [],
    "refused": {
-    "views": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "reach": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "likes": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "comments": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "shares": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "saved": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "total_interactions": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "ig_reels_avg_watch_time": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "ig_reels_video_view_total_time": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "follows": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "profile_visits": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "profile_activity": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "reels_skip_rate": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "crossposted_views": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "facebook_views": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "clips_replays_count": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "ig_reels_aggregated_all_plays_count": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user."
+    "views": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "reach": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "likes": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "comments": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "shares": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "saved": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "total_interactions": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "ig_reels_avg_watch_time": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "ig_reels_video_view_total_time": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "follows": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "profile_visits": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "profile_activity": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "reels_skip_rate": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "crossposted_views": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "facebook_views": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "clips_replays_count": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "ig_reels_aggregated_all_plays_count": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has "
    }
   },
   "facebook": {
    "checked_on": "1532461828755154",
    "ok": [],
    "refused": {
-    "blue_reels_play_count": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "fb_reels_total_plays": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "fb_reels_replay_count": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "post_impressions_unique": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "post_video_avg_time_watched": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "post_video_view_time": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "post_video_followers": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "post_video_social_actions": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "post_video_retention_graph": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "post_video_likes_by_reaction_type": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "post_video_view_time_by_age_bucket_and_gender": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "post_video_view_time_by_country_id": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "post_video_view_time_by_distribution_type": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.",
-    "post_video_views_by_distribution_type": "Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user."
+    "blue_reels_play_count": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "fb_reels_total_plays": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "fb_reels_replay_count": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "post_impressions_unique": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "post_video_avg_time_watched": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "post_video_view_time": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "post_video_followers": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "post_video_social_actions": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "post_video_retention_graph": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "post_video_likes_by_reaction_type": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "post_video_view_time_by_age_bucket_and_gender": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "post_video_view_time_by_country_id": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "post_video_view_time_by_distribution_type": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has ",
+    "post_video_views_by_distribution_type": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has "
    }
   }
  },
