@@ -3225,14 +3225,35 @@
   "file": "hayattime_feature_moon_days.mp4",
   "caption": "Sis, your salah is paused.\nYour iman isn't. 🌙\n\nTurn on Moon Days:\n\n🔕 Prayer alerts go quiet\n🔥 Your streak stays safe\n🤍 5 gentle things to do every day\n\nFree on iPhone 📲\nComment APP and I'll DM you the link\n\nSend this to a sister who needs it 🤍\n\n#muslimah #sisters #hayattime",
   "comment": "Search HayatTime on the App Store 📲",
-  "status": "pending",
+  "status": "posted",
   "priority": 41,
   "sha256": "480ded378afa05331b22281bfe228375420626839bf3046e5fa9ae6b645e4eeb",
   "trial_file": "trial_hayattime_feature_moon_days.mp4",
   "not_before": "2026-12-31T13:00:00Z",
   "thumb_offset": 20600,
   "fb_caption": "Sis, your salah is paused.\nYour iman isn't. 🌙\n\nTurn on Moon Days:\n\n🔕 Prayer alerts go quiet\n🔥 Your streak stays safe\n🤍 5 gentle things to do every day\n\nFree on iPhone 📲\nSearch HayatTime on the App Store\n\nSend this to a sister who needs it 🤍\n\n#muslimah #sisters #hayattime",
-  "cover": "moon_days_purple.jpg"
+  "cover": "moon_days_purple.jpg",
+  "results": {
+   "trial": {
+    "id": "18106238678438903",
+    "permalink": "https://www.instagram.com/reel/DhnVWOjh7i7/",
+    "tries": 1,
+    "order": "first"
+   },
+   "fb": {
+    "id": "29814771301520770",
+    "permalink": "https://www.facebook.com/reel/29814771301520770/",
+    "kind": "reel"
+   },
+   "ig": {
+    "id": "18121140185052631",
+    "permalink": "https://www.instagram.com/reel/DhnVh95T6sP/"
+   },
+   "ig_comment": {
+    "id": "17883498474565740"
+   }
+  },
+  "posted_at": "2026-12-31T13:29:52Z"
  },
  {
   "file": "hayattime_feature_reels_blocking.mp4",
