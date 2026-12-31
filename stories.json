@@ -130,11 +130,28 @@
  },
  {
   "file": "hayattime_feature_quran_journey.mp4",
-  "status": "pending",
+  "status": "partial",
   "priority": 5,
   "sha": "1a3390a81b586531acc22323043ec33bd963a7c5201cdc20eb91218d2bf6ea38",
   "added_at": "2026-12-30T10:40:00Z",
-  "not_before": "2026-12-31T04:40:00Z"
+  "not_before": "2026-12-31T04:40:00Z",
+  "results": {
+   "ig": {
+    "error": {
+     "error": {
+      "message": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+      "code": 190,
+      "type": "OAuthException",
+      "error_subcode": 460,
+      "fbtrace_id": "A58eCI49IcsEhoAxKzxQKNY"
+     }
+    }
+   },
+   "fb": {
+    "error": "no page token"
+   }
+  },
+  "posted_at": "2026-12-31T04:54:01Z"
  },
  {
   "file": "hayattime_feature_moon_days.mp4",
