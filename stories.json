@@ -216,11 +216,20 @@
  },
  {
   "file": "hayattime_feature_deengpt.mp4",
-  "status": "pending",
+  "status": "posted",
   "priority": 5,
   "sha": "4c70b177dd9716f3504a61aee318c074a1fec619fa2eba1a12bffb0f5f9e36bb",
   "added_at": "2026-12-30T10:40:00Z",
-  "not_before": "2027-01-01T11:40:00Z"
+  "not_before": "2027-01-01T11:40:00Z",
+  "results": {
+   "ig": {
+    "id": "18117495020271212"
+   },
+   "fb": {
+    "id": "2508014896395858"
+   }
+  },
+  "posted_at": "2027-01-01T11:52:01Z"
  },
  {
   "file": "hayattime_ask_us_anything.jpg",
