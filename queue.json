@@ -3105,7 +3105,11 @@
   },
   "posted_at": "2026-12-30T00:56:05Z",
   "tiktok_backfill": "2026-12-30T00:56:05Z",
-  "tiktok_at": "2027-01-03T11:50:00Z"
+  "tiktok_at": "2027-01-03T11:50:00Z",
+  "tiktok_studio": {
+   "scheduled_for": "2027-01-03T11:50:00Z",
+   "account": "hayattime"
+  }
  },
  {
   "file": "hayattime_dua_for_the_grave.mp4",
