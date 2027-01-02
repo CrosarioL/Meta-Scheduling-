@@ -2075,7 +2075,11 @@
    "comments": 0
   },
   "youtube_title": "He Took His Wife to Court for Not Cooking. Who Was Right?",
-  "youtube_at": "2027-01-03T00:50:00Z"
+  "youtube_at": "2027-01-03T00:50:00Z",
+  "youtube": {
+   "scheduled_for": "2027-01-03T00:50:00Z",
+   "url": "https://youtube.com/shorts/Zqtv6MYqZIg"
+  }
  },
  {
   "file": "hayattime_clothes_dua_a.mp4",
