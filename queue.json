@@ -3568,7 +3568,11 @@
   },
   "posted_at": "2027-01-01T20:54:45Z",
   "tiktok_at": "2027-01-04T11:50:00Z",
-  "tiktok_backfill": "2027-01-04T11:50:00Z"
+  "tiktok_backfill": "2027-01-04T11:50:00Z",
+  "tiktok_studio": {
+   "scheduled_for": "2027-01-04T11:50:00Z",
+   "account": "hayattime"
+  }
  },
  {
   "file": "hayattime_how_not_to_wake_your_wife.mp4",
