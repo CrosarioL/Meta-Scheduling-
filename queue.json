@@ -2087,7 +2087,7 @@
   "tiktok_studio": {
    "scheduled_for": "2026-12-19T16:50:00Z",
    "account": "hayattime",
-   "views": 6085,
+   "views": 6087,
    "likes": 738,
    "comments": 9
   },
@@ -3234,7 +3234,10 @@
   "tiktok_at": "2027-01-05T16:50:00Z",
   "tiktok_studio": {
    "scheduled_for": "2027-01-05T16:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
   }
  },
  {
@@ -3317,7 +3320,10 @@
   "tiktok_backfill": "2027-01-06T00:50:00Z",
   "tiktok_studio": {
    "scheduled_for": "2027-01-06T00:50:00Z",
-   "account": "hayattime"
+   "account": "hayattime",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
   }
  },
  {
