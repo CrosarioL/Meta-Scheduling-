@@ -2995,7 +2995,11 @@
   },
   "posted_at": "2026-12-26T11:54:43Z",
   "youtube_title": "\"Don't Touch That Prayer Mat, You're on Your Period!\"",
-  "youtube_at": "2027-01-07T00:50:00Z"
+  "youtube_at": "2027-01-07T00:50:00Z",
+  "youtube": {
+   "scheduled_for": "2027-01-07T00:50:00Z",
+   "url": "https://youtube.com/shorts/03czWx0jlak"
+  }
  },
  {
   "file": "hayattime_excused_not_excluded_b_narrator_only.mp4",
