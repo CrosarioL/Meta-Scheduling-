@@ -3603,7 +3603,11 @@
    "comments": 0
   },
   "youtube_title": "She Complained About Umar Without Knowing It Was Umar",
-  "youtube_at": "2027-01-06T16:50:00Z"
+  "youtube_at": "2027-01-06T16:50:00Z",
+  "youtube": {
+   "scheduled_for": "2027-01-06T16:50:00Z",
+   "url": "https://youtube.com/shorts/EJDlRRh9QN4"
+  }
  },
  {
   "file": "hayattime_dont_skip_the_quran_on_your_period.mp4",
