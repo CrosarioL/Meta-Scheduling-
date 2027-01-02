@@ -3467,7 +3467,11 @@
   },
   "posted_at": "2026-12-31T20:54:48Z",
   "tiktok_at": "2027-01-05T04:50:00Z",
-  "tiktok_backfill": "2027-01-05T04:50:00Z"
+  "tiktok_backfill": "2027-01-05T04:50:00Z",
+  "tiktok_studio": {
+   "scheduled_for": "2027-01-05T04:50:00Z",
+   "account": "hayattime"
+  }
  },
  {
   "file": "hayattime_she_complained_about_umar_to_umar.mp4",
