@@ -3234,7 +3234,11 @@
    "comments": 0
   },
   "youtube_title": "When the Dajjal Comes, One Day Will Last a Year. How Do You Pray?",
-  "youtube_at": "2027-01-04T16:50:00Z"
+  "youtube_at": "2027-01-04T16:50:00Z",
+  "youtube": {
+   "scheduled_for": "2027-01-04T16:50:00Z",
+   "url": "https://youtube.com/shorts/zCVeBLJ9Wyg"
+  }
  },
  {
   "file": "hayattime_feature_salah_blocking.mp4",
