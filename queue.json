@@ -3264,7 +3264,11 @@
    }
   },
   "tiktok_at": "2027-01-05T00:50:00Z",
-  "tiktok_backfill": "2027-01-05T00:50:00Z"
+  "tiktok_backfill": "2027-01-05T00:50:00Z",
+  "tiktok_studio": {
+   "scheduled_for": "2027-01-05T00:50:00Z",
+   "account": "hayattime"
+  }
  },
  {
   "file": "hayattime_feature_moon_days.mp4",
