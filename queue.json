@@ -3314,7 +3314,11 @@
   },
   "posted_at": "2026-12-31T13:29:52Z",
   "tiktok_at": "2027-01-06T00:50:00Z",
-  "tiktok_backfill": "2027-01-06T00:50:00Z"
+  "tiktok_backfill": "2027-01-06T00:50:00Z",
+  "tiktok_studio": {
+   "scheduled_for": "2027-01-06T00:50:00Z",
+   "account": "hayattime"
+  }
  },
  {
   "file": "hayattime_feature_reels_blocking.mp4",
