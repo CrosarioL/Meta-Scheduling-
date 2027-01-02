@@ -3388,7 +3388,11 @@
   },
   "posted_at": "2026-12-31T11:54:09Z",
   "tiktok_at": "2027-01-05T11:50:00Z",
-  "tiktok_backfill": "2027-01-05T11:50:00Z"
+  "tiktok_backfill": "2027-01-05T11:50:00Z",
+  "tiktok_studio": {
+   "scheduled_for": "2027-01-05T11:50:00Z",
+   "account": "hayattime"
+  }
  },
  {
   "file": "hayattime_three_knots.mp4",
