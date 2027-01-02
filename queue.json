@@ -3231,7 +3231,11 @@
   },
   "posted_at": "2026-12-30T16:52:17Z",
   "tiktok_backfill": "2026-12-30T16:52:17Z",
-  "tiktok_at": "2027-01-05T16:50:00Z"
+  "tiktok_at": "2027-01-05T16:50:00Z",
+  "tiktok_studio": {
+   "scheduled_for": "2027-01-05T16:50:00Z",
+   "account": "hayattime"
+  }
  },
  {
   "file": "hayattime_feature_quran_journey.mp4",
