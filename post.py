@@ -200,6 +200,31 @@ def fb_video(path, caption):
     return {'id': vid, 'permalink': f'https://www.facebook.com/reel/{vid}/', 'kind': 'reel'}
 
 
+def fb_cover(vid, image):
+    """Show the designed cover (queue field "cover", a JPEG in covers/) on a published Facebook reel. Only changes the
+    picture of a reel that is already up, and never raises: a cover problem must not re-post or block anything."""
+    try:
+        path = os.path.join(HERE, 'covers', image)
+        if not os.path.exists(path):
+            return {'error': f'no file covers/{image}'}
+        pt = get(f'{PAGE}?fields=access_token').get('access_token')
+        if not pt:
+            return {'error': 'no page token'}
+        r = {}
+        for n in range(3):
+            r = curl(['-X', 'POST', f'{G}/{vid}/thumbnails', '-F', f'access_token={pt}', '-F', 'is_preferred=true',
+                      '-F', f'source=@{path};type=image/jpeg'], timeout=120)
+            if r.get('success') or r.get('data') or r.get('id'):
+                log('facebook cover set', vid)
+                return {'ok': True}
+            if n < 2:
+                time.sleep(20)
+        log('facebook cover FAILED', vid, str(r)[:300])
+        return {'error': str(r)[:300]}
+    except Exception as e:
+        return {'error': f'cover crashed: {e}'[:200]}
+
+
 def main():
     if not TOKEN:
         print('META_TOKEN secret is missing')
@@ -260,6 +285,8 @@ def main():
         for a, b in BRAND.get('fb_replace', {}).items():   # e.g. 'link in bio' -> 'link above' (the FB link line sits on top)
             fb_text = fb_text.replace(a, b)
         res['fb'] = fb_video(path, ((BRAND['fb_link_line'] + '\n\n') if BRAND.get('fb_link_line') else '') + fb_text)
+        if q.get('cover') and 'id' in res['fb']:
+            res['fb']['cover'] = fb_cover(res['fb']['id'], q['cover'])
     if todo('ig'):
         res['ig'] = ig_reel(path, q['caption'], q.get('thumb_offset'), q.get('cover'))
         ig_live_at = time.time()

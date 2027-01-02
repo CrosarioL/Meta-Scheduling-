@@ -1,0 +1,31 @@
+name: Put covers on posted Facebook reels
+
+on:
+  workflow_dispatch:
+    inputs:
+      files:
+        description: 'Queue file names, separated by spaces'
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  covers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            /*.py
+            /*.json
+            /covers/
+          sparse-checkout-cone-mode: false
+      - name: Set the covers
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          FILES: ${{ github.event.inputs.files }}
+        run: python3 fb_covers.py $FILES
