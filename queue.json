@@ -2905,7 +2905,11 @@
   },
   "posted_at": "2026-12-25T20:56:50Z",
   "youtube_title": "The Shaytan Starving at Your Dinner Table",
-  "youtube_at": "2027-01-05T00:50:00Z"
+  "youtube_at": "2027-01-05T00:50:00Z",
+  "youtube": {
+   "scheduled_for": "2027-01-05T00:50:00Z",
+   "url": "https://youtube.com/shorts/-fe-4xOxKPc"
+  }
  },
  {
   "file": "hayattime_the_day_the_sun_rose_from_the_west.mp4",
